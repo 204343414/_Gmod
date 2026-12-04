@@ -1,0 +1,14 @@
+Credits & License Attribution
+===========================
+
+The following adapted assets in this folder are derived from
+"The Portal Collection" by Igrium:
+  https://github.com/Igrium/the-portal-collection
+  License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Adapted files:
+- portal_gun.obj, portal_gun_glass.obj, portal_gun_albedo.png, portal_gun_normal.png
+  (exported, decimated, and scaled to Source Hammer units from portal_gun.blend)
+- portal_blue_hd.png, portal_orange_hd.png
+  (composited RGBA frames from portal_element/portal_blue.mkv, portal_orange.mkv, portal_mask.mkv)

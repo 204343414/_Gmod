@@ -2,6 +2,108 @@
 	["children"] = {
 		[1] = {
 			["children"] = {
+			},
+			["self"] = {
+				["UniqueID"] = "4b7e91a2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e",
+				["ClassName"] = "weapon",
+				["Name"] = "Hide_GravityGun",
+				["Class"] = "weapon_physcannon",
+				["NoDraw"] = true,
+				["Hide"] = false,
+				["EditorExpand"] = false,
+				["IsDisturbing"] = false,
+			},
+		},
+		[2] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["UniqueID"] = "6f8a1c3d5e7f9021b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6",
+								["ClassName"] = "material_3d",
+								["Name"] = "PortalGun_Mat",
+								["Hide"] = false,
+								["EditorExpand"] = false,
+								["IsDisturbing"] = false,
+								["MaterialOverride"] = "all",
+								["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_gun_albedo.png",
+								["bumpmap"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_gun_normal.png",
+								["color"] = Vector(1, 1, 1),
+								["alpha"] = 1,
+								["translucent"] = false,
+								["nocull"] = false,
+								["ignorez"] = false,
+								["Additive"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {
+							},
+							["self"] = {
+								["UniqueID"] = "7a9b2c4d6e8f0132c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7",
+								["ClassName"] = "model2",
+								["Name"] = "PortalGun_Glass",
+								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_gun_glass.obj",
+								["ForceObjUrl"] = true,
+								["Bone"] = "",
+								["Position"] = Vector(0, 0, 0),
+								["Angles"] = Angle(0, 0, 0),
+								["Scale"] = Vector(1, 1, 1),
+								["Size"] = 1,
+								["Color"] = Vector(0.35, 0.85, 1),
+								["Brightness"] = 1.5,
+								["Alpha"] = 0.45,
+								["Translucent"] = true,
+								["NoCulling"] = true,
+								["Fullbright"] = true,
+								["Hide"] = false,
+								["EditorExpand"] = false,
+								["IsDisturbing"] = false,
+							},
+						},
+					},
+					["self"] = {
+						["UniqueID"] = "5e7f0b2c4d6e8f10a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5",
+						["ClassName"] = "model2",
+						["Name"] = "PortalGun_HD",
+						["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_gun.obj",
+						["ForceObjUrl"] = true,
+						["Bone"] = "right hand",
+						["Position"] = Vector(4, -1.5, 1),
+						["Angles"] = Angle(0, 0, 0),
+						["Scale"] = Vector(1, 1, 1),
+						["Size"] = 1,
+						["Color"] = Vector(1, 1, 1),
+						["Brightness"] = 1,
+						["Alpha"] = 1,
+						["Translucent"] = false,
+						["NoCulling"] = false,
+						["Fullbright"] = false,
+						["Hide"] = false,
+						["EditorExpand"] = true,
+						["IsDisturbing"] = false,
+					},
+				},
+			},
+			["self"] = {
+				["UniqueID"] = "8b0c3d5e7f9a1243d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8",
+				["ClassName"] = "event",
+				["Name"] = "Holding_GravityGun",
+				["Event"] = "weapon_class",
+				["Arguments"] = "weapon_physcannon@@0",
+				["Operator"] = "equal",
+				["Invert"] = true,
+				["AffectChildrenOnly"] = true,
+				["Hide"] = false,
+				["EditorExpand"] = true,
+				["IsDisturbing"] = false,
+			},
+		},
+		[3] = {
+			["children"] = {
 				[1] = {
 					["children"] = {
 						[1] = {
@@ -12,15 +114,15 @@
 									["self"] = {
 										["UniqueID"] = "0349d1a81ce6be53e36b5d6ccf207f442c3387e40716f76e7c1de9e31bf3e5a0",
 										["ClassName"] = "material_3d",
-										["Name"] = "Portal_Blue_A_ring_mat",
+										["Name"] = "Portal_Blue_A_mat",
 										["Hide"] = false,
 										["EditorExpand"] = false,
 										["IsDisturbing"] = false,
 										["MaterialOverride"] = "all",
-										["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_blue_ring.png",
+										["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_blue_hd.png",
 										["color"] = Vector(1, 1, 1),
 										["alpha"] = 1,
-										["translucent"] = false,
+										["translucent"] = true,
 										["nocull"] = true,
 										["ignorez"] = false,
 										["Additive"] = false,
@@ -112,67 +214,22 @@
 										["Expression"] = "command(\"pa_ang\")",
 									},
 								},
-								[4] = {
-									["children"] = {
-										[1] = {
-											["children"] = {
-											},
-											["self"] = {
-												["UniqueID"] = "0ea77e9bbee1a384f8dbce516726365f05b34adc0b06f2e93248b467e32a3a60",
-												["ClassName"] = "material_3d",
-												["Name"] = "Portal_Blue_A_vortex_mat",
-												["Hide"] = false,
-												["EditorExpand"] = false,
-												["IsDisturbing"] = false,
-												["MaterialOverride"] = "all",
-												["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_blue_vortex.png",
-												["color"] = Vector(1, 1, 1),
-												["alpha"] = 0.88,
-												["translucent"] = true,
-												["nocull"] = true,
-												["ignorez"] = false,
-												["Additive"] = false,
-											},
-										},
-									},
-									["self"] = {
-										["UniqueID"] = "271446d169a306430628561731615002359300de21302311218c45e2c73f43f3",
-										["ClassName"] = "model2",
-										["Name"] = "Portal_Blue_A_Vortex",
-										["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_vortex.obj",
-										["ForceObjUrl"] = true,
-										["Bone"] = "",
-										["Position"] = Vector(0, 0, 0),
-										["Angles"] = Angle(0, 0, 0),
-										["Scale"] = Vector(1, 1, 1),
-										["Size"] = 1,
-										["Color"] = Vector(0.3, 0.85, 1),
-										["Brightness"] = 1.6,
-										["Alpha"] = 0.88,
-										["Translucent"] = true,
-										["NoCulling"] = true,
-										["Fullbright"] = true,
-										["Hide"] = false,
-										["EditorExpand"] = false,
-										["IsDisturbing"] = false,
-									},
-								},
 							},
 							["self"] = {
 								["UniqueID"] = "cea82f36ade202ee3fcb34218b1489c0c7186658fed6ece6081a7e824d1550ba",
 								["ClassName"] = "model2",
-								["Name"] = "Portal_Blue_A_Ring",
-								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_ring.obj",
+								["Name"] = "Portal_Blue_A_HD",
+								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_plane.obj",
 								["ForceObjUrl"] = true,
 								["Bone"] = "pos_noang",
 								["Position"] = Vector(0, 0, 0),
 								["Angles"] = Angle(0, 0, 0),
 								["Scale"] = Vector(1, 1, 1),
 								["Size"] = 1,
-								["Color"] = Vector(0.3, 0.85, 1),
-								["Brightness"] = 2,
+								["Color"] = Vector(1, 1, 1),
+								["Brightness"] = 1.4,
 								["Alpha"] = 1,
-								["Translucent"] = false,
+								["Translucent"] = true,
 								["NoCulling"] = true,
 								["Fullbright"] = true,
 								["Hide"] = false,
@@ -205,7 +262,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[2] = {
+		[4] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -217,15 +274,15 @@
 									["self"] = {
 										["UniqueID"] = "fa22710ec0ade93e361c99883b561ede2fef1d8c2c1ba724b6bb41a8f524d16e",
 										["ClassName"] = "material_3d",
-										["Name"] = "Portal_Orange_B_ring_mat",
+										["Name"] = "Portal_Orange_B_mat",
 										["Hide"] = false,
 										["EditorExpand"] = false,
 										["IsDisturbing"] = false,
 										["MaterialOverride"] = "all",
-										["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_orange_ring.png",
+										["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_orange_hd.png",
 										["color"] = Vector(1, 1, 1),
 										["alpha"] = 1,
-										["translucent"] = false,
+										["translucent"] = true,
 										["nocull"] = true,
 										["ignorez"] = false,
 										["Additive"] = false,
@@ -317,67 +374,22 @@
 										["Expression"] = "command(\"pb_ang\")",
 									},
 								},
-								[4] = {
-									["children"] = {
-										[1] = {
-											["children"] = {
-											},
-											["self"] = {
-												["UniqueID"] = "e7c3f2348c23491f7eeb67b1e1b1a5a17d251dc7d3f15a63448ea8d5aa640cdb",
-												["ClassName"] = "material_3d",
-												["Name"] = "Portal_Orange_B_vortex_mat",
-												["Hide"] = false,
-												["EditorExpand"] = false,
-												["IsDisturbing"] = false,
-												["MaterialOverride"] = "all",
-												["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_orange_vortex.png",
-												["color"] = Vector(1, 1, 1),
-												["alpha"] = 0.88,
-												["translucent"] = true,
-												["nocull"] = true,
-												["ignorez"] = false,
-												["Additive"] = false,
-											},
-										},
-									},
-									["self"] = {
-										["UniqueID"] = "2c66cf30f6cf9a257a15fe57fbeda790921322a11aad4d8e50dc3ea0bc25d919",
-										["ClassName"] = "model2",
-										["Name"] = "Portal_Orange_B_Vortex",
-										["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_vortex.obj",
-										["ForceObjUrl"] = true,
-										["Bone"] = "",
-										["Position"] = Vector(0, 0, 0),
-										["Angles"] = Angle(0, 0, 0),
-										["Scale"] = Vector(1, 1, 1),
-										["Size"] = 1,
-										["Color"] = Vector(1, 0.65, 0.2),
-										["Brightness"] = 1.6,
-										["Alpha"] = 0.88,
-										["Translucent"] = true,
-										["NoCulling"] = true,
-										["Fullbright"] = true,
-										["Hide"] = false,
-										["EditorExpand"] = false,
-										["IsDisturbing"] = false,
-									},
-								},
 							},
 							["self"] = {
 								["UniqueID"] = "fe125cc255e8e116a47083ea5dfd64aab5c7d7c594126c170e27cf90a02cf2b5",
 								["ClassName"] = "model2",
-								["Name"] = "Portal_Orange_B_Ring",
-								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_ring.obj",
+								["Name"] = "Portal_Orange_B_HD",
+								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_plane.obj",
 								["ForceObjUrl"] = true,
 								["Bone"] = "pos_noang",
 								["Position"] = Vector(0, 0, 0),
 								["Angles"] = Angle(0, 0, 0),
 								["Scale"] = Vector(1, 1, 1),
 								["Size"] = 1,
-								["Color"] = Vector(1, 0.65, 0.2),
-								["Brightness"] = 2,
+								["Color"] = Vector(1, 1, 1),
+								["Brightness"] = 1.4,
 								["Alpha"] = 1,
-								["Translucent"] = false,
+								["Translucent"] = true,
 								["NoCulling"] = true,
 								["Fullbright"] = true,
 								["Hide"] = false,
@@ -410,7 +422,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[3] = {
+		[5] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -448,7 +460,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[4] = {
+		[6] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -486,7 +498,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[5] = {
+		[7] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -528,9 +540,9 @@
 	["self"] = {
 		["UniqueID"] = "bf5c7785b367b7f81f5b8d0534fefabba86f5a781c86188ca11cd5d246aaa858",
 		["ClassName"] = "group",
-		["Name"] = "GravityGun_Portal_PAC3",
+		["Name"] = "GravityGun_Portal_HD",
 		["OwnerName"] = "self",
-		["Description"] = "E2 + PAC3 Portal (OwnerName=self + pos_noang world-offset, zero ERROR entity)",
+		["Description"] = "HD Portal Gun & Portals (adapted from Igrium/the-portal-collection, CC-BY-4.0)",
 		["Hide"] = false,
 		["EditorExpand"] = true,
 		["IsDisturbing"] = false,

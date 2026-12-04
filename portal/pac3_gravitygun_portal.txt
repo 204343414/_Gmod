@@ -66,7 +66,7 @@
 										["InputDivider"] = 1,
 										["Extra2"] = "",
 										["TargetPartUID"] = "",
-										["Expression"] = "command(\"pa_pos\")",
+										["Expression"] = "command(\"pa_x\") - owner_position_x(), command(\"pa_y\") - owner_position_y(), command(\"pa_z\") - owner_position_z()",
 									},
 								},
 								[3] = {
@@ -164,7 +164,7 @@
 								["Name"] = "Portal_Blue_A_Ring",
 								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_ring.obj",
 								["ForceObjUrl"] = true,
-								["Bone"] = "",
+								["Bone"] = "pos_noang",
 								["Position"] = Vector(0, 0, 0),
 								["Angles"] = Angle(0, 0, 0),
 								["Scale"] = Vector(1, 1, 1),
@@ -271,7 +271,7 @@
 										["InputDivider"] = 1,
 										["Extra2"] = "",
 										["TargetPartUID"] = "",
-										["Expression"] = "command(\"pb_pos\")",
+										["Expression"] = "command(\"pb_x\") - owner_position_x(), command(\"pb_y\") - owner_position_y(), command(\"pb_z\") - owner_position_z()",
 									},
 								},
 								[3] = {
@@ -369,7 +369,7 @@
 								["Name"] = "Portal_Orange_B_Ring",
 								["Model"] = "obj:https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/portal/portal_ring.obj",
 								["ForceObjUrl"] = true,
-								["Bone"] = "",
+								["Bone"] = "pos_noang",
 								["Position"] = Vector(0, 0, 0),
 								["Angles"] = Angle(0, 0, 0),
 								["Scale"] = Vector(1, 1, 1),
@@ -410,21 +410,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-	},
-	["self"] = {
-		["UniqueID"] = "bf5c7785b367b7f81f5b8d0534fefabba86f5a781c86188ca11cd5d246aaa858",
-		["ClassName"] = "group",
-		["Name"] = "GravityGun_Portal_World",
-		["OwnerName"] = "world",
-		["Description"] = "E2 + PAC3 Portal Models (World-space via OwnerName=world + pac_proxy)",
-		["Hide"] = false,
-		["EditorExpand"] = true,
-		["IsDisturbing"] = false,
-	},
-},
-[2] = {
-	["children"] = {
-		[1] = {
+		[3] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -462,7 +448,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[2] = {
+		[4] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -500,7 +486,7 @@
 				["IsDisturbing"] = false,
 			},
 		},
-		[3] = {
+		[5] = {
 			["children"] = {
 				[1] = {
 					["children"] = {
@@ -540,11 +526,11 @@
 		},
 	},
 	["self"] = {
-		["UniqueID"] = "9c4f1d2e8b3a6071c5f9e2047a8b13d6e4c2a9f10b7d3e58a2c4f619d8e0b3a7",
+		["UniqueID"] = "bf5c7785b367b7f81f5b8d0534fefabba86f5a781c86188ca11cd5d246aaa858",
 		["ClassName"] = "group",
-		["Name"] = "GravityGun_Portal_SFX",
+		["Name"] = "GravityGun_Portal_PAC3",
 		["OwnerName"] = "self",
-		["Description"] = "E2 + PAC3 Portal SFX (Player-space)",
+		["Description"] = "E2 + PAC3 Portal (OwnerName=self + pos_noang world-offset, zero ERROR entity)",
 		["Hide"] = false,
 		["EditorExpand"] = true,
 		["IsDisturbing"] = false,

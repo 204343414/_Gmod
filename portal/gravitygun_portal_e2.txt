@@ -31,9 +31,9 @@
 #     portal_place_b  (瞬发) -> 橙门放置音效（触发瞬间闪蓝 0.4s）
 #     portal_tp       (瞬发) -> 穿门传送音效（触发瞬间闪蓝 0.4s）
 #
-#   坐标与角度 Proxy (单条三维向量 pac_proxy 推送，PAC3 端用 command("xxx") 直接读取)：
-#     蓝门: pa_pos (x y z), pa_ang (p y r)
-#     橙门: pb_pos (x y z), pb_ang (p y r)
+#   坐标与角度 Proxy (用 pac_proxy 推送，PAC3 端配合 Bone="pos_noang" 扣除 owner_position 精确定位到世界坐标)：
+#     蓝门: pa_x, pa_y, pa_z, pa_ang (p y r)
+#     橙门: pb_x, pb_y, pb_z, pb_ang (p y r)
 # ============================================================
 
 # 安全调用控制台命令（失败时把具体报错原因打印到聊天/控制台，方便排查）
@@ -57,7 +57,9 @@ function void syncPacPortal(Slot:number, Pos:vector, Norm:vector) {
     local P   = Pos + Norm * 2
     local A   = Norm:toAngle()
 
-    pacCmd(format("pac_proxy %s_pos %.2f %.2f %.2f", Pfx, P:x(), P:y(), P:z()))
+    pacCmd(format("pac_proxy %s_x %.2f", Pfx, P:x()))
+    pacCmd(format("pac_proxy %s_y %.2f", Pfx, P:y()))
+    pacCmd(format("pac_proxy %s_z %.2f", Pfx, P:z()))
     pacCmd(format("pac_proxy %s_ang %.2f %.2f %.2f", Pfx, A:pitch(), A:yaw(), A:roll()))
 
     if (Slot == 1) {

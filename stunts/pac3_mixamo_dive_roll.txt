@@ -1,0 +1,184 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["Name"] = "Trigger_Key_R_1.17s",
+						["UniqueID"] = "e8e7fce0f5b7813eeb6492e3bdbbfb5b047dfa3916892e05e2008e9f9e5d10b8",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "find simple",
+						["Arguments"] = "r@@1.17@@0@@0",
+						["Invert"] = true,
+					},
+				},
+				[2] = {
+					["children"] = {
+					},
+					["self"] = {
+						["Name"] = "Override_Base_To_Idle",
+						["UniqueID"] = "5e853378d776ab6ea3ccf9f877b683ef7b762eed8c0c35bdeacda6100e331ec6",
+						["ClassName"] = "animation",
+						["SequenceName"] = "idle_all_01",
+						["Rate"] = 0,
+						["OwnerCycle"] = false,
+					},
+				},
+				[3] = {
+					["children"] = {
+					},
+					["self"] = {
+						["Name"] = "Stunt_CustomAnim",
+						["UniqueID"] = "32794126d82f9a2c832f3931b982b3ce101d409856fcfd3a7093a6a60e54c8dd",
+						["ClassName"] = "custom_animation",
+						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@ad561c2/stunts/mixamo_dive_roll_pac3_anim.txt",
+						["AnimationType"] = "gesture",
+						["BonePower"] = 1,
+						["Rate"] = 1,
+						["Offset"] = 0,
+						["StopOtherAnimations"] = true,
+						["StopOnHide"] = true,
+					},
+				},
+				[4] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["Name"] = "RM_RunSpeed",
+								["UniqueID"] = "cde4a7bc9980854afbbdd5cc47cb1a043b02ab2df811039086daefd2300a5575",
+								["ClassName"] = "proxy",
+								["VariableName"] = "RunSpeed",
+								["Expression"] = "257.1 + 34.3 * clamp(timeex() / 0.292, 0, 1) - 22.7 * clamp((timeex() - 0.292) / 0.292, 0, 1) - 119.3 * clamp((timeex() - 0.583) / 0.292, 0, 1) + 20.9 * clamp((timeex() - 0.875) / 0.292, 0, 1)",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+						[2] = {
+							["children"] = {
+							},
+							["self"] = {
+								["Name"] = "RM_SprintSpeed",
+								["UniqueID"] = "6eb5256df106205ac57fc2512a738abfde78ef9d108b182c30e409999353f38d",
+								["ClassName"] = "proxy",
+								["VariableName"] = "SprintSpeed",
+								["Expression"] = "257.1 + 34.3 * clamp(timeex() / 0.292, 0, 1) - 22.7 * clamp((timeex() - 0.292) / 0.292, 0, 1) - 119.3 * clamp((timeex() - 0.583) / 0.292, 0, 1) + 20.9 * clamp((timeex() - 0.875) / 0.292, 0, 1)",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+						[3] = {
+							["children"] = {
+							},
+							["self"] = {
+								["Name"] = "RM_WalkSpeed",
+								["UniqueID"] = "1f2fa1e2c939b19d113f291d0364a83ebc51c7deaffe517dfcd0d5b7813fdca3",
+								["ClassName"] = "proxy",
+								["VariableName"] = "WalkSpeed",
+								["Expression"] = "257.1 + 34.3 * clamp(timeex() / 0.292, 0, 1) - 22.7 * clamp((timeex() - 0.292) / 0.292, 0, 1) - 119.3 * clamp((timeex() - 0.583) / 0.292, 0, 1) + 20.9 * clamp((timeex() - 0.875) / 0.292, 0, 1)",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+						[4] = {
+							["children"] = {
+							},
+							["self"] = {
+								["Name"] = "RM_DuckSpeed",
+								["UniqueID"] = "63b885966f1a613d00dd69d526f979ae3f00385b42b930c40bbad9d7d9bbd140",
+								["ClassName"] = "proxy",
+								["VariableName"] = "DuckSpeed",
+								["Expression"] = "257.1 + 34.3 * clamp(timeex() / 0.292, 0, 1) - 22.7 * clamp((timeex() - 0.292) / 0.292, 0, 1) - 119.3 * clamp((timeex() - 0.583) / 0.292, 0, 1) + 20.9 * clamp((timeex() - 0.875) / 0.292, 0, 1)",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["Name"] = "RootMotion_Physics_Driver",
+						["UniqueID"] = "691dc61a5e2898780eeb7a948ec18dcb805197b296d5e66ea5e105d9e744ad3c",
+						["ClassName"] = "player_movement",
+						["PreserveInFirstPerson"] = true,
+						["StickToGround"] = true,
+						["GroundFriction"] = 0.5,
+						["MaxGroundSpeed"] = 850,
+						["MaxAirSpeed"] = 850,
+						["JumpHeight"] = 200.0,
+						["Gravity"] = Vector(0, 0, -600.0),
+						["RunSpeed"] = 257.1,
+						["SprintSpeed"] = 257.1,
+						["WalkSpeed"] = 257.1,
+						["DuckSpeed"] = 257.1,
+					},
+				},
+				[5] = {
+					["children"] = {
+					},
+					["self"] = {
+						["Name"] = "RootMotion_AutoDrive_Cmd",
+						["UniqueID"] = "d90abf4107d9335eafccbedaddea8ae063ad39a8cce8a3753a68f684ba1059b2",
+						["ClassName"] = "command",
+						["ExecuteOnWear"] = false,
+						["ExecuteOnShow"] = true,
+						["String"] = "+forward",
+						["DelayedString"] = "-forward",
+						["Delay"] = 1.14,
+						["OnHideString"] = "-forward",
+					},
+				},
+				[6] = {
+					["children"] = {
+					},
+					["self"] = {
+						["Name"] = "SFX_Dive_Whoosh",
+						["UniqueID"] = "8dc2dab76d8249e6b13c9f81e7295ba13e55408c3d677945d8d31b11a40bc811",
+						["ClassName"] = "sound2",
+						["Path"] = "npc/fast_zombie/claw_miss1.wav",
+						["Volume"] = 0.85,
+						["Pitch"] = 1.15,
+						["PlayCount"] = 1,
+						["StopOnHide"] = false,
+					},
+				},
+				[7] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["Name"] = "Delay_To_Impact",
+								["UniqueID"] = "aeb18235410090623092281e222a062cc3620811b25aa4db623020e5a0a8d1cb",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "below",
+								["Arguments"] = "0.61@@1@@0",
+								["Invert"] = false,
+							},
+						},
+					},
+					["self"] = {
+						["Name"] = "SFX_Roll_GroundThud",
+						["UniqueID"] = "41e56a1bc3fe46a4cde1557ab3b9e67b23228878c24c19a3042cf62068857df7",
+						["ClassName"] = "sound2",
+						["Path"] = "physics/body/body_medium_impact_soft5.wav",
+						["Volume"] = 0.9,
+						["Pitch"] = 1.0,
+						["PlayCount"] = 1,
+						["StopOnHide"] = false,
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "RootMotion_Active_Group",
+				["UniqueID"] = "a9f3364f4eb299e5c79a393a33ef8feb91b93b1b74153c157285a52a0feefafb",
+				["ClassName"] = "group",
+			},
+		},
+	},
+	["self"] = {
+		["Name"] = "Unity_RootMotion_DiveRoll_R",
+		["UniqueID"] = "ef8705c5598a5a91c599a53df1a811b1d5bcd6e3a938edff97e07452f445c214",
+		["ClassName"] = "group",
+		["OwnerName"] = "self",
+	},
+}

@@ -8,7 +8,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Key_R",
-								["UniqueID"] = "77f42c0f4fdba876e7f961dd676995809c3509f763dd561a2d1bf65953439ca5",
+								["UniqueID"] = "470b41f5b1d8c7bd2559cae8314c1bfa03c05d59c7ea7b43471b5ad4a7cd231e",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -20,7 +20,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Dir_W",
-								["UniqueID"] = "cd9a7ecca3e1dcc7b8bde3706f4dbb992788c1f626eb348be4eff9054d2c70ef",
+								["UniqueID"] = "7778ac9c0aeca5d9f944c59e5b30ee77bb2168e40fb5e91ccfef13758381fbb9",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -32,7 +32,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_A",
-								["UniqueID"] = "52d38946ef88d253291166f6f2c21a5ad3f4c39d74fe3cbc8bdac0dd87b3ba98",
+								["UniqueID"] = "e4fac77588c9fb3cb757dc9a2442ce7ba175e68f68654c119569c041eec45383",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -44,7 +44,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_D",
-								["UniqueID"] = "6fb6cf54f88d16ab56fd47cdc3c07f7d53b84fe47967b7e6cde97b5db2071b1c",
+								["UniqueID"] = "6d68dd24e3100e1060fe0b78e18e7a7cd9fb79e501fd22705cdeb21fae990e5a",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -56,7 +56,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_fwd",
-								["UniqueID"] = "6640faac7fb8e7a0aa790eb3081486fdba1e5c4b372cd2e8c6eccb6ae37cd32c",
+								["UniqueID"] = "49adc19ed4e91fca19ba3ae5d33c387d836c997ce966d3da8e2bdadfec7e8c63",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -68,7 +68,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_bwd",
-								["UniqueID"] = "e40aa049ec9be9f0760b57774e20643c0e6d7dc4dd884e08a5b684034a3f54ee",
+								["UniqueID"] = "bd5be42b0380b8009080db7b9a0c932c4b11d4acacbb773a58b3e0ba47803ae3",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -80,7 +80,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_left",
-								["UniqueID"] = "74c1d6f884d4bdf94b96e7ec4983d17a3a5f2fd8052ca6ab9ab1642a1fa6017c",
+								["UniqueID"] = "d1f257dca97033cc2c3d631532d927ad2c1d4565b5bf51b9d0d821c2a7fb0ac4",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -92,7 +92,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_right",
-								["UniqueID"] = "685d17a545193c99b383a5cce4c952dbd6177a1923d632f24d52d8acb426a8db",
+								["UniqueID"] = "31266eaf2777d2a188de07cda76b26b04e933a102196cbc892ce227c0e5c2562",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -103,7 +103,7 @@
 					},
 					["self"] = {
 						["Name"] = "Fire_croll_Fwd",
-						["UniqueID"] = "b05e40a60f02176fa9dd1636551b09dec13703e6228116e30116cba19ec8e04a",
+						["UniqueID"] = "9e0c82ab5463aa4800e27336e18fa9a6a6cb8ce3e7c55d54e1d11f20f0da33ea",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -116,7 +116,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Key_R",
-								["UniqueID"] = "5c6440101cb2cc1abe57a8ff5775d68d2211edd0f7a526535abf785c4f3b818d",
+								["UniqueID"] = "f0d7d4355b3a6ee07fadef703259eced57d1b91540697156ade2423b1518d191",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -128,7 +128,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Dir_S",
-								["UniqueID"] = "f0a1f44130128e302a673e5e8decae1053e328b62bfab96e5a6e808258e5cae2",
+								["UniqueID"] = "e83825a06857d2f6d105b2c962b706392d223a31271f195f1aee297e1bd38e44",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -140,7 +140,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_A",
-								["UniqueID"] = "1a6d293e8cc83b80e4fb1779876150d67e09d6e53824eec92c53d9512fc5c4bd",
+								["UniqueID"] = "2d5a1cce8a093cdfc1783b65dc08cfc55ebf7aa7b264c02a0575a50cc851784d",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -152,7 +152,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_D",
-								["UniqueID"] = "cb7a8b995a0d4c412d62e5c0c8ebab4c9e14b2432c5cfd471fe5eb8d559d7f5e",
+								["UniqueID"] = "3478c0244b61fb03df80927a69bba6941ef6dad8a81c2ec37b51b2944a7f23ae",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -164,7 +164,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_W",
-								["UniqueID"] = "35e87972191f2eab5c362fb9404f576af700725fe377a85a83881382f1be9646",
+								["UniqueID"] = "a8ec084bf41a668776fa5af1044ca73bf559d355dc93266b49764c3f786f16ab",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -176,7 +176,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_fwd",
-								["UniqueID"] = "9e9338754fdd4121e42da8de0d4ea8f3a7ad2cea13c72e29ec7c16fdbae2477e",
+								["UniqueID"] = "d05cd7af637b1cbd8c773591420c65fe07498871366df17e20652e4cbb6c87b9",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -188,7 +188,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_bwd",
-								["UniqueID"] = "96137a7d03deb255f6b933f9424c274b9872a8c1b1da6a60bb80fdc937f73c85",
+								["UniqueID"] = "129a2f06ed37f375115de3b431c935293f3065dcdab6926355716b8aa9c1e9b1",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -200,7 +200,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_left",
-								["UniqueID"] = "cfbe5220e5e6b9ae55adccad6db2b730be7b09f24c2c2527de7102b23cc68739",
+								["UniqueID"] = "0ad1ade1e3311476d8607bcb70e550568a8e9cda268a632bb5a7f3b9021680a7",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -212,7 +212,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_right",
-								["UniqueID"] = "b12aa8dc54316056d8067dcd7605c50e406f963caab833f1394eb4685b9fd9ad",
+								["UniqueID"] = "d108c70654b0fbca4f54e064ff3ec594e6712af3e5fe3f7c7ee4cb11d42f879a",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -223,7 +223,7 @@
 					},
 					["self"] = {
 						["Name"] = "Fire_croll_Bwd",
-						["UniqueID"] = "a4f1553840d70ed25b8c73e5d6a869d1a5fe7d59cae44d354fdf0c9b3e2ad388",
+						["UniqueID"] = "eff3bad98890fe3b7ee4109fe8aa0fd94b64186d3cfefb7037764b93fc220610",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -236,7 +236,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Key_R",
-								["UniqueID"] = "efdcd1f5da5b68e45af4b96ad24ad9724e413e90c120673cf0f8dd25d9e7033b",
+								["UniqueID"] = "5508c4bc74be4a09e716eeaf5edf19029d493d4b2dae7dc2399dc65432d80674",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -248,7 +248,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Dir_A",
-								["UniqueID"] = "251f6758ef9b221c9dc171ee0864bc137efc9518257c582c8c422544f2df128b",
+								["UniqueID"] = "2e175157b37e6403b17dd985e3708abfc644069cf4365130b602c2de6ded4494",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -260,7 +260,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Excl_D",
-								["UniqueID"] = "98b70e5f28f2f58c92b0e73bba931c3b4b6bf613fef988205c2b43aa8e992b35",
+								["UniqueID"] = "dbfb71ddd6605f84ed7d344b43c47e7f9d4421e7d27f0c724fe3cdab9b6730a3",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -272,7 +272,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_fwd",
-								["UniqueID"] = "b1e4d0f798cbc8a74b56768da863132b8eadbce81b9f08ffdbc45483fd74c90a",
+								["UniqueID"] = "3c606bf97f5556e6e9210153f96f4b6d339649afd20e2396526e9398946936b5",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -284,7 +284,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_bwd",
-								["UniqueID"] = "13e91116e0889a4431b78480091176523e2ebea8ae277151cad352ea4f75a298",
+								["UniqueID"] = "cd32dffd688d22c90443e84d5b6372d8032f43e0d0b7c949bd704c9cba874cb6",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -296,7 +296,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_left",
-								["UniqueID"] = "029df685b7b15e0ef6c64d2aa258ac7f58fce681607ef6cc645bfc14cb815152",
+								["UniqueID"] = "b805685c7dc4f01f06dd9c2e6e2b74a4481c3add4fe1e3b263f4c26742a77b27",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -308,7 +308,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_right",
-								["UniqueID"] = "b8aec2bcbc3a41646f01c43deef4e8e3e47c6b626d194772d542c9a9379432a0",
+								["UniqueID"] = "19dea57337bce0f79a85ffc493054280b6c98e2b798ab9e5d1735b7070de7153",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -319,7 +319,7 @@
 					},
 					["self"] = {
 						["Name"] = "Fire_croll_Left",
-						["UniqueID"] = "18f4b100488fed2bb6d1d8b0fa55fe50f7d34c5704db41d2badc21154fefec13",
+						["UniqueID"] = "822a5c66cfe31e826bad9db7187955ca7656533b3b800c4e828bc7aa0dbe0e0c",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -332,7 +332,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Key_R",
-								["UniqueID"] = "3a538bcaf379faa60017393e1b8b62ca860937a5431e8d36651dce629a7dd1d3",
+								["UniqueID"] = "37ba79c2887c47a1c3e91437a359e48941b60886fa697e7aae559bf7a3d6b68f",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -344,7 +344,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Dir_D",
-								["UniqueID"] = "a956ff20cda99245bead8caefd75e9e3e1447a8fb3ebc35a65604e12a88c401c",
+								["UniqueID"] = "9cb2cc60a058d31cf646c356939a6454ae4e2da1811ad14e56680f86e30381db",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -356,7 +356,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_fwd",
-								["UniqueID"] = "2b4f6ba56bf0eb7b4dd300bd3141505a0189e68447cf13895fda39733a236098",
+								["UniqueID"] = "542493d298dc24a2072d51b094163efa2636d2efac1b7dd06f61c7d944c666c6",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -368,7 +368,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_bwd",
-								["UniqueID"] = "ae35bb1b8eb9fabc6248f722a3d6b82d9a00c5c8cc731689c60584481fed275a",
+								["UniqueID"] = "9b08f77788745a8de860c95100b140ecca33cf86545293df36448b1f52443a2e",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -380,7 +380,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_left",
-								["UniqueID"] = "a6d1d460842a10d3ee800c6beb9b2b28b5aa3596afe0a05962299a8e1e94d05b",
+								["UniqueID"] = "86d3fad73290e7ba47d96dc0ad4d5af6e0e1f1eb5d21482f844551ca8e49f70d",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -392,7 +392,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_right",
-								["UniqueID"] = "259212486fcc8d3e276e382e6e1e7e538e0a4489d8f789f0a390642939bd565f",
+								["UniqueID"] = "843723d10c9ae063268a28dd605d5bd9d89be8711283a4c0cc1315fed88533b9",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -403,7 +403,7 @@
 					},
 					["self"] = {
 						["Name"] = "Fire_croll_Right",
-						["UniqueID"] = "76442e6bdfbb034a6ee725fcac23cf398d5b93cd12225b86346de853607fadee",
+						["UniqueID"] = "41873f77951cbe47a1b787ad839d9dd07cd396a55695f7090eef7a581397c874",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -416,7 +416,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Key_R",
-								["UniqueID"] = "c2d2333bffae9d57dccdcf1fa1e7991802a6e88936e3db194a74856372e1ecc8",
+								["UniqueID"] = "8d17246fe111f0bacbc9a36080ed827c60d728b58c65a225fbd244628c25b35a",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -428,7 +428,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "No_W",
-								["UniqueID"] = "efcfdebd4869440e444ef10a43fabe7fac42d44cd5fd6d4c2d888e0373968be9",
+								["UniqueID"] = "4a9839b195239fd98652d72323796d0feaffd492f4c1dca36e387be2d5781462",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -440,7 +440,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "No_S",
-								["UniqueID"] = "71ef244fb851ce05af341278ea7291d1871fb0637dc5fcd265460986d7bed78c",
+								["UniqueID"] = "016746c2543c8c7c02dcb63cd5858e1a7b2137fcc3346f3f02cec18bed7812a9",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -452,7 +452,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "No_A",
-								["UniqueID"] = "7b46f296ab4bba0a0e5bc73226cc57d1c0b7e1b2eed0e536a4f3b50a3629ca27",
+								["UniqueID"] = "0b03e34d2cb9235344e71cb51ebfe8a90f7b298be513c7e9d1007b7e37301ef8",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -464,7 +464,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "No_D",
-								["UniqueID"] = "150fcaffe5bff9c2bb2da1e7bbfbd6c0723124e7d0e8a9548191e784d2939523",
+								["UniqueID"] = "ea12f1388720153ecf3022d3f94d5a28d4e705738b10874841f6328b2625701a",
 								["ClassName"] = "event",
 								["Event"] = "button",
 								["Operator"] = "find simple",
@@ -476,7 +476,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_fwd",
-								["UniqueID"] = "79615870dc12cd451a272dd4bb6d379c13c8099c021257ade8a1d39f83e5c88f",
+								["UniqueID"] = "763cecd5101b523b6426f14602c634c7e299e77a11fab6697ca8407c4dedb9d0",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -488,7 +488,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_bwd",
-								["UniqueID"] = "8d1315880b482871ea064ae01f9e253f7e7d249e248cbaaee1a0c6d5c5d4cbb2",
+								["UniqueID"] = "6f88fa3fcaba90bdb31508a387a29d92e064e62b79db517ec33411207a0ba703",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -500,7 +500,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_left",
-								["UniqueID"] = "bdd670037fca006d632735eadf54ef875e3d329496894dfa07661de7e435ba23",
+								["UniqueID"] = "94cc1de6a143058ce716c0a2dbb1b614c0df1d8cd7cc18da6a0603cc00b203cf",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -512,7 +512,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Busy_right",
-								["UniqueID"] = "db1c69d526935811a1e259fa26df736632ae1129a73be2610e2338500a93e355",
+								["UniqueID"] = "f8a682faf649930753e4d5916d1c18b552acce3adba04d8c73544fc6fe8ea530",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -523,7 +523,7 @@
 					},
 					["self"] = {
 						["Name"] = "Fire_Default_fwd",
-						["UniqueID"] = "20b11abb61536ed04ab2f1faea7f5192ef81ee09253bdfcd9d27ff4b31759ea5",
+						["UniqueID"] = "7f47afddb346b3adc84420aa6e888e6d659b6be57da881793d8c918d2f4374b4",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -533,7 +533,7 @@
 			},
 			["self"] = {
 				["Name"] = "Triggers_R_WASD",
-				["UniqueID"] = "2d28cb9346c85447354ea2b98bb2453e3a85ec34122d3f5bd4116d37cd458177",
+				["UniqueID"] = "fb563239a9edb3213ac6cb699091f420c4cafeccd55a7e1d7a65af4f12514e97",
 				["ClassName"] = "group",
 			},
 		},
@@ -543,7 +543,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Latch_croll_fwd_1.18s",
-						["UniqueID"] = "453a6d4db08e09f6d6cd946d509bda1566a6a8c7229a915c4317e0092646f2da",
+						["UniqueID"] = "090111d11a898b31d116aa51378da9536167f98d18747bbae2c86996682de8a9",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -552,25 +552,63 @@
 					},
 				},
 				[2] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_FadeIn_0.04s",
+								["UniqueID"] = "4a019ab4db8c56f0059f8c54c1cdaf53a2c3b8b1e6ad151cb7f439ba67ddd72c",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "below",
+								["Arguments"] = "0.040@@1@@0",
+								["Invert"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_ReleaseEarly_1.04s",
+								["UniqueID"] = "ff71a0c1476b110a060743a2810dae1dd6390691ac81162f20727398a52aa275",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "above",
+								["Arguments"] = "1.038@@1@@0",
+								["Invert"] = false,
+							},
+						},
+					},
 					["self"] = {
-						["Name"] = "Override_Base_Idle",
-						["UniqueID"] = "73344760f9a60c2267b1a32fe740f6dada3a46d820b1db8e7be041ef6e24e60e",
+						["Name"] = "RefPose_Lock_Sync",
+						["UniqueID"] = "b95c69f75d4e58b4ffb448aea4c99866f09adfd4068087abf5ece69579b5bac7",
 						["ClassName"] = "animation",
-						["SequenceName"] = "idle_all_01",
+						["SequenceName"] = "0",
 						["Rate"] = 0,
 						["OwnerCycle"] = false,
+						["ResetOnHide"] = true,
 					},
 				},
 				[3] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Unity_CrossFade_BonePower",
+								["UniqueID"] = "b02aa355d218e8f66c38cb8e76c534036ad670a49ff971e8d64359ab000fa12b",
+								["ClassName"] = "proxy",
+								["VariableName"] = "BonePower",
+								["Expression"] = "min(clamp(timeex() / 0.100, 0, 1), clamp((1.163 - timeex()) / 0.140, 0, 1))",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+					},
 					["self"] = {
 						["Name"] = "Anim_croll_Fwd",
-						["UniqueID"] = "1897a9f1603a9ffb5c8c784d971751b04d599a9f1f4013898d97a7af1c2803ec",
+						["UniqueID"] = "27ee3db025a3a864a7dd0f485f87ae59de35d09a0a6b0e21f8f4024ebb2b52a5",
 						["ClassName"] = "custom_animation",
-						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e4ea635/combat_roll/croll_fwd_pac3_anim.txt",
-						["AnimationType"] = "gesture",
-						["BonePower"] = 1,
+						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@dfbd859/combat_roll/croll_fwd_pac3_anim.txt",
+						["AnimationType"] = "stance",
+						["BonePower"] = 0,
 						["Rate"] = 1.450,
 						["Offset"] = 0,
 						["StopOtherAnimations"] = true,
@@ -583,7 +621,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_RunSpeed",
-								["UniqueID"] = "9ca09715172219f4637661675ee92b016f2f5b35d6059e7cd9a75f8f3e5fd43f",
+								["UniqueID"] = "733fb718a02596f03d2780ca70c7612fd64c255b10fe2e5b27c9544505496069",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "4.6 + 8.7 * clamp(timeex() / 0.236, 0, 1) + 52.5 * clamp((timeex() - 0.236) / 0.236, 0, 1) + 78.5 * clamp((timeex() - 0.471) / 0.236, 0, 1) + 107.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 131.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -594,7 +632,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_SprintSpeed",
-								["UniqueID"] = "0213ead04bad9c4591e9053c7ec8aa02dc50fb19bf95c999732fb78d6ace85ba",
+								["UniqueID"] = "902c424c0a93db66c5a0e563246a27c425cf667d6ee8377684d5c4819f7ee9fa",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "4.6 + 8.7 * clamp(timeex() / 0.236, 0, 1) + 52.5 * clamp((timeex() - 0.236) / 0.236, 0, 1) + 78.5 * clamp((timeex() - 0.471) / 0.236, 0, 1) + 107.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 131.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -605,7 +643,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_WalkSpeed",
-								["UniqueID"] = "ccd33b6e9a5e8d7ade7daa68ae49840ef6c3ee475c75441d8cedf06213e7dd2b",
+								["UniqueID"] = "294ddeb2f7f297ea4fb8786cfec559dc0560ada9e9c7ac00329ab7f3aa2a12f0",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "4.6 + 8.7 * clamp(timeex() / 0.236, 0, 1) + 52.5 * clamp((timeex() - 0.236) / 0.236, 0, 1) + 78.5 * clamp((timeex() - 0.471) / 0.236, 0, 1) + 107.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 131.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -616,7 +654,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_DuckSpeed",
-								["UniqueID"] = "36d3768776571966d1ffa9be257c85f640225ba676e77777991d81ee3be3f141",
+								["UniqueID"] = "9963743bc727e2576dd47ef9b5104c23d8c7b95ffc2aa9c03a9926182f09016a",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "4.6 + 8.7 * clamp(timeex() / 0.236, 0, 1) + 52.5 * clamp((timeex() - 0.236) / 0.236, 0, 1) + 78.5 * clamp((timeex() - 0.471) / 0.236, 0, 1) + 107.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 131.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -626,7 +664,7 @@
 					},
 					["self"] = {
 						["Name"] = "RM_Driver_croll_Fwd",
-						["UniqueID"] = "9316760281cd9871b395ed55decc86093cf5b8e59f0d6f3989b6bd05518e549f",
+						["UniqueID"] = "11b82becc984275923deafdcba74a685ec428a0efe2c5befb8d811e428f1865d",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 						["StickToGround"] = true,
@@ -643,7 +681,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "RM_Drive_croll_Fwd",
-						["UniqueID"] = "f90a1d914bbbc1d17e9d573784fd1662141c648268a35a0d8b3c1cf838821149",
+						["UniqueID"] = "8b3b582285503e84bc3e6c96b6aa26bd146c3547aedd5f7ab41b2f3b09a1d45e",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -657,7 +695,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "SFX_Dash",
-						["UniqueID"] = "57a7c641d1a83e5fa24780312a7695ec98ed1c838c00248833447ebdd39f8059",
+						["UniqueID"] = "1d6d84bc0026e292e4f3034f086a6b0af9f759e274cc0661ec29116d34bbb73f",
 						["ClassName"] = "sound2",
 						["Path"] = "npc/fast_zombie/claw_miss1.wav",
 						["Volume"] = 0.85,
@@ -672,7 +710,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Impact_Delay",
-								["UniqueID"] = "e576327b34be4d259060ae5644c390d0daaca79253b23f26a933bed551e1f545",
+								["UniqueID"] = "233e9dca7e838d0ce17d012f87d43af8edcac3461f15f77a4d4e20ecfadca3c2",
 								["ClassName"] = "event",
 								["Event"] = "timerx",
 								["Operator"] = "below",
@@ -683,7 +721,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_Impact",
-						["UniqueID"] = "42be846371125666573986961ff3279ed221a03c15423150fea70f47af6d7093",
+						["UniqueID"] = "072dd04a0ad38df0749971bf968b420280d3e075685f86736a46dc48b9549a6e",
 						["ClassName"] = "sound2",
 						["Path"] = "physics/body/body_medium_impact_soft5.wav",
 						["Volume"] = 0.85,
@@ -695,7 +733,7 @@
 			},
 			["self"] = {
 				["Name"] = "Action_croll_Fwd",
-				["UniqueID"] = "def369cc56b69295f5be633f02de037e5f57c0961b7c144f86307572e47f750b",
+				["UniqueID"] = "c7bfa333a54125b47efce2918d7941bdb001e516a4299b4a269cc5a53f46cbda",
 				["ClassName"] = "group",
 			},
 		},
@@ -705,7 +743,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Latch_croll_bwd_1.18s",
-						["UniqueID"] = "bc0d836811f36f9d44f57c921037ba2b1da7249fc610cf90e99d71a4c1a054d0",
+						["UniqueID"] = "6e88701bc5dbf6de28d228a417f27af76c5f9d1b4240b8d4cf8daf918915076c",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -714,25 +752,63 @@
 					},
 				},
 				[2] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_FadeIn_0.04s",
+								["UniqueID"] = "8a17ead9c9c9cf6b3b88158b9ebaaf43c43b3b159f7f7bd962bb59bd80d25587",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "below",
+								["Arguments"] = "0.040@@1@@0",
+								["Invert"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_ReleaseEarly_1.04s",
+								["UniqueID"] = "f64b82c38017ce3d3bf0e02b7d6e405fc0d581f38ef057227ad9540bceae2b9f",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "above",
+								["Arguments"] = "1.038@@1@@0",
+								["Invert"] = false,
+							},
+						},
+					},
 					["self"] = {
-						["Name"] = "Override_Base_Idle",
-						["UniqueID"] = "eda42cf374eb51c00300efc3180d6b7b2d4974936bfa0bf1d567206436fbc843",
+						["Name"] = "RefPose_Lock_Sync",
+						["UniqueID"] = "ab045120590d99bb710f52059334ac91079cd77a334306a428db2ae814f1bd45",
 						["ClassName"] = "animation",
-						["SequenceName"] = "idle_all_01",
+						["SequenceName"] = "0",
 						["Rate"] = 0,
 						["OwnerCycle"] = false,
+						["ResetOnHide"] = true,
 					},
 				},
 				[3] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Unity_CrossFade_BonePower",
+								["UniqueID"] = "2a3ed9e4719bac1ad09d75cc2106b2ebb44cb6fc0c4dd1bab81214a4b514cfbf",
+								["ClassName"] = "proxy",
+								["VariableName"] = "BonePower",
+								["Expression"] = "min(clamp(timeex() / 0.100, 0, 1), clamp((1.163 - timeex()) / 0.140, 0, 1))",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+					},
 					["self"] = {
 						["Name"] = "Anim_croll_Bwd",
-						["UniqueID"] = "35823edebc0a878348fa90532c2dadab7d62bcd4c575d1f6cfcac9abec1b7874",
+						["UniqueID"] = "fe0f2848df8f887aaa315dd9abd1625ad2a0b7dee496295f4feca16fe3b472b5",
 						["ClassName"] = "custom_animation",
-						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e4ea635/combat_roll/croll_bwd_pac3_anim.txt",
-						["AnimationType"] = "gesture",
-						["BonePower"] = 1,
+						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@dfbd859/combat_roll/croll_bwd_pac3_anim.txt",
+						["AnimationType"] = "stance",
+						["BonePower"] = 0,
 						["Rate"] = 1.450,
 						["Offset"] = 0,
 						["StopOtherAnimations"] = true,
@@ -745,7 +821,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_RunSpeed",
-								["UniqueID"] = "3c7ed43498d9ad245672f299ef34363436e380ec3fba133a68f16daf9024cf89",
+								["UniqueID"] = "fe76a9a66d63b203b1d6e6d8277de79073d4caad1c6d927899d8dca161872699",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "117.6 + 129.3 * clamp(timeex() / 0.236, 0, 1) - 105.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 76.9 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 51.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 8.5 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -756,7 +832,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_SprintSpeed",
-								["UniqueID"] = "8feeac77786dccbd42f2739bc67c1844112b9a48448dee0ed427aec51946a62c",
+								["UniqueID"] = "ebe89c8ed4569c33434fb298e9271715ff38f1eeef971cf0f56ef5f5314ecd1d",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "117.6 + 129.3 * clamp(timeex() / 0.236, 0, 1) - 105.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 76.9 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 51.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 8.5 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -767,7 +843,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_WalkSpeed",
-								["UniqueID"] = "83c4508fe19b8f2d87b48564d9fc6abb9a71660817c10764ead9887bdc83cd7f",
+								["UniqueID"] = "2c6d68a3896157ca6e748ccb7679a839e2e2762475e3dbb9c7254c998b2467d8",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "117.6 + 129.3 * clamp(timeex() / 0.236, 0, 1) - 105.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 76.9 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 51.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 8.5 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -778,7 +854,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_DuckSpeed",
-								["UniqueID"] = "7954b728a58acf2abd5630ed32e79a08ea67e3b1694be311009e1754dac799d7",
+								["UniqueID"] = "d708272db7a3800819ced250a688d38f7ff4a23318a27786f4eddc9bea0a1b76",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "117.6 + 129.3 * clamp(timeex() / 0.236, 0, 1) - 105.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 76.9 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 51.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 8.5 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -788,7 +864,7 @@
 					},
 					["self"] = {
 						["Name"] = "RM_Driver_croll_Bwd",
-						["UniqueID"] = "60fb513b07807c3f155c58a5845677fad77186580aeb5c9960ba11470341d15a",
+						["UniqueID"] = "0b4f643207d67b8eb132b8588ce6217748ee603c10bdefb562460cbec88671d1",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 						["StickToGround"] = true,
@@ -805,7 +881,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "RM_Drive_croll_Bwd",
-						["UniqueID"] = "133a6f47ebb7e045f11a718a0939a1611c92409dd5811eb64ee485ba53b3dace",
+						["UniqueID"] = "c53865c4de5ed4707a2c3836b0d81764760c2fb900c1c4b7b37c22d81ef8be46",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -819,7 +895,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "SFX_Dash",
-						["UniqueID"] = "9f58b86540fb7140b0a9dc4fb75cce8d7218738fce277fcaa3145dad2987c7fe",
+						["UniqueID"] = "49cf33b252824cde2c2b8e32af392b1b9ff18046a46caee4678b97747610c419",
 						["ClassName"] = "sound2",
 						["Path"] = "npc/fast_zombie/claw_miss1.wav",
 						["Volume"] = 0.85,
@@ -834,7 +910,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Impact_Delay",
-								["UniqueID"] = "424d49bdc30389f96fe9371184bcd3e9dfae0e43f9e7230a653b8745427c6040",
+								["UniqueID"] = "3bcce8cfba3251169b091bf23844a263f0bacb32ef4472d58901f84fc5d5307b",
 								["ClassName"] = "event",
 								["Event"] = "timerx",
 								["Operator"] = "below",
@@ -845,7 +921,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_Impact",
-						["UniqueID"] = "0cfc7c06243a7d5df322647199a1f3d398b1defd07937e5dd3a9b45a63bffec4",
+						["UniqueID"] = "96ddd9648810a186eb3f32feefea82563c6192ffe48d2e120032c37e6b0c42c9",
 						["ClassName"] = "sound2",
 						["Path"] = "physics/body/body_medium_impact_soft5.wav",
 						["Volume"] = 0.85,
@@ -857,7 +933,7 @@
 			},
 			["self"] = {
 				["Name"] = "Action_croll_Bwd",
-				["UniqueID"] = "7085178653d39d057ce1f16de0d8228b43fc6e2ce1c7ddc5b86a63795cdd7e82",
+				["UniqueID"] = "8825d11f7709e434e627fb384c66540af31239fe4c59b18c27552f0b0dfb10cf",
 				["ClassName"] = "group",
 			},
 		},
@@ -867,7 +943,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Latch_croll_left_1.18s",
-						["UniqueID"] = "40f0aea6bfe723767c0db61bc47245fabe6cf0b8bb3716374d549128990f0413",
+						["UniqueID"] = "f08f302fc67f380de6248c7816c071b5bbd6754e31b61100442d9f98026566c8",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -876,25 +952,63 @@
 					},
 				},
 				[2] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_FadeIn_0.04s",
+								["UniqueID"] = "d4fe4201b5d9ff4e2243353fc3bdc5d75bcb003c208fd0ffe1f9f0bbd8cdd635",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "below",
+								["Arguments"] = "0.040@@1@@0",
+								["Invert"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_ReleaseEarly_1.04s",
+								["UniqueID"] = "7e697a3d37e996ad5b41dfa4368ceef394c42f8a5ac0d337d1a7ba97e3138c40",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "above",
+								["Arguments"] = "1.038@@1@@0",
+								["Invert"] = false,
+							},
+						},
+					},
 					["self"] = {
-						["Name"] = "Override_Base_Idle",
-						["UniqueID"] = "b047e6bc7b75d67748e99cade617cd9f536f80c1a0f8f355513263d310421c29",
+						["Name"] = "RefPose_Lock_Sync",
+						["UniqueID"] = "436155b9edad017d045d02200a9e33f47de67a7592fb77b225680d5c32c320c6",
 						["ClassName"] = "animation",
-						["SequenceName"] = "idle_all_01",
+						["SequenceName"] = "0",
 						["Rate"] = 0,
 						["OwnerCycle"] = false,
+						["ResetOnHide"] = true,
 					},
 				},
 				[3] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Unity_CrossFade_BonePower",
+								["UniqueID"] = "a70640e0e7c78785d8dcab7a47c517accdbb3c6b1f11ca38da139b1e49f51517",
+								["ClassName"] = "proxy",
+								["VariableName"] = "BonePower",
+								["Expression"] = "min(clamp(timeex() / 0.100, 0, 1), clamp((1.163 - timeex()) / 0.140, 0, 1))",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+					},
 					["self"] = {
 						["Name"] = "Anim_croll_Left",
-						["UniqueID"] = "07cd6b989b718e8acfb5eaa8a92fd887136178cddd697e91840fdfb0872a00cf",
+						["UniqueID"] = "b369c6005005464525f4d53f30e7dff789059e9e4713d6b578d5687520bf1c95",
 						["ClassName"] = "custom_animation",
-						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e4ea635/combat_roll/croll_left_pac3_anim.txt",
-						["AnimationType"] = "gesture",
-						["BonePower"] = 1,
+						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@dfbd859/combat_roll/croll_left_pac3_anim.txt",
+						["AnimationType"] = "stance",
+						["BonePower"] = 0,
 						["Rate"] = 1.450,
 						["Offset"] = 0,
 						["StopOtherAnimations"] = true,
@@ -907,7 +1021,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_RunSpeed",
-								["UniqueID"] = "6e843ca4d1fb7dd9871f6c73b66767d93560c7e1097b6c6c001949957e559baf",
+								["UniqueID"] = "32e97bf0d0e04196423ae265626c839fb493ef74d523bd1a569cb65a1410471d",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "166.0 + 67.5 * clamp(timeex() / 0.236, 0, 1) - 7.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 88.8 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 61.1 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 71.6 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -918,7 +1032,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_SprintSpeed",
-								["UniqueID"] = "1f50f3cdd59fdb02533de6f2eb7486b2ec775a8e71c36d629cb9952fa5eadca2",
+								["UniqueID"] = "b5ec2b935900ce738b0ef39b29bce56b1a608b4c2eba266d448319276e78eadb",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "166.0 + 67.5 * clamp(timeex() / 0.236, 0, 1) - 7.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 88.8 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 61.1 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 71.6 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -929,7 +1043,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_WalkSpeed",
-								["UniqueID"] = "223ad6c42a2f473dc4ee675510755b7b45bbf73105e1024fd2bd4f38095089d5",
+								["UniqueID"] = "980f08ce25ed3fed86f3722e3fcceb6f179a8907d3b870e1804afced865378ed",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "166.0 + 67.5 * clamp(timeex() / 0.236, 0, 1) - 7.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 88.8 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 61.1 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 71.6 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -940,7 +1054,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_DuckSpeed",
-								["UniqueID"] = "5165dbddba1b1c330b3adf5aad1f2ce8668bfadaefb29d9600fcad296b42ee6d",
+								["UniqueID"] = "f9f62ad0671d7efc8868b9d2f77b039c88be787d222e6523aee97de9c608e43f",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "166.0 + 67.5 * clamp(timeex() / 0.236, 0, 1) - 7.4 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 88.8 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 61.1 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 71.6 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -950,7 +1064,7 @@
 					},
 					["self"] = {
 						["Name"] = "RM_Driver_croll_Left",
-						["UniqueID"] = "26c6991c7b4fdc5465e7eff978b3694636fdff28ed5fcc337198e757022b7ece",
+						["UniqueID"] = "9c398f49ec4d94be30688c73fb169dd1790fb1766b8526905c3ceedeea028393",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 						["StickToGround"] = true,
@@ -967,7 +1081,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "RM_Drive_croll_Left",
-						["UniqueID"] = "76215a68811e9be5b6fb23548bd7aa76b58afe0d8be25cd71ebfdb5253255a7a",
+						["UniqueID"] = "e638303c1065198f34eb7e6e0b043c7489142e03c2c4712690b7a23c35f4571d",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -981,7 +1095,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "SFX_Dash",
-						["UniqueID"] = "17f8925bde06349aa7bd9da89024f3a9b2fcea11aa90d5ed9bec7327bf1a1a23",
+						["UniqueID"] = "56afd55bcf00d1f2b7411ff9dc3feefe03e24cda95844aa4f8e8af028ed4206d",
 						["ClassName"] = "sound2",
 						["Path"] = "npc/fast_zombie/claw_miss1.wav",
 						["Volume"] = 0.85,
@@ -996,7 +1110,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Impact_Delay",
-								["UniqueID"] = "02e38a969455e19db8d896320181e6b10fd55f7bf4de0fd3b38d04790e14ec55",
+								["UniqueID"] = "901b8468ae939066d8f9ea0767d8a70a17476133090a7b69e5f3193bd2ea506f",
 								["ClassName"] = "event",
 								["Event"] = "timerx",
 								["Operator"] = "below",
@@ -1007,7 +1121,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_Impact",
-						["UniqueID"] = "9e5252fc56b03d85fa3021c448a99953e0d75abc336cf6e7c665231b93575465",
+						["UniqueID"] = "851fa8276d0b124640a0529f04c3b3c35c8cade3f3f4dfa67a43ec5f32c59eec",
 						["ClassName"] = "sound2",
 						["Path"] = "physics/body/body_medium_impact_soft5.wav",
 						["Volume"] = 0.85,
@@ -1019,7 +1133,7 @@
 			},
 			["self"] = {
 				["Name"] = "Action_croll_Left",
-				["UniqueID"] = "c24954bf1bcc7977238fa849956ec5e1d05dac0192d25c72b60ccab5494548e5",
+				["UniqueID"] = "6847c6d017f6ba6106c68fabfa065b570794674eff75a8fb52933af0f143fffa",
 				["ClassName"] = "group",
 			},
 		},
@@ -1029,7 +1143,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Latch_croll_right_1.18s",
-						["UniqueID"] = "6db7471672e8f87b2ecb8961c63da52d429a662d647b0749b6e9a2dd220cec67",
+						["UniqueID"] = "a1f61358eeaa6e307788687f9ca874eaa58baa1946292c12e0dd5fb9cb20198e",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -1038,25 +1152,63 @@
 					},
 				},
 				[2] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_FadeIn_0.04s",
+								["UniqueID"] = "4a90eed54c044d6d1f725c87261e378857f439ef055f049e61793f5b2e66b14f",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "below",
+								["Arguments"] = "0.040@@1@@0",
+								["Invert"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "RefLock_ReleaseEarly_1.04s",
+								["UniqueID"] = "ac0e28567401ff1e1924513c2133abc8004744b38625c6618cb8a6d4f5821f66",
+								["ClassName"] = "event",
+								["Event"] = "timerx",
+								["Operator"] = "above",
+								["Arguments"] = "1.038@@1@@0",
+								["Invert"] = false,
+							},
+						},
+					},
 					["self"] = {
-						["Name"] = "Override_Base_Idle",
-						["UniqueID"] = "bb65e726335175b46e3703b7375745dfe470cdfe1bcf53e8d4011e975c985cb5",
+						["Name"] = "RefPose_Lock_Sync",
+						["UniqueID"] = "40e78b680b2f2c2ebc65d539fb698bdfe282afb0de535708d4c117dad1250d53",
 						["ClassName"] = "animation",
-						["SequenceName"] = "idle_all_01",
+						["SequenceName"] = "0",
 						["Rate"] = 0,
 						["OwnerCycle"] = false,
+						["ResetOnHide"] = true,
 					},
 				},
 				[3] = {
-					["children"] = {},
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Unity_CrossFade_BonePower",
+								["UniqueID"] = "5a0032a96bb1560a30c881afdce4f608dc2330d7e3d2c6e984dbff6ca24fa411",
+								["ClassName"] = "proxy",
+								["VariableName"] = "BonePower",
+								["Expression"] = "min(clamp(timeex() / 0.100, 0, 1), clamp((1.163 - timeex()) / 0.140, 0, 1))",
+								["ResetVelocitiesOnHide"] = true,
+							},
+						},
+					},
 					["self"] = {
 						["Name"] = "Anim_croll_Right",
-						["UniqueID"] = "83c9e121529fd210d3d0cddeeccafac13416ae11ab48f2afecd500fbb85a0385",
+						["UniqueID"] = "1d474867846e57d8a08e972b2d9f2dd9e1a2e8d55c3e6c10baf3529c8a2b8949",
 						["ClassName"] = "custom_animation",
-						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e4ea635/combat_roll/croll_right_pac3_anim.txt",
-						["AnimationType"] = "gesture",
-						["BonePower"] = 1,
+						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@dfbd859/combat_roll/croll_right_pac3_anim.txt",
+						["AnimationType"] = "stance",
+						["BonePower"] = 0,
 						["Rate"] = 1.450,
 						["Offset"] = 0,
 						["StopOtherAnimations"] = true,
@@ -1069,7 +1221,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_RunSpeed",
-								["UniqueID"] = "fa4eb4c2e5f66e0cbda6110235361577e1577093fbc4c563dda166d343ae954f",
+								["UniqueID"] = "777039add9f98c3001f61135ae7811bbc4d9f3e727e5ddefc14f44d650068bd6",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "198.7 + 25.3 * clamp(timeex() / 0.236, 0, 1) + 1.3 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 119.4 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 46.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 54.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -1080,7 +1232,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_SprintSpeed",
-								["UniqueID"] = "d0eb17c25a84004ce86cbc20dbf71fe9388b91e0172d5f3249f8d4305c76ce93",
+								["UniqueID"] = "4531d6d02651af29d84ecf9e2e4adab8331747530d38bfa6db56ab70597e3146",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "198.7 + 25.3 * clamp(timeex() / 0.236, 0, 1) + 1.3 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 119.4 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 46.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 54.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -1091,7 +1243,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_WalkSpeed",
-								["UniqueID"] = "48c6ba1bac1e4c76e42f1e92f5ab2b81404596e29cc7d562c662a9356f1955c9",
+								["UniqueID"] = "de98bbf1a4e73f0e984f8dd5de8546ca044db7c72d79a39d401d32a6ab3b97b0",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "198.7 + 25.3 * clamp(timeex() / 0.236, 0, 1) + 1.3 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 119.4 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 46.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 54.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -1102,7 +1254,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "RM_DuckSpeed",
-								["UniqueID"] = "3c9f6b00ed5b215792adb6c39bc1c6234bce34eb3c755b03a3f48ef952c16f2b",
+								["UniqueID"] = "e16e481c74c6a64864a8d3be464e44067aee0986aa804be637cb8bbbcb27f47d",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "198.7 + 25.3 * clamp(timeex() / 0.236, 0, 1) + 1.3 * clamp((timeex() - 0.236) / 0.236, 0, 1) - 119.4 * clamp((timeex() - 0.471) / 0.236, 0, 1) - 46.5 * clamp((timeex() - 0.707) / 0.236, 0, 1) - 54.9 * clamp((timeex() - 0.943) / 0.236, 0, 1)",
@@ -1112,7 +1264,7 @@
 					},
 					["self"] = {
 						["Name"] = "RM_Driver_croll_Right",
-						["UniqueID"] = "d8dfc83a0e50f03cb123ec4dc4f0d864a77f27792a5d1ffe4ed7b4660cb7c051",
+						["UniqueID"] = "4873e1b24563ecd043ee8509a25b625d3b9ccab5be4dd15daede7fc6a91118d6",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 						["StickToGround"] = true,
@@ -1129,7 +1281,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "RM_Drive_croll_Right",
-						["UniqueID"] = "11a98767891fda5fc95736569f2e98a702b426dc11e1ae5500aa9878677bad15",
+						["UniqueID"] = "4a8b3b4d2cfc73160fc15cc3dc1077dd9bb3c002d8d570113757e4ac8126920d",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -1143,7 +1295,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "SFX_Dash",
-						["UniqueID"] = "8e3f52832456d25c61a7885a001ea72fedd92d4ea28e2c2af1d3ba315066787f",
+						["UniqueID"] = "a64688dec3439e29e0a811c541081a5a41500f7b4bc140783ff1787211911bb4",
 						["ClassName"] = "sound2",
 						["Path"] = "npc/fast_zombie/claw_miss1.wav",
 						["Volume"] = 0.85,
@@ -1158,7 +1310,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Impact_Delay",
-								["UniqueID"] = "93222ad3602d47df35ca06f1db7f2f536f42a0effc708bf7b977f5c3cc6b1fe6",
+								["UniqueID"] = "d484a8ef5181a017fa014b85a9575a170b33f249ef8f69b3b1d4aa0f4cbf634b",
 								["ClassName"] = "event",
 								["Event"] = "timerx",
 								["Operator"] = "below",
@@ -1169,7 +1321,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_Impact",
-						["UniqueID"] = "11ba88d4c4ea4c467e0f60401df5da92ab0c7119f51b4de382f60a043e87df49",
+						["UniqueID"] = "0e673be73460037a78c6a9ae14fddfe1e724691739c3e2c7d516684e4d51b022",
 						["ClassName"] = "sound2",
 						["Path"] = "physics/body/body_medium_impact_soft5.wav",
 						["Volume"] = 0.85,
@@ -1181,14 +1333,41 @@
 			},
 			["self"] = {
 				["Name"] = "Action_croll_Right",
-				["UniqueID"] = "76d41d9c1c9f9607ce1ae326ac076976b997578e3134a924c73f3004e2a4fdbb",
+				["UniqueID"] = "af18f2212a0d72eb9a43ec5875a34c4790c44b90ebac2d1912146f47377a192e",
 				["ClassName"] = "group",
+			},
+		},
+		[6] = {
+			["children"] = {
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Toggle_Camera_V",
+						["UniqueID"] = "304deeb29a364c7e7891d3e1c7d339a73a2b29aba902e4a2fdca3ed7a5e22fc7",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "find simple",
+						["Arguments"] = "v@@0@@1@@0",
+						["Invert"] = false,
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "Action_TPS_Camera_NoHead",
+				["UniqueID"] = "cab517a5ca53994ffa3b722f6aea29dc26ea5df6cb321b37087526d6bf3833da",
+				["ClassName"] = "camera",
+				["Bone"] = "eyepos_eyeang",
+				["Position"] = Vector(-105, -16, 10),
+				["Angles"] = Angle(0, 0, 0),
+				["EyeAnglesLerp"] = 1,
+				["DrawViewModel"] = false,
+				["FOV"] = 82,
 			},
 		},
 	},
 	["self"] = {
-		["Name"] = "Unity_Combat_4Way_Roll",
-		["UniqueID"] = "8854c9e276c120deb40e1cd22362999ea557a608097d7999ef961f2bee6303fd",
+		["Name"] = "Unity_Combat_4Way_Roll_v2",
+		["UniqueID"] = "b103826ed40b1daedae900998f3f0204c137fe0e21eb555457c3ec6699bc3b71",
 		["ClassName"] = "group",
 		["OwnerName"] = "self",
 	},

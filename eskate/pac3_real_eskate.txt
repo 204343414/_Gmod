@@ -1,405 +1,201 @@
 [1] = {
 	["children"] = {
+		-- =====================================================================
+		-- [1] 一键上板 / 下板开关控制器 (按 [B] 切换骑行模式)
+		-- =====================================================================
 		[1] = {
 			["children"] = {
 				[1] = {
 					["children"] = {},
 					["self"] = {
-						["Name"] = "Toggle_Ride_G",
-						["UniqueID"] = "9560892191f23e888eee89e8cf0b60723c607cb4d833312d974814d9e7e7ad12",
+						["Name"] = "Key_B_ToggleBoard",
+						["UniqueID"] = "2162563749",
 						["ClassName"] = "event",
 						["Event"] = "button",
-						["Operator"] = "find simple",
-						["Arguments"] = "g@@0@@1@@0",
-						["Invert"] = false,
+						["Operator"] = "equal",
+						["Arguments"] = "b@@0@@0@@0",
+						["Invert"] = true,
 					},
 				},
 				[2] = {
-					["children"] = {
-				[1] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Marker_Front",
-								["UniqueID"] = "495e557f7734b1fc202511b02985697f8a85a6062b49a51e91e41fb17e9ccb92",
-								["ClassName"] = "model2",
-								["Model"] = "models/hunter/plates/plate.mdl",
-								["Alpha"] = 0,
-								["Scale"] = Vector(0.01, 0.01, 0.01),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "LaserProbe_Front",
-						["UniqueID"] = "0356f3320fc7b71ebddb82de84a7ec01f6efba521a0325c117cdb918e374c4a3",
-						["ClassName"] = "jiggle",
-						["Bone"] = "pos_ang",
-						["Position"] = Vector(20, 0, 24),
-						["Ground"] = true,
-						["JigglePosition"] = true,
-						["JiggleAngle"] = false,
-						["ConstrainX"] = true,
-						["ConstrainY"] = true,
-						["ConstrainZ"] = true,
-						["ConstrainSphere"] = 48,
-						["Strain"] = 0.01,
-						["Speed"] = 60,
-					},
-				},
-				[2] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Marker_Rear",
-								["UniqueID"] = "4ac630e4745c15b57710be52bc211e7c44f5087c1914f8bd5eb2d330d1d0a363",
-								["ClassName"] = "model2",
-								["Model"] = "models/hunter/plates/plate.mdl",
-								["Alpha"] = 0,
-								["Scale"] = Vector(0.01, 0.01, 0.01),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "LaserProbe_Rear",
-						["UniqueID"] = "cac8333346cc7fe511fa6e3c8727e598d8923002e1e3288d4e559ecad6bdcfe6",
-						["ClassName"] = "jiggle",
-						["Bone"] = "pos_ang",
-						["Position"] = Vector(-20, 0, 24),
-						["Ground"] = true,
-						["JigglePosition"] = true,
-						["JiggleAngle"] = false,
-						["ConstrainX"] = true,
-						["ConstrainY"] = true,
-						["ConstrainZ"] = true,
-						["ConstrainSphere"] = 48,
-						["Strain"] = 0.01,
-						["Speed"] = 60,
-					},
-				},
-				[3] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Marker_Left",
-								["UniqueID"] = "1622b675a70134b9be1d4c70057f20c07ad1839e6f48a7aa6b7875b6b02c7b11",
-								["ClassName"] = "model2",
-								["Model"] = "models/hunter/plates/plate.mdl",
-								["Alpha"] = 0,
-								["Scale"] = Vector(0.01, 0.01, 0.01),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "LaserProbe_Left",
-						["UniqueID"] = "17c4bbd383755f95da57891ef737dbade96d9cc3a05282d7d2278194e977d7ef",
-						["ClassName"] = "jiggle",
-						["Bone"] = "pos_ang",
-						["Position"] = Vector(0, 18, 24),
-						["Ground"] = true,
-						["JigglePosition"] = true,
-						["JiggleAngle"] = false,
-						["ConstrainX"] = true,
-						["ConstrainY"] = true,
-						["ConstrainZ"] = true,
-						["ConstrainSphere"] = 48,
-						["Strain"] = 0.01,
-						["Speed"] = 60,
-					},
-				},
-				[4] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Marker_Right",
-								["UniqueID"] = "ad0b7ba85dcaf801c10925743ae8f5fd0035afc5784dcfb3ca84ceee8b820691",
-								["ClassName"] = "model2",
-								["Model"] = "models/hunter/plates/plate.mdl",
-								["Alpha"] = 0,
-								["Scale"] = Vector(0.01, 0.01, 0.01),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "LaserProbe_Right",
-						["UniqueID"] = "ea20da02da2f7ce4d85df103e0d17e780044f0f6f16a9e04fc1ce0886362853b",
-						["ClassName"] = "jiggle",
-						["Bone"] = "pos_ang",
-						["Position"] = Vector(0, -18, 24),
-						["Ground"] = true,
-						["JigglePosition"] = true,
-						["JiggleAngle"] = false,
-						["ConstrainX"] = true,
-						["ConstrainY"] = true,
-						["ConstrainZ"] = true,
-						["ConstrainSphere"] = 48,
-						["Strain"] = 0.01,
-						["Speed"] = 60,
-					},
-				},
-					},
-					["self"] = {
-						["Name"] = "Slope_Laser_Sensors_4Pt",
-						["UniqueID"] = "2b2773a1eee3c226eda511f3569ff9643db12d9840c5b776c0fbf5d5ada4d796",
-						["ClassName"] = "group",
-					},
-				},
-				[3] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Sensor_IsOnGround",
-								["UniqueID"] = "94ba24676e050454fd1374cf9faa4908e6e97f845caf6e8d48317ab4be115b1d",
-								["ClassName"] = "event",
-								["Event"] = "is_on_ground",
-								["Invert"] = false,
-								["AffectChildrenOnly"] = true,
-							},
-						},
-						[2] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Slope_Align_PitchRoll",
-								["UniqueID"] = "efa0aa15bfafb5b3e6924b74790394b247690fd58e7c1cf219f659f3e6b4bb48",
-								["ClassName"] = "proxy",
-								["VariableName"] = "Angles",
-								["Expression"] = "if_event('94ba24676e050454fd1374cf9faa4908e6e97f845caf6e8d48317ab4be115b1d', clamp(deg(atan(clamp(delta_z('4ac630e4745c15b57710be52bc211e7c44f5087c1914f8bd5eb2d330d1d0a363', '495e557f7734b1fc202511b02985697f8a85a6062b49a51e91e41fb17e9ccb92'), -36, 36) / 40)) * -1, -42, 42), clamp(owner_velocity_up() * 6.5, -28, 28)), 0, if_event('94ba24676e050454fd1374cf9faa4908e6e97f845caf6e8d48317ab4be115b1d', clamp(deg(atan(clamp(delta_z('ad0b7ba85dcaf801c10925743ae8f5fd0035afc5784dcfb3ca84ceee8b820691', '1622b675a70134b9be1d4c70057f20c07ad1839e6f48a7aa6b7875b6b02c7b11'), -24, 24) / 36)), -35, 35) + clamp(-owner_velocity_right() * 2.8, -14, 14), clamp(-owner_velocity_right() * 2.5, -18, 18))",
-								["ZeroEyePitch"] = true,
-								["ResetVelocitiesOnHide"] = false,
-								["VelocityRoughness"] = 12,
-							},
-						},
-						[3] = {
-							["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Deck_Frosted",
-								["UniqueID"] = "061e11b30d033e575c51594013060f6fdc81e7a8ef384386b132473cc976cf4d",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_deck.obj",
-								["ForceObjUrl"] = true,
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.24, 0.19, 0.27),
-								["Alpha"] = 0.86,
-							},
-						},
-						[2] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Hardware_VESC_Dual6374",
-								["UniqueID"] = "4a969246fd4eabb8187db34b254b23d998284e0bb3b874a72a745f2943fb7fbd",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_hardware.obj",
-								["ForceObjUrl"] = true,
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.14, 0.15, 0.17),
-							},
-						},
-						[3] = {
-							["children"] = {
-								[1] = {
-									["children"] = {},
-									["self"] = {
-										["Name"] = "Spin_FL",
-										["UniqueID"] = "e1a9718d6cd6c64341891bf22ac0f85a6c454ac7d5a34bad178720653781488e",
-										["ClassName"] = "proxy",
-										["VariableName"] = "Angles",
-										["Expression"] = "(-1041.74 * owner_velocity_forward_increase()) % 360, 0, 0",
-										["ZeroEyePitch"] = true,
-										["ResetVelocitiesOnHide"] = false,
-										["VelocityRoughness"] = 20,
-									},
-								},
-							},
-							["self"] = {
-								["Name"] = "Wheel_FL",
-								["UniqueID"] = "71a24587890e1cfdd8d036b85321bf8fcd39a2b26e5387cb0b1159cbc4f15590",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(13.2, 6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[4] = {
-							["children"] = {
-								[1] = {
-									["children"] = {},
-									["self"] = {
-										["Name"] = "Spin_FR",
-										["UniqueID"] = "c63e9aab5fe009e99651ebb204ab36c9a8cf30895772ff050f48a6ab04148a0a",
-										["ClassName"] = "proxy",
-										["VariableName"] = "Angles",
-										["Expression"] = "(-1041.74 * owner_velocity_forward_increase()) % 360, 0, 0",
-										["ZeroEyePitch"] = true,
-										["ResetVelocitiesOnHide"] = false,
-										["VelocityRoughness"] = 20,
-									},
-								},
-							},
-							["self"] = {
-								["Name"] = "Wheel_FR",
-								["UniqueID"] = "a93213f723e7b9463516a18542b0fad8fbc9018998b23eeea23dad854277e957",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(13.2, -6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[5] = {
-							["children"] = {
-								[1] = {
-									["children"] = {},
-									["self"] = {
-										["Name"] = "Spin_RL",
-										["UniqueID"] = "e202c94c5822bba62ee4f91ca11bd357a0e4f6fe5b980746801b1d85b0959a47",
-										["ClassName"] = "proxy",
-										["VariableName"] = "Angles",
-										["Expression"] = "(-1041.74 * owner_velocity_forward_increase()) % 360, 0, 0",
-										["ZeroEyePitch"] = true,
-										["ResetVelocitiesOnHide"] = false,
-										["VelocityRoughness"] = 20,
-									},
-								},
-							},
-							["self"] = {
-								["Name"] = "Wheel_RL",
-								["UniqueID"] = "3ea49f91f1e62448cda7644a0a3ec38f33e18ce12e37fa0cebdef1fe06e6cd62",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(-13.2, 6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[6] = {
-							["children"] = {
-								[1] = {
-									["children"] = {},
-									["self"] = {
-										["Name"] = "Spin_RR",
-										["UniqueID"] = "d18609daf4800576c4bbd7a09f61406adb7548a60870e1e9c89a2e6a9fa5932a",
-										["ClassName"] = "proxy",
-										["VariableName"] = "Angles",
-										["Expression"] = "(-1041.74 * owner_velocity_forward_increase()) % 360, 0, 0",
-										["ZeroEyePitch"] = true,
-										["ResetVelocitiesOnHide"] = false,
-										["VelocityRoughness"] = 20,
-									},
-								},
-							},
-							["self"] = {
-								["Name"] = "Wheel_RR",
-								["UniqueID"] = "13bf868477c1ff4f75e9ffe90833b4d1e19293434869fb75b858c0e7046ec7ad",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(-13.2, -6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[7] = {
-							["children"] = {
-								[1] = {
-									["children"] = {},
-									["self"] = {
-										["Name"] = "Brake_S_Held",
-										["UniqueID"] = "7190dd334e49f44bdfdc0f6e385e9bf73aac9fcdfb43260364fcd747b605f63c",
-										["ClassName"] = "event",
-										["Event"] = "button",
-										["Operator"] = "find simple",
-										["Arguments"] = "s@@0@@0@@0",
-										["Invert"] = true,
-									},
-								},
-							},
-							["self"] = {
-								["Name"] = "Brake_Tail_LED",
-								["UniqueID"] = "31b8e31c3c00d58e0a597275be72bfb76a6ef80afa6cca58d28b01901c81acfc",
-								["ClassName"] = "sprite",
-								["Position"] = Vector(-20.4, 0, 3.3),
-								["SizeX"] = 10,
-								["SizeY"] = 4,
-								["Color"] = Vector(255, 25, 25),
-								["Alpha"] = 0.9,
-							},
-						},
-							},
-							["self"] = {
-								["Name"] = "Board_Suspension_Smooth",
-								["UniqueID"] = "d75443b27a81e4f3b65b669b9797bf58c5f8683b1b7746505f008eb490d5e3ac",
-								["ClassName"] = "jiggle",
-								["JigglePosition"] = false,
-								["JiggleAngle"] = true,
-								["ConstrainYaw"] = true,
-								["Strain"] = 0.45,
-								["Speed"] = 22,
-								["ClampAngles"] = true,
-								["AngleClampAmount"] = Vector(45, 5, 38),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "Board_Slope_Pivot",
-						["UniqueID"] = "33426616f174a2ccc1786876fffccc24e3e09f737733d07aa239fec1f19a22d3",
-						["ClassName"] = "model2",
-						["Bone"] = "pos_ang",
-						["Model"] = "models/hunter/plates/plate.mdl",
-						["Alpha"] = 0,
-						["Scale"] = Vector(1, 1, 1),
-						["Position"] = Vector(0, 0, 0),
-					},
-				},
-				[4] = {
 					["children"] = {},
 					["self"] = {
+						["Name"] = "Cmd_Toggle_ESkate",
+						["UniqueID"] = "1087944444",
+						["ClassName"] = "command",
+						["ExecuteOnWear"] = false,
+						["ExecuteOnShow"] = true,
+						["String"] = "pac_event eskate_toggle 2",
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "Trigger_Toggle_ESkate_[B]",
+				["UniqueID"] = "736453027",
+				["ClassName"] = "group",
+			},
+		},
+
+		-- =====================================================================
+		-- [2] 第三人称滑板追随视角开关 (按 [V] 切换, 绝不绑头!)
+		-- =====================================================================
+		[2] = {
+			["children"] = {
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Key_V_ToggleCam",
+						["UniqueID"] = "1735710930",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "equal",
+						["Arguments"] = "v@@0@@0@@0",
+						["Invert"] = true,
+					},
+				},
+				[2] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Cmd_Toggle_ESkateCam",
+						["UniqueID"] = "1365515236",
+						["ClassName"] = "command",
+						["ExecuteOnWear"] = false,
+						["ExecuteOnShow"] = true,
+						["String"] = "pac_event eskate_cam_toggle 2",
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "Trigger_Toggle_ChaseCam_[V]",
+				["UniqueID"] = "3890325955",
+				["ClassName"] = "group",
+			},
+		},
+
+		[3] = {
+			["children"] = {
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Cam_State_Check",
+						["UniqueID"] = "2966757925",
+						["ClassName"] = "event",
+						["Event"] = "command",
+						["Operator"] = "equal",
+						["Arguments"] = "eskate_cam_toggle@@0@@0",
+						["Invert"] = true,
+					},
+				},
+				[2] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "ESkate_Smooth_ChaseCam",
+						["UniqueID"] = "3978920349",
+						["ClassName"] = "camera",
+						["Bone"] = "eyepos_eyeang",
+						["Position"] = Vector(-92, -16, 12),
+						["Angles"] = Angle(5, 0, 0),
+						["EyeAnglesLerp"] = 0.88,
+						["DrawViewModel"] = false,
+						["FOV"] = 92,
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "ESkate_Chase_Camera_Group",
+				["UniqueID"] = "694716624",
+				["ClassName"] = "group",
+			},
+		},
+
+		-- =====================================================================
+		-- [4] 电动滑板激活主系统 (按 [B] 上板后全部生效)
+		-- =====================================================================
+		[4] = {
+			["children"] = {
+				-- [4.1] 激活门控事件
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "ESkate_Active_Gate",
+						["UniqueID"] = "3268999427",
+						["ClassName"] = "event",
+						["Event"] = "command",
+						["Operator"] = "equal",
+						["Arguments"] = "eskate_toggle@@0@@0",
+						["Invert"] = true,
+					},
+				},
+
+				-- [4.2] A / D 压弯转向信号采集器 (AffectChildrenOnly=true, 永不隐藏父节点!)
+				[2] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Event_Carve_Left_A",
+						["UniqueID"] = "3165535333",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "equal",
+						["Arguments"] = "a@@0@@0@@0",
+						["Invert"] = true,
+						["AffectChildrenOnly"] = true,
+					},
+				},
+				[3] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Event_Carve_Right_D",
+						["UniqueID"] = "2594525587",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "equal",
+						["Arguments"] = "d@@0@@0@@0",
+						["Invert"] = true,
+						["AffectChildrenOnly"] = true,
+					},
+				},
+
+				-- [4.3] 真实地面轴承滑行物理 + 邪修动态视角阻尼 (RollAmount=0 根治歪屏!)
+				[4] = {
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "SoftDPI_VelocityToViewAngles",
+								["UniqueID"] = "2618984882",
+								["ClassName"] = "proxy",
+								["VariableName"] = "VelocityToViewAngles",
+								["Expression"] = "clamp((owner_velocity_length() - 0.8) * 0.032, 0, 0.075)",
+							},
+						},
+					},
+					["self"] = {
 						["Name"] = "ESkate_RealWheel_Physics",
-						["UniqueID"] = "b0ec1340c6292a4cdb62b7e730f47057b70883eae45894f3e21e9d5265710a58",
+						["UniqueID"] = "884192086",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 						["StickToGround"] = true,
-						["Gravity"] = Vector(0, 0, -600),
+						["AllowZVelocity"] = false,
 						["GroundFriction"] = 0.048,
-						["AirFriction"] = 0.01,
-						["StrafingStrengthMultiplier"] = 0.45,
-						["RollAmount"] = 0.12,
-						["JumpHeight"] = 230,
-						["WalkSpeed"] = 180,
-						["RunSpeed"] = 360.0,
-						["SprintSpeed"] = 580.0,
-						["DuckSpeed"] = 140,
-						["MaxGroundSpeed"] = 700,
-						["MaxAirSpeed"] = 650,
+						["AirFriction"] = 0.012,
+						["RunSpeed"] = 340.0,
+						["SprintSpeed"] = 480.0,
+						["WalkSpeed"] = 160.0,
+						["DuckSpeed"] = 180,
+						["MaxGroundSpeed"] = 620,
+						["MaxAirSpeed"] = 520,
+						["JumpHeight"] = 260.0,
+						["RollAmount"] = 0,
+						["VelocityToViewAngles"] = 0,
 					},
 				},
+
+				-- [4.4] 零延迟底座锁 + 真实 Mixamo 3 态滑板骑手动作 (巡航 / Shift低伏 / Space跳跃Ollie!)
 				[5] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "RefLock_FadeIn",
-								["UniqueID"] = "f133f7b6e4816d855e52190d4a382a8d0daa8c8090d7440646af0a8a298375a5",
-								["ClassName"] = "event",
-								["Event"] = "timerx",
-								["Operator"] = "below",
-								["Arguments"] = "0.05@@1@@0",
-								["Invert"] = false,
-							},
-						},
-					},
+					["children"] = {},
 					["self"] = {
 						["Name"] = "RefPose_Lock_Ride",
-						["UniqueID"] = "d7725f201366e7446719f4afbf20eab83079630b19c4620ab273f3418d27eaf4",
+						["UniqueID"] = "3408939366",
 						["ClassName"] = "animation",
 						["SequenceName"] = "0",
 						["Rate"] = 0,
@@ -409,78 +205,586 @@
 				},
 				[6] = {
 					["children"] = {
+						-- 默认巡航态：地面 且 未按Shift
 						[1] = {
-							["children"] = {},
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Hide_On_Shift",
+										["UniqueID"] = "1774128132",
+										["ClassName"] = "event",
+										["Event"] = "button",
+										["Operator"] = "equal",
+										["Arguments"] = "lshift@@0@@0@@0",
+										["Invert"] = false,
+									},
+								},
+								[2] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Hide_In_Air",
+										["UniqueID"] = "795242584",
+										["ClassName"] = "event",
+										["Event"] = "is_on_ground",
+										["Operator"] = "find simple",
+										["Arguments"] = "",
+										["Invert"] = true,
+									},
+								},
+							},
 							["self"] = {
-								["Name"] = "Stance_Smooth_FadeIn",
-								["UniqueID"] = "803e3567e2c17ca649d0b1d93b796bc49990080f2e0f549e66ce93decc70e60a",
-								["ClassName"] = "proxy",
-								["VariableName"] = "BonePower",
-								["Expression"] = "clamp(timeex() / 0.14, 0, 1)",
-								["ResetVelocitiesOnHide"] = true,
+								["Name"] = "Mixamo_ESkate_Ride",
+								["UniqueID"] = "1134795752",
+								["ClassName"] = "custom_animation",
+								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_ride_pac3_anim.txt",
+								["AnimationType"] = "stance",
+								["BonePower"] = 1,
+								["Rate"] = 1.0,
+								["StopOtherAnimations"] = true,
+								["StopOnHide"] = true,
+							},
+						},
+						-- 极速低伏态：地面 且 按住 Shift
+						[2] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Show_On_Shift",
+										["UniqueID"] = "838621222",
+										["ClassName"] = "event",
+										["Event"] = "button",
+										["Operator"] = "equal",
+										["Arguments"] = "lshift@@0@@0@@0",
+										["Invert"] = true,
+									},
+								},
+								[2] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Crouch_OnGround",
+										["UniqueID"] = "2127524313",
+										["ClassName"] = "event",
+										["Event"] = "is_on_ground",
+										["Operator"] = "find simple",
+										["Arguments"] = "",
+										["Invert"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "Mixamo_ESkate_Crouch_Turbo",
+								["UniqueID"] = "2266152170",
+								["ClassName"] = "custom_animation",
+								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_crouch_pac3_anim.txt",
+								["AnimationType"] = "stance",
+								["BonePower"] = 1,
+								["Rate"] = 1.0,
+								["StopOtherAnimations"] = true,
+								["StopOnHide"] = true,
+							},
+						},
+						-- 腾空 Ollie 跳跃态：离地 (is_on_ground == false)
+						[3] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Show_In_Air",
+										["UniqueID"] = "1237821946",
+										["ClassName"] = "event",
+										["Event"] = "is_on_ground",
+										["Operator"] = "find simple",
+										["Arguments"] = "",
+										["Invert"] = false,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "Mixamo_ESkate_Ollie_Jump",
+								["UniqueID"] = "1707057114",
+								["ClassName"] = "custom_animation",
+								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_jump_pac3_anim.txt",
+								["AnimationType"] = "stance",
+								["BonePower"] = 1,
+								["Rate"] = 1.45,
+								["StopOtherAnimations"] = true,
+								["StopOnHide"] = true,
 							},
 						},
 					},
 					["self"] = {
-						["Name"] = "Rider_Regular_Stance",
-						["UniqueID"] = "3a58c80c8d7aabc9038f9e1f03ee34e60ea4818f2a05d3f39b522e5b65f22cf4",
-						["ClassName"] = "custom_animation",
-						["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_stance_pac3_anim.txt",
-						["AnimationType"] = "stance",
-						["BonePower"] = 0,
-						["Rate"] = 1,
-						["StopOtherAnimations"] = false,
-						["StopOnHide"] = true,
+						["Name"] = "Mixamo_Rider_AnimStateMachine",
+						["UniqueID"] = "1190287124",
+						["ClassName"] = "group",
 					},
 				},
+
+				-- [4.5] 核心零俯仰水平基座 Yaw_Only_Base (Bone="pos_noang" + 水平 EyeYaw!)
+				--       彻底终结 v1 抬头/低头板头插地 Bug！所有探针与滑板机械树均挂在此下！
 				[7] = {
-					["children"] = {},
+					["children"] = {
+						-- 仅跟随水平视角 Yaw，Pitch 与 Roll 永久为 0！
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "YawOnly_Lock",
+								["UniqueID"] = "3311771679",
+								["ClassName"] = "proxy",
+								["VariableName"] = "Angles",
+								["Expression"] = "0, owner_eye_angle_yaw() * 90, 0",
+							},
+						},
+						-- 4 根零俯仰激光贴地探针 (位于 ±20 X / ±18 Y, 完全避开玩家自身碰撞盒)
+						[2] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "LaserProbe_Front_ZMarker",
+										["UniqueID"] = "231407017",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "LaserProbe_Front",
+								["UniqueID"] = "1768862993",
+								["ClassName"] = "jiggle",
+								["Position"] = Vector(20.0, 0.0, 24),
+								["Ground"] = true,
+								["Speed"] = 25,
+								["Strain"] = 0.05,
+								["StopRadius"] = 0,
+								["ConstrainX"] = false,
+								["ConstrainY"] = false,
+								["ConstrainZ"] = false,
+								["LocalVelocity"] = false,
+								["ResetOnHide"] = true,
+							}
+						},
+						[3] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "LaserProbe_Back_ZMarker",
+										["UniqueID"] = "2913605496",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "LaserProbe_Back",
+								["UniqueID"] = "1850068323",
+								["ClassName"] = "jiggle",
+								["Position"] = Vector(-20.0, 0.0, 24),
+								["Ground"] = true,
+								["Speed"] = 25,
+								["Strain"] = 0.05,
+								["StopRadius"] = 0,
+								["ConstrainX"] = false,
+								["ConstrainY"] = false,
+								["ConstrainZ"] = false,
+								["LocalVelocity"] = false,
+								["ResetOnHide"] = true,
+							}
+						},
+						[4] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "LaserProbe_Left_ZMarker",
+										["UniqueID"] = "3362777845",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "LaserProbe_Left",
+								["UniqueID"] = "1422918773",
+								["ClassName"] = "jiggle",
+								["Position"] = Vector(0.0, 18.0, 24),
+								["Ground"] = true,
+								["Speed"] = 25,
+								["Strain"] = 0.05,
+								["StopRadius"] = 0,
+								["ConstrainX"] = false,
+								["ConstrainY"] = false,
+								["ConstrainZ"] = false,
+								["LocalVelocity"] = false,
+								["ResetOnHide"] = true,
+							}
+						},
+						[5] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "LaserProbe_Right_ZMarker",
+										["UniqueID"] = "2808572711",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "LaserProbe_Right",
+								["UniqueID"] = "623789757",
+								["ClassName"] = "jiggle",
+								["Position"] = Vector(0.0, -18.0, 24),
+								["Ground"] = true,
+								["Speed"] = 25,
+								["Strain"] = 0.05,
+								["StopRadius"] = 0,
+								["ConstrainX"] = false,
+								["ConstrainY"] = false,
+								["ConstrainZ"] = false,
+								["LocalVelocity"] = false,
+								["ResetOnHide"] = true,
+							}
+						},
+
+						-- [4.5.6] 坡面自适应 + 弯道偏航中心节点 Board_Slope_Pivot
+						[6] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_Slope_And_CurveYaw",
+										["UniqueID"] = "762016444",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Angles",
+										["Expression"] = "clamp(atan(delta_z("2913605496","231407017") / 40) * 57.2958, -40, 40), lerp(0.12, feedback_y(), clamp(owner_velocity_right() * 3.8, -22, 22)), clamp(atan(delta_z("3362777845","2808572711") / 36) * 57.2958, -32, 32)",
+									},
+								},
+
+								-- -------------------------------------------------------------
+								-- (A) 板面左右歪头压弯枢纽 Deck_Carve_Roll_Pivot (±15° Roll!)
+								--     板面 + VESC散热盒 + 桥架底座随压弯向弯心优雅歪头！
+								-- -------------------------------------------------------------
+								[2] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Proxy_Deck_Carve_Lean",
+												["UniqueID"] = "1823496639",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "0, 0, lerp(0.14, feedback_z(), (((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)) + (1 - abs((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 15)",
+											},
+										},
+										-- 磨砂半透明暗紫板面 (支持 --import-model 一键热替换美工队模型!)
+										[2] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Deck_Smoky_Frosted_Purple",
+												["UniqueID"] = "1205850205",
+												["ClassName"] = "model2",
+												["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_deck.obj",
+												["ForceObjUrl"] = true,
+												["Position"] = Vector(0, 0, -2.75),
+												["Material"] = "models/debug/debugwhite",
+												["Color"] = Vector(0.18, 0.12, 0.25),
+												["Alpha"] = 0.86,
+												["Roughness"] = 0.36,
+												["Metallic"] = 0.12,
+											},
+										},
+										-- CNC 翅片黑铝 VESC 盒 + XT60 + 电池舱 + 桥架底座
+										[3] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Top_ESC_VESC_Baseplates",
+												["UniqueID"] = "3565930421",
+												["ClassName"] = "model2",
+												["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_top_esc.obj",
+												["ForceObjUrl"] = true,
+												["Position"] = Vector(0, 0, -2.75),
+												["Material"] = "models/debug/debugwhite",
+												["Color"] = Vector(0.10, 0.10, 0.12),
+												["Metallic"] = 0.65,
+												["Roughness"] = 0.35,
+											},
+										},
+									},
+									["self"] = {
+										["Name"] = "Deck_Carve_Roll_Pivot",
+										["UniqueID"] = "3040683985",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Position"] = Vector(0, 0, 2.75),
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+
+								-- -------------------------------------------------------------
+								-- (B) 独立贴地前桥转向总成 Front_Truck_Steer_Pivot
+								--     不随板面歪头 -> 前两轮死死贴紧地面，只绕 Z 轴正打角 ±22°！
+								-- -------------------------------------------------------------
+								[3] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Proxy_Front_Truck_Steer",
+												["UniqueID"] = "2270259968",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)) + (1 - abs((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * -22), 0",
+											},
+										},
+										[2] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Front_DKP_Hanger_Mesh",
+												["UniqueID"] = "3440204719",
+												["ClassName"] = "model2",
+												["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_front_truck.obj",
+												["ForceObjUrl"] = true,
+												["Material"] = "models/debug/debugwhite",
+												["Color"] = Vector(0.18, 0.19, 0.22),
+												["Metallic"] = 0.78,
+												["Roughness"] = 0.28,
+											},
+										},
+										[3] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "WheelSpin_FL",
+												["UniqueID"] = "729398000",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
+												["ResetVelocitiesOnHide"] = false,
+											},
+										},
+									},
+									["self"] = {
+										["Name"] = "Cloudwheel105_FL",
+										["UniqueID"] = "1459042985",
+										["ClassName"] = "model2",
+										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
+										["ForceObjUrl"] = true,
+										["Position"] = Vector(0, 5.75, 0),
+										["Material"] = "models/debug/debugwhite",
+										["Color"] = Vector(0.11, 0.11, 0.12),
+										["Roughness"] = 0.72,
+										["Alpha"] = 1,
+									}
+										},
+										[4] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "WheelSpin_FR",
+												["UniqueID"] = "1078650407",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
+												["ResetVelocitiesOnHide"] = false,
+											},
+										},
+									},
+									["self"] = {
+										["Name"] = "Cloudwheel105_FR",
+										["UniqueID"] = "2957828512",
+										["ClassName"] = "model2",
+										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
+										["ForceObjUrl"] = true,
+										["Position"] = Vector(0, -5.75, 0),
+										["Material"] = "models/debug/debugwhite",
+										["Color"] = Vector(0.11, 0.11, 0.12),
+										["Roughness"] = 0.72,
+										["Alpha"] = 1,
+									}
+										},
+									},
+									["self"] = {
+										["Name"] = "Front_Truck_Steer_Pivot",
+										["UniqueID"] = "861796556",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Position"] = Vector(11.8, 0, 2.75),
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+
+								-- -------------------------------------------------------------
+								-- (C) 独立贴地后桥 + 双 6374 电机驱动总成 Rear_Truck_Steer_Pivot
+								--     不随板面歪头 -> 后两轮死死贴紧地面，绕 Z 轴反向打角 ∓13°！
+								-- -------------------------------------------------------------
+								[4] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Proxy_Rear_Truck_CounterSteer",
+												["UniqueID"] = "2319719503",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)) + (1 - abs((if_event("2594525587", 1, 0) - if_event("3165535333", 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 13), 0",
+											},
+										},
+										[2] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "Rear_Dual6374_BeltDrive_BashGuard",
+												["UniqueID"] = "659023228",
+												["ClassName"] = "model2",
+												["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_rear_drive.obj",
+												["ForceObjUrl"] = true,
+												["Material"] = "models/debug/debugwhite",
+												["Color"] = Vector(0.24, 0.25, 0.28),
+												["Metallic"] = 0.82,
+												["Roughness"] = 0.25,
+											},
+										},
+										[3] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "WheelSpin_RL",
+												["UniqueID"] = "1101628045",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
+												["ResetVelocitiesOnHide"] = false,
+											},
+										},
+									},
+									["self"] = {
+										["Name"] = "Cloudwheel105_RL",
+										["UniqueID"] = "3139734546",
+										["ClassName"] = "model2",
+										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
+										["ForceObjUrl"] = true,
+										["Position"] = Vector(0, 5.75, 0),
+										["Material"] = "models/debug/debugwhite",
+										["Color"] = Vector(0.11, 0.11, 0.12),
+										["Roughness"] = 0.72,
+										["Alpha"] = 1,
+									}
+										},
+										[4] = {
+									["children"] = {
+										[1] = {
+											["children"] = {},
+											["self"] = {
+												["Name"] = "WheelSpin_RR",
+												["UniqueID"] = "3617710843",
+												["ClassName"] = "proxy",
+												["VariableName"] = "Angles",
+												["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
+												["ResetVelocitiesOnHide"] = false,
+											},
+										},
+									},
+									["self"] = {
+										["Name"] = "Cloudwheel105_RR",
+										["UniqueID"] = "2436250271",
+										["ClassName"] = "model2",
+										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
+										["ForceObjUrl"] = true,
+										["Position"] = Vector(0, -5.75, 0),
+										["Material"] = "models/debug/debugwhite",
+										["Color"] = Vector(0.11, 0.11, 0.12),
+										["Roughness"] = 0.72,
+										["Alpha"] = 1,
+									}
+										},
+									},
+									["self"] = {
+										["Name"] = "Rear_Truck_Steer_Pivot",
+										["UniqueID"] = "1311708392",
+										["ClassName"] = "model2",
+										["Model"] = "models/pac/default.mdl",
+										["Position"] = Vector(-11.8, 0, 2.75),
+										["Alpha"] = 0,
+										["Size"] = 1,
+										["Scale"] = Vector(1, 1, 1),
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "Board_Slope_Pivot",
+								["UniqueID"] = "844641029",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Alpha"] = 0,
+								["Size"] = 1,
+								["Scale"] = Vector(1, 1, 1),
+							},
+						},
+					},
 					["self"] = {
-						["Name"] = "Handheld_BT_Remote",
-						["UniqueID"] = "3288903826385148b73e7cf12cd3aa838cf72b7f23e805eebc52ae144927a525",
+						["Name"] = "Yaw_Only_Base",
+						["UniqueID"] = "4062416575",
 						["ClassName"] = "model2",
-						["Bone"] = "right hand",
-						["Model"] = "models/hunter/blocks/cube025x025x025.mdl",
-						["Position"] = Vector(3.2, -1.2, -0.5),
-						["Angles"] = Angle(15, 20, -10),
-						["Scale"] = Vector(0.18, 0.12, 0.38),
-						["Material"] = "models/debug/debugwhite",
-						["Color"] = Vector(0.12, 0.13, 0.16),
+						["Model"] = "models/pac/default.mdl",
+						["Bone"] = "pos_noang",
+						["Alpha"] = 0,
+						["Size"] = 1,
+						["Scale"] = Vector(1, 1, 1),
 					},
 				},
+
+				-- [4.6] 真实 6374 双无刷电机 VESC FOC 变频啸叫音效
 				[8] = {
 					["children"] = {
 						[1] = {
 							["children"] = {},
 							["self"] = {
-								["Name"] = "Motor_Pitch_BySpeed",
-								["UniqueID"] = "97d18860d4f13b33f110b3ff2009c385c20eff73f458944789c00d3cd91ada20",
+								["Name"] = "VESC_Motor_Pitch",
+								["UniqueID"] = "2958712605",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Pitch",
-								["Expression"] = "0.55 + clamp(owner_velocity_length() * 0.12, 0, 1.35)",
-								["ZeroEyePitch"] = true,
-								["VelocityRoughness"] = 10,
+								["Expression"] = "0.52 + clamp(owner_velocity_length() * 0.14, 0, 1.35)",
 							},
 						},
 						[2] = {
 							["children"] = {},
 							["self"] = {
-								["Name"] = "Motor_Vol_BySpeed",
-								["UniqueID"] = "2e1c8173cbaf806d6a1e698673780162b75a3eb110db1e3f4f91406c7e332e66",
+								["Name"] = "VESC_Motor_Volume",
+								["UniqueID"] = "3239834859",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Volume",
-								["Expression"] = "clamp((owner_velocity_length() - 0.15) * 0.08, 0, 0.55)",
-								["ZeroEyePitch"] = true,
-								["VelocityRoughness"] = 10,
+								["Expression"] = "clamp((owner_velocity_length() - 0.25) * 0.065, 0, 0.38)",
 							},
 						},
 					},
 					["self"] = {
-						["Name"] = "SFX_Dual6374_BeltWhine",
-						["UniqueID"] = "d6ca05622748fe107cbc477d302ef34228058444bf1db73f6bafdb1a80865d82",
+						["Name"] = "SFX_6374_FOC_Whine",
+						["UniqueID"] = "3766191491",
 						["ClassName"] = "sound2",
-						["Path"] = "vehicles/crane/crane_extend_loop1.wav",
-						["Volume"] = 0.01,
+						["Path"] = "vehicles/apc/apc_idle1.wav",
+						["Volume"] = 0,
 						["Pitch"] = 0.6,
 						["PlayCount"] = 0,
 						["StopOnHide"] = true,
@@ -488,164 +792,15 @@
 				},
 			},
 			["self"] = {
-				["Name"] = "ESkate_Riding_Mode",
-				["UniqueID"] = "e9196696925b33799933c084544b818ed079910f5d6fce6acf7aacba7d3547a6",
+				["Name"] = "ESkate_Active_System",
+				["UniqueID"] = "3719426803",
 				["ClassName"] = "group",
-			},
-		},
-		[2] = {
-			["children"] = {
-				[1] = {
-					["children"] = {},
-					["self"] = {
-						["Name"] = "Show_When_OffBoard_G",
-						["UniqueID"] = "9892b6a68b9751a286dd7839c393aa43e733eaef5a9bc5f9feec68d1cbddd38b",
-						["ClassName"] = "event",
-						["Event"] = "button",
-						["Operator"] = "find simple",
-						["Arguments"] = "g@@0@@1@@0",
-						["Invert"] = true,
-					},
-				},
-				[2] = {
-					["children"] = {
-						[1] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Deck_Frosted",
-								["UniqueID"] = "0808bc53914182a77ce6b8fa12dddb14c16e9239bcaad8476eb3a39c11b25c59",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_deck.obj",
-								["ForceObjUrl"] = true,
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.24, 0.19, 0.27),
-								["Alpha"] = 0.86,
-							},
-						},
-						[2] = {
-							["children"] = {},
-							["self"] = {
-								["Name"] = "Hardware_VESC_Dual6374",
-								["UniqueID"] = "e2a0627a86e6005ba877a821cb87cbb55c8c1664748ae2d2362957e7630180d2",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_hardware.obj",
-								["ForceObjUrl"] = true,
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.14, 0.15, 0.17),
-							},
-						},
-						[3] = {
-							["children"] = {
-
-							},
-							["self"] = {
-								["Name"] = "Wheel_FL",
-								["UniqueID"] = "403b5e924d9bc6226eebbd4ce930d7edc433cfd4b472f1e07b738ce87e91f48b",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(13.2, 6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[4] = {
-							["children"] = {
-
-							},
-							["self"] = {
-								["Name"] = "Wheel_FR",
-								["UniqueID"] = "9bbb543f91c64967b207f42054d1ae481e9631b6a9f90558e7ec024847632b64",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(13.2, -6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[5] = {
-							["children"] = {
-
-							},
-							["self"] = {
-								["Name"] = "Wheel_RL",
-								["UniqueID"] = "85b7e12a7c8017721445c7a884dc09a239108108132ebaef780da59944982024",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(-13.2, 6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-						[6] = {
-							["children"] = {
-
-							},
-							["self"] = {
-								["Name"] = "Wheel_RR",
-								["UniqueID"] = "a025e0458362956bbaf1f189dae50b8bfa729a3303beb59a855c3af84c7aef1a",
-								["ClassName"] = "model2",
-								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@e74dcac/eskate/eskate_wheel.obj",
-								["ForceObjUrl"] = true,
-								["Position"] = Vector(-13.2, -6.8, 2.75),
-								["Material"] = "models/debug/debugwhite",
-								["Color"] = Vector(0.11, 0.11, 0.12),
-							},
-						},
-					},
-					["self"] = {
-						["Name"] = "Board_Back_Anchor",
-						["UniqueID"] = "5ea44a421515fe7511120762c86effe6dbc2a9c9e07fd05eea9d096404031805",
-						["ClassName"] = "model2",
-						["Bone"] = "spine 2",
-						["Model"] = "models/hunter/plates/plate.mdl",
-						["Alpha"] = 0,
-						["Scale"] = Vector(1, 1, 1),
-						["Position"] = Vector(0, -10.5, 0),
-						["Angles"] = Angle(75, 0, -25),
-					},
-				},
-			},
-			["self"] = {
-				["Name"] = "ESkate_Stowed_OnBack",
-				["UniqueID"] = "b2933ae3e4460246e380536292e4102315c7fd7ca9faedfc46ce141fc56bd226",
-				["ClassName"] = "group",
-			},
-		},
-		[3] = {
-			["children"] = {
-				[1] = {
-					["children"] = {},
-					["self"] = {
-						["Name"] = "Toggle_Camera_V",
-						["UniqueID"] = "b0ecf79870738ced43ef076a078b779e52b33bf06748698739276bd443dafbd9",
-						["ClassName"] = "event",
-						["Event"] = "button",
-						["Operator"] = "find simple",
-						["Arguments"] = "v@@0@@1@@0",
-						["Invert"] = false,
-					},
-				},
-			},
-			["self"] = {
-				["Name"] = "ESkate_TPS_Camera_NoHead",
-				["UniqueID"] = "2383c9a28fd4f91595138e9a156702736ab38bf7ab13a30f11ebc05fc4fed93c",
-				["ClassName"] = "camera",
-				["Bone"] = "eyepos_eyeang",
-				["Position"] = Vector(-112, -16, 12),
-				["Angles"] = Angle(0, 0, 0),
-				["EyeAnglesLerp"] = 1,
-				["DrawViewModel"] = false,
-				["FOV"] = 85,
 			},
 		},
 	},
 	["self"] = {
-		["Name"] = "Real_DIY_ESkate_6374",
-		["UniqueID"] = "03db8df7f89e172d7e4a82deb879ea0b93b092aab8c0c2d54c15271b8e3de4c4",
+		["Name"] = "Real_DIY_ESkate_6374_v2",
+		["UniqueID"] = "4006228024",
 		["ClassName"] = "group",
-		["OwnerName"] = "self",
 	},
 }

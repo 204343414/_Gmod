@@ -1,0 +1,255 @@
+@name GravityGun_Portal_PAC3
+@persist [Owner SeatA SeatB]:entity
+@persist [PosA PosB NormA NormB]:vector
+@persist [HasA HasB UsePropNotSolid ShowDebugHolo ConCmdWarned]:number
+@persist DeleteQueue:array
+@trigger none
+@strict
+
+#ifndef seatSpawn(svan)
+#error 需要开启 PropCore：控制台执行 wire_expression2_extension_enable propcore 然后 wire_expression2_reload
+#endif
+
+# ============================================================
+# 重力枪传送门（E2 核心逻辑 + PAC3 视觉/音效联动版）
+#
+# 【前置控制台命令】
+#   1) 开启无碰撞(推荐)：
+#        wire_expression2_extension_enable constraintcore
+#        wire_expression2_reload
+#   2) 允许 E2 调用 PAC3 命令（仅放行 pac_event 和 pac_proxy，安全不越权）：
+#        wire_expression2_concmd 1
+#        wire_expression2_concmd_whitelist "pac_event,pac_proxy"
+#
+# 【E2 -> PAC3 约定接口】
+#   事件 (Command Event，用 pac_event 触发)：
+#     portal_a_show   (0/1)  -> 蓝门模型显示/隐藏
+#     portal_b_show   (0/1)  -> 橙门模型显示/隐藏
+#     portal_place_a  (瞬发) -> 蓝门放置音效 / 出现特效
+#     portal_place_b  (瞬发) -> 橙门放置音效 / 出现特效
+#     portal_tp       (瞬发) -> 穿门传送音效 / 闪烁特效
+#
+#   坐标与角度 Proxy (用 pac_proxy 推送，PAC3 端用 command("xxx") 读取)：
+#     蓝门位置: pa_x, pa_y, pa_z   蓝门角度: pa_p, pa_ya, pa_r
+#     橙门位置: pb_x, pb_y, pb_z   橙门角度: pb_p, pb_ya, pb_r
+# ============================================================
+
+# 安全调用控制台命令（即使没开 wire_expression2_concmd 也不会导致 E2 崩溃）
+function void pacCmd(Cmd:string) {
+    try {
+        concmd(Cmd)
+    } catch(Err:string) {
+        if (!ConCmdWarned) {
+            ConCmdWarned = 1
+            hint("PAC3 联动未开启：请在控制台输入 wire_expression2_concmd 1 和 wire_expression2_concmd_whitelist \"pac_event,pac_proxy\"", 9)
+        }
+    }
+}
+
+# 向 PAC3 同步单扇门的世界坐标、朝向，并触发显示与放门音效
+function void syncPacPortal(Slot:number, Pos:vector, Norm:vector) {
+    local Pfx = (Slot == 1) ? "pa" : "pb"
+    local P   = Pos + Norm * 2
+    local A   = Norm:toAngle()
+
+    pacCmd("pac_proxy " + Pfx + "_x "  + round(P:x(), 2))
+    pacCmd("pac_proxy " + Pfx + "_y "  + round(P:y(), 2))
+    pacCmd("pac_proxy " + Pfx + "_z "  + round(P:z(), 2))
+    pacCmd("pac_proxy " + Pfx + "_p "  + round(A:pitch(), 2))
+    pacCmd("pac_proxy " + Pfx + "_ya " + round(A:yaw(), 2))
+    pacCmd("pac_proxy " + Pfx + "_r "  + round(A:roll(), 2))
+
+    if (Slot == 1) {
+        pacCmd("pac_event portal_a_show 1")
+        pacCmd("pac_event portal_place_a")
+    } else {
+        pacCmd("pac_event portal_b_show 1")
+        pacCmd("pac_event portal_place_b")
+    }
+}
+
+function vector calcSeatPos(Pos:vector, Norm:vector) {
+    if (abs(Norm:z()) < 0.7) {
+        return Pos + Norm * 28 - vec(0, 0, 18)
+    } elseif (Norm:z() >= 0.7) {
+        return Pos + vec(0, 0, 8)
+    } else {
+        return Pos - vec(0, 0, 48)
+    }
+}
+
+function vector calcExitPos(Pos:vector, Norm:vector) {
+    if (abs(Norm:z()) < 0.7) {
+        return Pos + Norm * 48 - vec(0, 0, 24)
+    } elseif (Norm:z() >= 0.7) {
+        return Pos + vec(0, 0, 16)
+    } else {
+        return Pos - vec(0, 0, 78)
+    }
+}
+
+function angle calcSeatAng(Norm:vector) {
+    if (abs(Norm:z()) < 0.7) {
+        return ang(0, Norm:toAngle():yaw() - 90, 0)
+    }
+    return ang(0, Owner:eyeAngles():yaw() - 90, 0)
+}
+
+function entity spawnPortalSeat(Pos:vector, Norm:vector) {
+    if (!propCanCreate()) { return noentity() }
+    local Seat = seatSpawn("models/nova/airboat_seat.mdl", calcSeatPos(Pos, Norm), calcSeatAng(Norm), 1)
+    if (Seat:isValid()) {
+        Seat:propDraw(0)
+        Seat:propShadow(0)
+        Seat:setAlpha(0)
+        Seat:propFreeze(1)
+        Seat:propGravity(0)
+
+#ifdef noCollideAll(e:n)
+        Seat:noCollideAll(1)
+#else
+#ifdef noCollideAll(en)
+        noCollideAll(Seat, 1)
+#else
+        if (UsePropNotSolid) {
+            Seat:propNotSolid(1)
+        }
+#endif
+#endif
+    }
+    return Seat
+}
+
+function void placePortal(Slot:number, Pos:vector, Norm:vector) {
+    local MarkerPos = Pos + Norm * 6
+
+    if (Slot == 1) {
+        if (ShowDebugHolo) {
+            if (!HasA) {
+                holoCreate(1, MarkerPos, vec(0.6, 0.6, 0.6), ang(0, 0, 0), vec(0, 160, 255))
+            } else {
+                holoPos(1, MarkerPos)
+            }
+        }
+        PosA = Pos
+        NormA = Norm
+        HasA = 1
+        if (SeatA:isValid()) { SeatA:propDelete() }
+        SeatA = spawnPortalSeat(PosA, NormA)
+        if (!SeatA:isValid()) { timer("respawn_a", 300) }
+        syncPacPortal(1, PosA, NormA)
+    } else {
+        if (ShowDebugHolo) {
+            if (!HasB) {
+                holoCreate(2, MarkerPos, vec(0.6, 0.6, 0.6), ang(0, 0, 0), vec(255, 130, 0))
+            } else {
+                holoPos(2, MarkerPos)
+            }
+        }
+        PosB = Pos
+        NormB = Norm
+        HasB = 1
+        if (SeatB:isValid()) { SeatB:propDelete() }
+        SeatB = spawnPortalSeat(PosB, NormB)
+        if (!SeatB:isValid()) { timer("respawn_b", 300) }
+        syncPacPortal(2, PosB, NormB)
+    }
+}
+
+if (first()) {
+    Owner = owner()
+    HasA = 0
+    HasB = 0
+    UsePropNotSolid = 0
+    ShowDebugHolo = 1    # PAC3 模型调好后把这里改成 0，即可隐藏测试小方块
+    ConCmdWarned = 0
+    DeleteQueue = array()
+
+    propSpawnEffect(0)
+    propSpawnUndo(0)
+
+    # 初始化先隐藏 PAC3 里的两扇门
+    pacCmd("pac_event portal_a_show 0")
+    pacCmd("pac_event portal_b_show 0")
+
+#ifndef noCollideAll(e:n)
+#ifndef noCollideAll(en)
+    hint("提示：未检测到 constraintcore，建议在控制台开启 wire_expression2_extension_enable constraintcore 并 reload", 7)
+#endif
+#endif
+
+    hint("重力枪传送门(E2+PAC3)已启动：左键蓝门 / 右键橙门，按 E 传送", 6)
+}
+
+event keyPressed(Player:entity, Key:string, Down:number, Bind:string) {
+    if (Player == Owner & Down & Player:isAlive()) {
+        local Wep = Player:weapon()
+        if (Wep:isValid() & Wep:type() == "weapon_physcannon") {
+            local Norm = Player:aimNormal()
+            if (Norm:length() > 0.1) {
+                if (Bind == "+attack" | Key == "mouse_left") {
+                    placePortal(1, Player:aimPos(), Norm)
+                } elseif (Bind == "+attack2" | Key == "mouse_right") {
+                    placePortal(2, Player:aimPos(), Norm)
+                }
+            }
+        }
+    }
+}
+
+event playerEnteredVehicle(Player:entity, Vehicle:entity) {
+    if (Vehicle == SeatA) {
+        if (HasB) {
+            Vehicle:setPos(calcExitPos(PosB, NormB))
+            Vehicle:setAng(calcSeatAng(NormB))
+            pacCmd("pac_event portal_tp")
+            SeatA = noentity()
+            DeleteQueue:pushEntity(Vehicle)
+            timer("delete_tp_seat", 50)
+            timer("respawn_a", 800)
+        } else {
+            Vehicle:ejectPod()
+            if (Player == Owner) { hint("先右键放橙门！", 3) }
+        }
+    } elseif (Vehicle == SeatB) {
+        if (HasA) {
+            Vehicle:setPos(calcExitPos(PosA, NormA))
+            Vehicle:setAng(calcSeatAng(NormA))
+            pacCmd("pac_event portal_tp")
+            SeatB = noentity()
+            DeleteQueue:pushEntity(Vehicle)
+            timer("delete_tp_seat", 50)
+            timer("respawn_b", 800)
+        } else {
+            Vehicle:ejectPod()
+            if (Player == Owner) { hint("先左键放蓝门！", 3) }
+        }
+    }
+}
+
+if (clk("delete_tp_seat")) {
+    for (I = 1, DeleteQueue:count()) {
+        local S = DeleteQueue[I, entity]
+        if (S:isValid()) {
+            S:ejectPod()
+            S:propDelete()
+        }
+    }
+    DeleteQueue = array()
+}
+
+if (clk("respawn_a") & HasA & !SeatA:isValid()) {
+    SeatA = spawnPortalSeat(PosA, NormA)
+    if (!SeatA:isValid()) { timer("respawn_a", 300) }
+}
+
+if (clk("respawn_b") & HasB & !SeatB:isValid()) {
+    SeatB = spawnPortalSeat(PosB, NormB)
+    if (!SeatB:isValid()) { timer("respawn_b", 300) }
+}
+
+event removed(Resetting:number) {
+    pacCmd("pac_event portal_a_show 0")
+    pacCmd("pac_event portal_b_show 0")
+    propDeleteAll()
+}

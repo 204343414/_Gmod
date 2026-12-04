@@ -1,7 +1,7 @@
 @name GravityGun_Portal_PAC3
 @persist [Owner SeatA SeatB]:entity
 @persist [PosA PosB NormA NormB]:vector
-@persist [HasA HasB UsePropNotSolid ShowDebugHolo ConCmdWarned]:number
+@persist [HasA HasB UsePropNotSolid ShowDebugHolo UseLocalPortal2Sound ConCmdWarned]:number
 @persist DeleteQueue:array
 @trigger none
 @strict
@@ -11,37 +11,42 @@
 #endif
 
 # ============================================================
-# 重力枪传送门（E2 核心逻辑 + PAC3 视觉/音效联动版）
+# 重力枪传送门（E2 核心逻辑 + PAC3 视觉/音效联动版 v2）
 #
-# 【前置控制台命令】
+# 【前置控制台命令（必须执行，否则 E2 无法触发 PAC3 事件）】
 #   1) 开启无碰撞(推荐)：
 #        wire_expression2_extension_enable constraintcore
 #        wire_expression2_reload
 #   2) 允许 E2 调用 PAC3 命令（仅放行 pac_event 和 pac_proxy，安全不越权）：
 #        wire_expression2_concmd 1
 #        wire_expression2_concmd_whitelist "pac_event,pac_proxy"
+#   3) 允许 PAC3 加载在线 .obj 模型：
+#        pac_enable_urlobj 1
 #
 # 【E2 -> PAC3 约定接口】
 #   事件 (Command Event，用 pac_event 触发)：
-#     portal_a_show   (0/1)  -> 蓝门模型显示/隐藏
-#     portal_b_show   (0/1)  -> 橙门模型显示/隐藏
-#     portal_place_a  (瞬发) -> 蓝门放置音效 / 出现特效
-#     portal_place_b  (瞬发) -> 橙门放置音效 / 出现特效
-#     portal_tp       (瞬发) -> 穿门传送音效 / 闪烁特效
+#     portal_a_show   (0/1)  -> 蓝门模型显示/隐藏（开=蓝闹钟，关=红闹钟）
+#     portal_b_show   (0/1)  -> 橙门模型显示/隐藏（开=蓝闹钟，关=红闹钟）
+#     portal_place_a  (瞬发) -> 蓝门放置音效（触发瞬间闪蓝 0.4s）
+#     portal_place_b  (瞬发) -> 橙门放置音效（触发瞬间闪蓝 0.4s）
+#     portal_tp       (瞬发) -> 穿门传送音效（触发瞬间闪蓝 0.4s）
 #
-#   坐标与角度 Proxy (用 pac_proxy 推送，PAC3 端用 command("xxx") 读取)：
-#     蓝门位置: pa_x, pa_y, pa_z   蓝门角度: pa_p, pa_ya, pa_r
-#     橙门位置: pb_x, pb_y, pb_z   橙门角度: pb_p, pb_ya, pb_r
+#   坐标与角度 Proxy (单条三维向量 pac_proxy 推送，PAC3 端用 command("xxx") 直接读取)：
+#     蓝门: pa_pos (x y z), pa_ang (p y r)
+#     橙门: pb_pos (x y z), pb_ang (p y r)
 # ============================================================
 
-# 安全调用控制台命令（即使没开 wire_expression2_concmd 也不会导致 E2 崩溃）
+# 安全调用控制台命令（失败时把具体报错原因打印到聊天/控制台，方便排查）
 function void pacCmd(Cmd:string) {
     try {
         concmd(Cmd)
     } catch(Err:string) {
         if (!ConCmdWarned) {
             ConCmdWarned = 1
-            hint("PAC3 联动未开启：请在控制台输入 wire_expression2_concmd 1 和 wire_expression2_concmd_whitelist \"pac_event,pac_proxy\"", 9)
+            print("[Portal->PAC3] concmd 失败: " + Err)
+            print("[Portal->PAC3] 请在控制台输入: wire_expression2_concmd 1")
+            print("[Portal->PAC3] 然后输入: wire_expression2_concmd_whitelist \"pac_event,pac_proxy\"")
+            hint("PAC3 联动未生效：" + Err, 9)
         }
     }
 }
@@ -52,19 +57,23 @@ function void syncPacPortal(Slot:number, Pos:vector, Norm:vector) {
     local P   = Pos + Norm * 2
     local A   = Norm:toAngle()
 
-    pacCmd("pac_proxy " + Pfx + "_x "  + round(P:x(), 2))
-    pacCmd("pac_proxy " + Pfx + "_y "  + round(P:y(), 2))
-    pacCmd("pac_proxy " + Pfx + "_z "  + round(P:z(), 2))
-    pacCmd("pac_proxy " + Pfx + "_p "  + round(A:pitch(), 2))
-    pacCmd("pac_proxy " + Pfx + "_ya " + round(A:yaw(), 2))
-    pacCmd("pac_proxy " + Pfx + "_r "  + round(A:roll(), 2))
+    pacCmd(format("pac_proxy %s_pos %.2f %.2f %.2f", Pfx, P:x(), P:y(), P:z()))
+    pacCmd(format("pac_proxy %s_ang %.2f %.2f %.2f", Pfx, A:pitch(), A:yaw(), A:roll()))
 
     if (Slot == 1) {
         pacCmd("pac_event portal_a_show 1")
-        pacCmd("pac_event portal_place_a")
+        if (UseLocalPortal2Sound) {
+            Owner:soundPlay(10, 1.2, "weapons/portalgun/wpn_portal_gun_fire_blue_01.wav")
+        } else {
+            pacCmd("pac_event portal_place_a")
+        }
     } else {
         pacCmd("pac_event portal_b_show 1")
-        pacCmd("pac_event portal_place_b")
+        if (UseLocalPortal2Sound) {
+            Owner:soundPlay(11, 1.2, "weapons/portalgun/wpn_portal_gun_fire_red_01.wav")
+        } else {
+            pacCmd("pac_event portal_place_b")
+        }
     }
 }
 
@@ -161,7 +170,8 @@ if (first()) {
     HasA = 0
     HasB = 0
     UsePropNotSolid = 0
-    ShowDebugHolo = 1    # PAC3 模型调好后把这里改成 0，即可隐藏测试小方块
+    ShowDebugHolo = 1         # PAC3 模型正常显示后把这里改成 0，即可隐藏测试小方块
+    UseLocalPortal2Sound = 0  # 若已在 GMod 挂载《Portal 2》，把这里改成 1 直接播放原版音效
     ConCmdWarned = 0
     DeleteQueue = array()
 
@@ -178,7 +188,7 @@ if (first()) {
 #endif
 #endif
 
-    hint("重力枪传送门(E2+PAC3)已启动：左键蓝门 / 右键橙门，按 E 传送", 6)
+    hint("重力枪传送门(E2+PAC3 v2)已启动：左键蓝门 / 右键橙门，按 E 传送", 6)
 }
 
 event keyPressed(Player:entity, Key:string, Down:number, Bind:string) {
@@ -202,7 +212,11 @@ event playerEnteredVehicle(Player:entity, Vehicle:entity) {
         if (HasB) {
             Vehicle:setPos(calcExitPos(PosB, NormB))
             Vehicle:setAng(calcSeatAng(NormB))
-            pacCmd("pac_event portal_tp")
+            if (UseLocalPortal2Sound) {
+                Player:soundPlay(12, 1.2, "weapons/portalgun/portal_enter_01.wav")
+            } else {
+                pacCmd("pac_event portal_tp")
+            }
             SeatA = noentity()
             DeleteQueue:pushEntity(Vehicle)
             timer("delete_tp_seat", 50)
@@ -215,7 +229,11 @@ event playerEnteredVehicle(Player:entity, Vehicle:entity) {
         if (HasA) {
             Vehicle:setPos(calcExitPos(PosA, NormA))
             Vehicle:setAng(calcSeatAng(NormA))
-            pacCmd("pac_event portal_tp")
+            if (UseLocalPortal2Sound) {
+                Player:soundPlay(12, 1.2, "weapons/portalgun/portal_enter_01.wav")
+            } else {
+                pacCmd("pac_event portal_tp")
+            }
             SeatB = noentity()
             DeleteQueue:pushEntity(Vehicle)
             timer("delete_tp_seat", 50)

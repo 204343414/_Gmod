@@ -5,72 +5,8 @@
 				[1] = {
 					["children"] = {},
 					["self"] = {
-						["Name"] = "Key_G_ToggleBoard",
-						["UniqueID"] = "904206459",
-						["ClassName"] = "event",
-						["Event"] = "button",
-						["Operator"] = "equal",
-						["Arguments"] = "g@@0@@0@@0",
-						["Invert"] = true,
-					},
-				},
-				[2] = {
-					["children"] = {},
-					["self"] = {
-						["Name"] = "Cmd_Toggle_ESkate",
-						["UniqueID"] = "690819642",
-						["ClassName"] = "command",
-						["ExecuteOnWear"] = false,
-						["ExecuteOnShow"] = true,
-						["String"] = "pac_event eskate_toggle 2",
-					},
-				},
-			},
-			["self"] = {
-				["Name"] = "Trigger_Toggle_ESkate_G",
-				["UniqueID"] = "1777845424",
-				["ClassName"] = "group",
-			},
-		},
-		[2] = {
-			["children"] = {
-				[1] = {
-					["children"] = {},
-					["self"] = {
-						["Name"] = "Key_J_ToggleFP",
-						["UniqueID"] = "1186223880",
-						["ClassName"] = "event",
-						["Event"] = "button",
-						["Operator"] = "equal",
-						["Arguments"] = "j@@0@@0@@0",
-						["Invert"] = true,
-					},
-				},
-				[2] = {
-					["children"] = {},
-					["self"] = {
-						["Name"] = "Cmd_Toggle_ESkateCam",
-						["UniqueID"] = "3442620457",
-						["ClassName"] = "command",
-						["ExecuteOnWear"] = false,
-						["ExecuteOnShow"] = true,
-						["String"] = "pac_event eskate_cam_toggle 2",
-					},
-				},
-			},
-			["self"] = {
-				["Name"] = "Trigger_Toggle_FirstPerson_J",
-				["UniqueID"] = "2995712628",
-				["ClassName"] = "group",
-			},
-		},
-		[3] = {
-			["children"] = {
-				[1] = {
-					["children"] = {},
-					["self"] = {
 						["Name"] = "Hide_BackCarry_When_Riding",
-						["UniqueID"] = "3198163203",
+						["UniqueID"] = "3105414450",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -84,7 +20,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Deck",
-								["UniqueID"] = "1439060544",
+								["UniqueID"] = "140932124",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_deck.obj",
 								["ForceObjUrl"] = true,
@@ -99,7 +35,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_TopESC",
-								["UniqueID"] = "2969795760",
+								["UniqueID"] = "3363755862",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_top_esc.obj",
 								["ForceObjUrl"] = true,
@@ -113,7 +49,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_FrontTruck",
-								["UniqueID"] = "327660870",
+								["UniqueID"] = "3187066260",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_front_truck.obj",
 								["ForceObjUrl"] = true,
@@ -128,7 +64,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_RearDrive6374",
-								["UniqueID"] = "2158367621",
+								["UniqueID"] = "2875745971",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_rear_drive.obj",
 								["ForceObjUrl"] = true,
@@ -143,7 +79,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_FL",
-								["UniqueID"] = "2077719307",
+								["UniqueID"] = "1780602173",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 								["ForceObjUrl"] = true,
@@ -157,7 +93,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_FR",
-								["UniqueID"] = "3408100382",
+								["UniqueID"] = "2091081625",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 								["ForceObjUrl"] = true,
@@ -171,7 +107,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_RL",
-								["UniqueID"] = "3803758020",
+								["UniqueID"] = "2205731984",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 								["ForceObjUrl"] = true,
@@ -185,7 +121,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_RR",
-								["UniqueID"] = "1510266300",
+								["UniqueID"] = "1995304222",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 								["ForceObjUrl"] = true,
@@ -198,7 +134,7 @@
 					},
 					["self"] = {
 						["Name"] = "BackCarry_Spine2_Mount",
-						["UniqueID"] = "770222872",
+						["UniqueID"] = "2498260662",
 						["ClassName"] = "model2",
 						["Model"] = "models/pac/default.mdl",
 						["Bone"] = "spine 2",
@@ -212,17 +148,17 @@
 			},
 			["self"] = {
 				["Name"] = "BackCarry_Holstered_Board",
-				["UniqueID"] = "2603698524",
+				["UniqueID"] = "2622050975",
 				["ClassName"] = "group",
 			},
 		},
-		[4] = {
+		[2] = {
 			["children"] = {
 				[1] = {
 					["children"] = {},
 					["self"] = {
 						["Name"] = "ESkate_Active_Gate",
-						["UniqueID"] = "3600106607",
+						["UniqueID"] = "251808398",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -234,7 +170,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Carve_Left_A",
-						["UniqueID"] = "675634150",
+						["UniqueID"] = "2943384790",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -247,7 +183,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Carve_Right_D",
-						["UniqueID"] = "2744346951",
+						["UniqueID"] = "925511601",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -260,7 +196,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_DoubleJump_BoostFlag",
-						["UniqueID"] = "2751779607",
+						["UniqueID"] = "3184474055",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -275,7 +211,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "SoftDPI_VelocityToViewAngles",
-								["UniqueID"] = "1256372104",
+								["UniqueID"] = "3971130726",
 								["ClassName"] = "proxy",
 								["VariableName"] = "VelocityToViewAngles",
 								["Expression"] = "clamp((owner_velocity_length() - 0.6) * 0.042, 0, 0.095)",
@@ -287,10 +223,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_GravityAndDoubleJump",
-								["UniqueID"] = "201635876",
+								["UniqueID"] = "209541312",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Gravity",
-								["Expression"] = "0, 0, if_event('2751779607', 2200, -600)",
+								["Expression"] = "0, 0, if_event('3184474055', 2200, -600)",
 								["RootOwner"] = true,
 							},
 						},
@@ -298,7 +234,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_RunSpeed",
-								["UniqueID"] = "2433961029",
+								["UniqueID"] = "2505521059",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "340.0",
@@ -309,7 +245,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_SprintSpeed",
-								["UniqueID"] = "3937897581",
+								["UniqueID"] = "2245863247",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "480.0",
@@ -320,7 +256,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_WalkSpeed",
-								["UniqueID"] = "614955637",
+								["UniqueID"] = "3006891791",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "160.0",
@@ -331,7 +267,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_DuckSpeed",
-								["UniqueID"] = "2034923516",
+								["UniqueID"] = "3997896916",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "180",
@@ -342,7 +278,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_GroundFriction",
-								["UniqueID"] = "960688456",
+								["UniqueID"] = "2087410617",
 								["ClassName"] = "proxy",
 								["VariableName"] = "GroundFriction",
 								["Expression"] = "0.048",
@@ -353,7 +289,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_JumpHeight",
-								["UniqueID"] = "486338222",
+								["UniqueID"] = "2054121339",
 								["ClassName"] = "proxy",
 								["VariableName"] = "JumpHeight",
 								["Expression"] = "260.0",
@@ -363,7 +299,7 @@
 					},
 					["self"] = {
 						["Name"] = "ESkate_RealWheel_Physics",
-						["UniqueID"] = "2193277941",
+						["UniqueID"] = "4025262930",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 					},
@@ -372,7 +308,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "CalcMainActivity_Lock_Ride",
-						["UniqueID"] = "3410609168",
+						["UniqueID"] = "2063423605",
 						["ClassName"] = "custom_animation",
 						["Data"] = "{\"Type\":\"sequence\",\"UseReferencePose\":true,\"StartFrame\":1,\"RestartFrame\":1,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{}}]}",
 						["AnimationType"] = "sequence",
@@ -390,7 +326,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Hide_On_Shift",
-										["UniqueID"] = "2342665714",
+										["UniqueID"] = "3754783224",
 										["ClassName"] = "event",
 										["Event"] = "button",
 										["Operator"] = "equal",
@@ -402,7 +338,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Hide_In_Air",
-										["UniqueID"] = "808567127",
+										["UniqueID"] = "3047826332",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -413,7 +349,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Ride",
-								["UniqueID"] = "1771868863",
+								["UniqueID"] = "1132965626",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_ride_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -429,7 +365,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Show_On_Shift",
-										["UniqueID"] = "754979328",
+										["UniqueID"] = "1086331523",
 										["ClassName"] = "event",
 										["Event"] = "button",
 										["Operator"] = "equal",
@@ -441,7 +377,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Crouch_OnGround",
-										["UniqueID"] = "1034976287",
+										["UniqueID"] = "3139337630",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -452,7 +388,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Crouch_Turbo",
-								["UniqueID"] = "884486693",
+								["UniqueID"] = "948506344",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_crouch_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -468,7 +404,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Show_In_Air",
-										["UniqueID"] = "3208642478",
+										["UniqueID"] = "1789473188",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -479,7 +415,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Ollie_Jump",
-								["UniqueID"] = "1346977132",
+								["UniqueID"] = "3138650068",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_jump_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -492,7 +428,7 @@
 					},
 					["self"] = {
 						["Name"] = "Mixamo_Rider_AnimStateMachine",
-						["UniqueID"] = "1422635321",
+						["UniqueID"] = "3521523991",
 						["ClassName"] = "group",
 					},
 				},
@@ -501,21 +437,23 @@
 						[1] = {
 							["children"] = {},
 							["self"] = {
-								["Name"] = "Proxy_Rider_Pelvis_BoardIK",
-								["UniqueID"] = "3331579219",
+								["Name"] = "Proxy_Rider_Entity_BoardNormal",
+								["UniqueID"] = "2470264542",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Angles",
-								["Expression"] = "(clamp(atan(delta_z('793887815','2350514794') / 40) * 57.2958, -40, 40)) * 0.85, 0, (clamp(atan(delta_z('3522100984','2874694844') / 36) * 57.2958, -32, 32)) * 0.85 + lerp(0.14, feedback_z(), (((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)) + (1 - abs((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 10.5)",
+								["Expression"] = "-clamp(atan(delta_z('3673288011','2056350795') / 40) * 57.2958, -40, 40), lerp(0.14, feedback_y(), clamp(owner_velocity_right() * 3.8, -18, 18)), (-clamp(atan(delta_z('3828245850','584450982') / 36) * 57.2958, -32, 32)) + clamp((((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)) + (1 - abs((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 10.5, -10.5, 10.5)",
 								["RootOwner"] = true,
 								["ZeroEyePitch"] = true,
 							},
 						},
 					},
 					["self"] = {
-						["Name"] = "Rider_Board_IK_Pelvis",
-						["UniqueID"] = "1579046473",
-						["ClassName"] = "bone3",
-						["Bone"] = "pelvis",
+						["Name"] = "Rider_BoardNormal_EntityAlign",
+						["UniqueID"] = "3610241250",
+						["ClassName"] = "entity2",
+						["InverseKinematics"] = false,
+						["Position"] = Vector(0, 0, 0),
+						["Angles"] = Angle(0, 0, 0),
 					},
 				},
 				[9] = {
@@ -524,7 +462,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "YawOnly_Lock_BodyYaw",
-								["UniqueID"] = "2846048826",
+								["UniqueID"] = "691017382",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Angles",
 								["Expression"] = "0, owner_eye_angle_yaw() * 90, 0",
@@ -539,7 +477,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Front_ZMarker",
-										["UniqueID"] = "2350514794",
+										["UniqueID"] = "2056350795",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -550,9 +488,9 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Front",
-								["UniqueID"] = "3518374995",
+								["UniqueID"] = "2430227826",
 								["ClassName"] = "jiggle",
-								["Position"] = Vector(20.0, 0.0, 24),
+								["Position"] = Vector(20.0, 0.0, 36),
 								["Ground"] = true,
 								["Speed"] = 25,
 								["Strain"] = 0.05,
@@ -570,7 +508,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Back_ZMarker",
-										["UniqueID"] = "793887815",
+										["UniqueID"] = "3673288011",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -581,9 +519,9 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Back",
-								["UniqueID"] = "2930961337",
+								["UniqueID"] = "3057302205",
 								["ClassName"] = "jiggle",
-								["Position"] = Vector(-20.0, 0.0, 24),
+								["Position"] = Vector(-20.0, 0.0, 36),
 								["Ground"] = true,
 								["Speed"] = 25,
 								["Strain"] = 0.05,
@@ -601,7 +539,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Left_ZMarker",
-										["UniqueID"] = "3522100984",
+										["UniqueID"] = "3828245850",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -612,9 +550,9 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Left",
-								["UniqueID"] = "3905369458",
+								["UniqueID"] = "982675152",
 								["ClassName"] = "jiggle",
-								["Position"] = Vector(0.0, 18.0, 24),
+								["Position"] = Vector(0.0, 18.0, 36),
 								["Ground"] = true,
 								["Speed"] = 25,
 								["Strain"] = 0.05,
@@ -632,7 +570,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Right_ZMarker",
-										["UniqueID"] = "2874694844",
+										["UniqueID"] = "584450982",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -643,9 +581,9 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Right",
-								["UniqueID"] = "3317947073",
+								["UniqueID"] = "1036089954",
 								["ClassName"] = "jiggle",
-								["Position"] = Vector(0.0, -18.0, 24),
+								["Position"] = Vector(0.0, -18.0, 36),
 								["Ground"] = true,
 								["Speed"] = 25,
 								["Strain"] = 0.05,
@@ -663,10 +601,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Slope_And_CurveYaw",
-										["UniqueID"] = "3814235935",
+										["UniqueID"] = "349990958",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Angles",
-										["Expression"] = "clamp(atan(delta_z('793887815','2350514794') / 40) * 57.2958, -40, 40), lerp(0.14, feedback_y(), clamp(owner_velocity_right() * 3.8, -22, 22)), clamp(atan(delta_z('3522100984','2874694844') / 36) * 57.2958, -32, 32)",
+										["Expression"] = "-clamp(atan(delta_z('3673288011','2056350795') / 40) * 57.2958, -40, 40), lerp(0.14, feedback_y(), clamp(owner_velocity_right() * 3.8, -18, 18)), -clamp(atan(delta_z('3828245850','584450982') / 36) * 57.2958, -32, 32)",
 										["RootOwner"] = true,
 										["ZeroEyePitch"] = true,
 									},
@@ -679,7 +617,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Spin_Gate",
-														["UniqueID"] = "1384773448",
+														["UniqueID"] = "2726734949",
 														["ClassName"] = "event",
 														["Event"] = "command",
 														["Operator"] = "equal",
@@ -690,7 +628,7 @@
 											},
 											["self"] = {
 												["Name"] = "Proxy_Trick360_Angles",
-												["UniqueID"] = "1184368440",
+												["UniqueID"] = "3541659459",
 												["ClassName"] = "proxy",
 												["VariableName"] = "Angles",
 												["Expression"] = "0, clamp(timeex() / 0.50, 0, 1) * 360, clamp(timeex() / 0.50, 0, 1) * 360",
@@ -704,7 +642,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Pop_Gate",
-														["UniqueID"] = "3389178550",
+														["UniqueID"] = "769558886",
 														["ClassName"] = "event",
 														["Event"] = "command",
 														["Operator"] = "equal",
@@ -715,7 +653,7 @@
 											},
 											["self"] = {
 												["Name"] = "Proxy_Trick360_PopZ",
-												["UniqueID"] = "2571271159",
+												["UniqueID"] = "770305612",
 												["ClassName"] = "proxy",
 												["VariableName"] = "Position",
 												["Expression"] = "0, 0, sin(clamp(timeex() / 0.50, 0, 1) * 3.14159) * 4.0",
@@ -729,10 +667,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Deck_Carve_Lean",
-														["UniqueID"] = "518562743",
+														["UniqueID"] = "2313561294",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, 0, lerp(0.14, feedback_z(), (((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)) + (1 - abs((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 16)",
+														["Expression"] = "0, 0, lerp(0.14, feedback_z(), (((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)) + (1 - abs((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 16)",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -741,7 +679,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Deck_Smoky_Frosted_Purple",
-														["UniqueID"] = "2168130922",
+														["UniqueID"] = "2049623418",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_deck.obj",
 														["ForceObjUrl"] = true,
@@ -757,7 +695,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Top_ESC_VESC_Baseplates",
-														["UniqueID"] = "4084187793",
+														["UniqueID"] = "2762493521",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_top_esc.obj",
 														["ForceObjUrl"] = true,
@@ -771,7 +709,7 @@
 											},
 											["self"] = {
 												["Name"] = "Deck_Carve_Roll_Pivot",
-												["UniqueID"] = "761729802",
+												["UniqueID"] = "1679051097",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(0, 0, 2.75),
@@ -786,10 +724,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Front_Truck_Steer",
-														["UniqueID"] = "1112282137",
+														["UniqueID"] = "2940512572",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)) + (1 - abs((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * -24), 0",
+														["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)) + (1 - abs((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * -24), 0",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -798,7 +736,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Front_DKP_Hanger_Mesh",
-														["UniqueID"] = "835099848",
+														["UniqueID"] = "2176188883",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_front_truck.obj",
 														["ForceObjUrl"] = true,
@@ -814,7 +752,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_FL",
-													["UniqueID"] = "1049119255",
+													["UniqueID"] = "2193186101",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
@@ -826,7 +764,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_FL",
-											["UniqueID"] = "2480327931",
+											["UniqueID"] = "1686855179",
 											["ClassName"] = "model2",
 											["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 											["ForceObjUrl"] = true,
@@ -843,7 +781,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_FR",
-													["UniqueID"] = "741780970",
+													["UniqueID"] = "1845835304",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
@@ -855,7 +793,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_FR",
-											["UniqueID"] = "1057422486",
+											["UniqueID"] = "3238171223",
 											["ClassName"] = "model2",
 											["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 											["ForceObjUrl"] = true,
@@ -869,7 +807,7 @@
 											},
 											["self"] = {
 												["Name"] = "Front_Truck_Steer_Pivot",
-												["UniqueID"] = "2822586234",
+												["UniqueID"] = "962899175",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(11.8, 0, 2.75),
@@ -884,10 +822,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Rear_Truck_CounterSteer",
-														["UniqueID"] = "2440966737",
+														["UniqueID"] = "1794720201",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)) + (1 - abs((if_event('2744346951', 1, 0) - if_event('675634150', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 14), 0",
+														["Expression"] = "0, lerp(0.14, feedback_y(), (((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)) + (1 - abs((if_event('925511601', 1, 0) - if_event('2943384790', 1, 0)))) * clamp(owner_velocity_right() * 0.30, -1, 1))) * 14), 0",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -896,7 +834,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Rear_Dual6374_BeltDrive_BashGuard",
-														["UniqueID"] = "3864253661",
+														["UniqueID"] = "2078790057",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_rear_drive.obj",
 														["ForceObjUrl"] = true,
@@ -912,7 +850,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_RL",
-													["UniqueID"] = "2536550493",
+													["UniqueID"] = "1915498112",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
@@ -924,7 +862,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_RL",
-											["UniqueID"] = "510720071",
+											["UniqueID"] = "1603106917",
 											["ClassName"] = "model2",
 											["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 											["ForceObjUrl"] = true,
@@ -941,7 +879,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_RR",
-													["UniqueID"] = "2465136853",
+													["UniqueID"] = "2212675786",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_forward_increase() * -1041.74, 0, 0",
@@ -953,7 +891,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_RR",
-											["UniqueID"] = "774825930",
+											["UniqueID"] = "3677274283",
 											["ClassName"] = "model2",
 											["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@8d2238a/eskate/eskate_wheel.obj",
 											["ForceObjUrl"] = true,
@@ -967,7 +905,7 @@
 											},
 											["self"] = {
 												["Name"] = "Rear_Truck_Steer_Pivot",
-												["UniqueID"] = "606259044",
+												["UniqueID"] = "1234558871",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(-11.8, 0, 2.75),
@@ -979,7 +917,7 @@
 									},
 									["self"] = {
 										["Name"] = "Board_Trick_360_Pivot",
-										["UniqueID"] = "2091266717",
+										["UniqueID"] = "1824059149",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Position"] = Vector(0.5, -1.6, 0),
@@ -991,7 +929,7 @@
 							},
 							["self"] = {
 								["Name"] = "Board_Slope_Pivot",
-								["UniqueID"] = "703933364",
+								["UniqueID"] = "938389942",
 								["ClassName"] = "model2",
 								["Model"] = "models/pac/default.mdl",
 								["Alpha"] = 0,
@@ -1002,7 +940,7 @@
 					},
 					["self"] = {
 						["Name"] = "Yaw_Only_Base",
-						["UniqueID"] = "2850519165",
+						["UniqueID"] = "2948950959",
 						["ClassName"] = "model2",
 						["Model"] = "models/pac/default.mdl",
 						["Bone"] = "pos_noang",
@@ -1017,7 +955,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "InAir_Only_Gate",
-								["UniqueID"] = "576088974",
+								["UniqueID"] = "1922623572",
 								["ClassName"] = "event",
 								["Event"] = "is_on_ground",
 								["Operator"] = "find simple",
@@ -1033,7 +971,7 @@
 											["children"] = {},
 											["self"] = {
 												["Name"] = "Key_Space_DoubleJump",
-												["UniqueID"] = "1575615076",
+												["UniqueID"] = "162207670",
 												["ClassName"] = "event",
 												["Event"] = "button",
 												["Operator"] = "equal",
@@ -1045,7 +983,7 @@
 											["children"] = {},
 											["self"] = {
 												["Name"] = "Cooldown_Trick360_0.95s",
-												["UniqueID"] = "758373408",
+												["UniqueID"] = "582546767",
 												["ClassName"] = "event",
 												["Event"] = "command",
 												["Operator"] = "equal",
@@ -1057,24 +995,24 @@
 											["children"] = {},
 											["self"] = {
 												["Name"] = "Cmd_Fire_Trick360",
-												["UniqueID"] = "3547336900",
+												["UniqueID"] = "3254051315",
 												["ClassName"] = "command",
 												["ExecuteOnWear"] = false,
 												["ExecuteOnShow"] = true,
-												["String"] = "pac_event eskate_trick360 1",
+												["String"] = "pac_event eskate_trick360",
 											},
 										},
 									},
 									["self"] = {
 										["Name"] = "DoubleJump_Space_Listener",
-										["UniqueID"] = "2111367464",
+										["UniqueID"] = "3892275092",
 										["ClassName"] = "group",
 									},
 								},
 							},
 							["self"] = {
 								["Name"] = "Air_GraceDelay_0.16s",
-								["UniqueID"] = "2938887590",
+								["UniqueID"] = "1960989982",
 								["ClassName"] = "event",
 								["Event"] = "timerx",
 								["Operator"] = "above",
@@ -1086,7 +1024,7 @@
 					},
 					["self"] = {
 						["Name"] = "Trigger_Air_DoubleJump_360",
-						["UniqueID"] = "2049594927",
+						["UniqueID"] = "228263777",
 						["ClassName"] = "group",
 					},
 				},
@@ -1096,7 +1034,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Latch_DoubleJumpSFX_0.14s",
-								["UniqueID"] = "4018486355",
+								["UniqueID"] = "298058932",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -1108,32 +1046,32 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "SFX_Trick360_PopWood",
-								["UniqueID"] = "2741773480",
-								["ClassName"] = "sound2",
-								["Path"] = "physics/wood/wood_plank_impact_hard2.wav",
+								["UniqueID"] = "3442179211",
+								["ClassName"] = "sound",
+								["Sound"] = "physics/wood/wood_plank_impact_hard2.wav",
 								["Volume"] = 0.85,
-								["Pitch"] = 1.25,
-								["PlayCount"] = 1,
-								["StopOnHide"] = false,
+								["Pitch"] = 0.48,
+								["SoundLevel"] = 75,
+								["Loop"] = false,
 							},
 						},
 						[3] = {
 							["children"] = {},
 							["self"] = {
 								["Name"] = "SFX_Trick360_Whoosh",
-								["UniqueID"] = "2279726020",
-								["ClassName"] = "sound2",
-								["Path"] = "npc/fast_zombie/claw_miss1.wav",
-								["Volume"] = 0.70,
-								["Pitch"] = 1.15,
-								["PlayCount"] = 1,
-								["StopOnHide"] = false,
+								["UniqueID"] = "3775562858",
+								["ClassName"] = "sound",
+								["Sound"] = "npc/fast_zombie/claw_miss1.wav",
+								["Volume"] = 0.72,
+								["Pitch"] = 0.45,
+								["SoundLevel"] = 75,
+								["Loop"] = false,
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "DoubleJump_360_SFX_Group",
-						["UniqueID"] = "3948345087",
+						["UniqueID"] = "3843520196",
 						["ClassName"] = "group",
 					},
 				},
@@ -1143,10 +1081,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "VESC_Motor_Pitch",
-								["UniqueID"] = "2091864796",
+								["UniqueID"] = "1871203652",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Pitch",
-								["Expression"] = "0.58 + clamp(owner_velocity_length() * 0.16, 0, 1.45)",
+								["Expression"] = "0.32 + clamp(owner_velocity_length() * 0.085, 0, 0.62)",
 								["RootOwner"] = true,
 							},
 						},
@@ -1154,24 +1092,23 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "VESC_Motor_Volume",
-								["UniqueID"] = "3733748159",
+								["UniqueID"] = "800286988",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Volume",
-								["Expression"] = "clamp((owner_velocity_length() - 0.15) * 0.10, 0.01, 0.52)",
+								["Expression"] = "clamp((owner_velocity_length() - 0.12) * 0.11, 0.01, 0.72)",
 								["RootOwner"] = true,
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "SFX_6374_FOC_Whine",
-						["UniqueID"] = "1944298737",
-						["ClassName"] = "sound2",
-						["Path"] = "vehicles/apc/apc_idle1.wav",
+						["UniqueID"] = "1917789481",
+						["ClassName"] = "sound",
+						["Sound"] = "vehicles/apc/apc_idle1.wav",
 						["Volume"] = 0.25,
-						["Pitch"] = 0.65,
-						["Radius"] = 900,
-						["PlayCount"] = 0,
-						["StopOnHide"] = true,
+						["Pitch"] = 0.35,
+						["SoundLevel"] = 75,
+						["Loop"] = true,
 					},
 				},
 				[13] = {
@@ -1180,10 +1117,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "WheelRoll_Pitch",
-								["UniqueID"] = "3765208727",
+								["UniqueID"] = "3251877647",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Pitch",
-								["Expression"] = "0.75 + clamp(owner_velocity_length() * 0.12, 0, 0.90)",
+								["Expression"] = "0.34 + clamp(owner_velocity_length() * 0.055, 0, 0.45)",
 								["RootOwner"] = true,
 							},
 						},
@@ -1191,24 +1128,23 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "WheelRoll_Volume",
-								["UniqueID"] = "2338831736",
+								["UniqueID"] = "4048844238",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Volume",
-								["Expression"] = "clamp((owner_velocity_length() - 0.25) * 0.075, 0.01, 0.34)",
+								["Expression"] = "clamp((owner_velocity_length() - 0.20) * 0.08, 0.01, 0.42)",
 								["RootOwner"] = true,
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "SFX_Cloudwheel_RoadRoll",
-						["UniqueID"] = "3849186739",
-						["ClassName"] = "sound2",
-						["Path"] = "vehicles/crane/crane_extend_loop1.wav",
+						["UniqueID"] = "1605795939",
+						["ClassName"] = "sound",
+						["Sound"] = "vehicles/crane/crane_extend_loop1.wav",
 						["Volume"] = 0.15,
-						["Pitch"] = 0.8,
-						["Radius"] = 700,
-						["PlayCount"] = 0,
-						["StopOnHide"] = true,
+						["Pitch"] = 0.36,
+						["SoundLevel"] = 70,
+						["Loop"] = true,
 					},
 				},
 				[14] = {
@@ -1216,19 +1152,87 @@
 						[1] = {
 							["children"] = {},
 							["self"] = {
-								["Name"] = "Hide_ChaseCam_On_J",
-								["UniqueID"] = "3046895060",
+								["Name"] = "Show_ChaseCam_When_Riding",
+								["UniqueID"] = "2724762507",
+								["ClassName"] = "event",
+								["Event"] = "command",
+								["Operator"] = "equal",
+								["Arguments"] = "eskate_toggle@@0@@0",
+								["Invert"] = true,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Event_FP_View_Flag",
+								["UniqueID"] = "706389671",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
 								["Arguments"] = "eskate_cam_toggle@@0@@0",
 								["Invert"] = false,
+								["AffectChildrenOnly"] = true,
+							},
+						},
+						[3] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Cam_DrawViewModel",
+								["UniqueID"] = "3617392521",
+								["ClassName"] = "proxy",
+								["VariableName"] = "DrawViewModel",
+								["Expression"] = "if_event('706389671', 1, 0)",
+								["RootOwner"] = true,
+							},
+						},
+						[4] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Cam_Position",
+								["UniqueID"] = "2045705555",
+								["ClassName"] = "proxy",
+								["VariableName"] = "Position",
+								["Expression"] = "if_event('706389671', 0, -92), if_event('706389671', 0, -16), if_event('706389671', 0, 12)",
+								["RootOwner"] = true,
+							},
+						},
+						[5] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Cam_Angles",
+								["UniqueID"] = "946795931",
+								["ClassName"] = "proxy",
+								["VariableName"] = "Angles",
+								["Expression"] = "if_event('706389671', 0, 5), 0, 0",
+								["RootOwner"] = true,
+							},
+						},
+						[6] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Cam_EyeLerp",
+								["UniqueID"] = "826866409",
+								["ClassName"] = "proxy",
+								["VariableName"] = "EyeAnglesLerp",
+								["Expression"] = "if_event('706389671', 1, 0.88)",
+								["RootOwner"] = true,
+							},
+						},
+						[7] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Cam_FOV",
+								["UniqueID"] = "962371757",
+								["ClassName"] = "proxy",
+								["VariableName"] = "FOV",
+								["Expression"] = "if_event('706389671', 0, 92)",
+								["RootOwner"] = true,
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "ESkate_Auto_ChaseCam",
-						["UniqueID"] = "3160911380",
+						["UniqueID"] = "779821301",
 						["ClassName"] = "camera",
 						["Bone"] = "eyepos_eyeang",
 						["Position"] = Vector(-92, -16, 12),
@@ -1238,17 +1242,113 @@
 						["FOV"] = 92,
 					},
 				},
+				[15] = {
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Register_CamKey_Wake",
+								["UniqueID"] = "2492509740",
+								["ClassName"] = "event",
+								["Event"] = "command",
+								["Operator"] = "equal",
+								["Arguments"] = "eskate_cam_toggle@@0@@0",
+								["Invert"] = false,
+							},
+						},
+					},
+					["self"] = {
+						["Name"] = "ESkate_Cam_WakeHelper",
+						["UniqueID"] = "1258956050",
+						["ClassName"] = "camera",
+						["Hide"] = true,
+					},
+				},
 			},
 			["self"] = {
 				["Name"] = "ESkate_Active_System",
-				["UniqueID"] = "964904704",
+				["UniqueID"] = "3133410797",
 				["ClassName"] = "group",
 			},
 		},
 	},
 	["self"] = {
-		["Name"] = "Real_DIY_ESkate_6374_v2_3",
-		["UniqueID"] = "2269463053",
+		["Name"] = "Real_DIY_ESkate_6374_v2_4",
+		["UniqueID"] = "3531433234",
 		["ClassName"] = "group",
+	},
+},
+[2] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Key_G_ToggleBoard",
+						["UniqueID"] = "582764304",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "equal",
+						["Arguments"] = "g@@0@@0@@0",
+						["Invert"] = true,
+					},
+				},
+				[2] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Cmd_Toggle_ESkate",
+						["UniqueID"] = "2684398683",
+						["ClassName"] = "command",
+						["ExecuteOnWear"] = false,
+						["ExecuteOnShow"] = true,
+						["String"] = "pac_event eskate_toggle 2",
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "Trigger_Toggle_ESkate_G",
+				["UniqueID"] = "762878420",
+				["ClassName"] = "group",
+			},
+		},
+		[2] = {
+			["children"] = {
+				[1] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Key_J_ToggleFP",
+						["UniqueID"] = "2237463257",
+						["ClassName"] = "event",
+						["Event"] = "button",
+						["Operator"] = "equal",
+						["Arguments"] = "j@@0@@0@@0",
+						["Invert"] = true,
+					},
+				},
+				[2] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Cmd_Toggle_ESkateCam",
+						["UniqueID"] = "1176786683",
+						["ClassName"] = "command",
+						["ExecuteOnWear"] = false,
+						["ExecuteOnShow"] = true,
+						["String"] = "pac_event eskate_cam_toggle 2",
+					},
+				},
+			},
+			["self"] = {
+				["Name"] = "Trigger_Toggle_FirstPerson_J",
+				["UniqueID"] = "1982695241",
+				["ClassName"] = "group",
+			},
+		},
+	},
+	["self"] = {
+		["Name"] = "ESkate_AlwaysActive_KeyListener",
+		["UniqueID"] = "1749854700",
+		["ClassName"] = "group",
+		["OwnerName"] = "world",
 	},
 }

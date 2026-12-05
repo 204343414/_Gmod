@@ -6,7 +6,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_Griptape",
-						["UniqueID"] = "1320364714",
+						["UniqueID"] = "1243296235",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/griptape.png",
@@ -24,7 +24,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_WoodPly",
-						["UniqueID"] = "1587854499",
+						["UniqueID"] = "3479448868",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/deck_ply.png",
@@ -42,7 +42,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_Enclosure",
-						["UniqueID"] = "3442307104",
+						["UniqueID"] = "2210728837",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/carbon_weave.png",
@@ -62,7 +62,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_WarningDecal",
-						["UniqueID"] = "1956496015",
+						["UniqueID"] = "625011472",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/warning_decal.png",
@@ -80,7 +80,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_AluminumCNC",
-						["UniqueID"] = "1363890295",
+						["UniqueID"] = "690285428",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/brushed_metal.png",
@@ -100,7 +100,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_RedCNC",
-						["UniqueID"] = "3934795146",
+						["UniqueID"] = "3178512686",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/brushed_metal.png",
@@ -120,7 +120,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_BlackMetal",
-						["UniqueID"] = "4079441788",
+						["UniqueID"] = "579637542",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/brushed_metal.png",
@@ -140,7 +140,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_Motor6374",
-						["UniqueID"] = "794328672",
+						["UniqueID"] = "1198229827",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/motor_6374_can.png",
@@ -160,7 +160,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_Drivetrain",
-						["UniqueID"] = "2546969538",
+						["UniqueID"] = "412308694",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/brushed_metal.png",
@@ -178,7 +178,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_CloudwheelTire",
-						["UniqueID"] = "839621289",
+						["UniqueID"] = "3140497547",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cloudwheel_tread_bump.png",
@@ -198,7 +198,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mat_ESK8_CloudwheelHub",
-						["UniqueID"] = "3912380975",
+						["UniqueID"] = "1378961089",
 						["ClassName"] = "material_3d",
 						["MaterialOverride"] = "",
 						["basetexture"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/brushed_metal.png",
@@ -217,7 +217,7 @@
 			},
 			["self"] = {
 				["Name"] = "ESkate_PBR_Material_Library",
-				["UniqueID"] = "3678022790",
+				["UniqueID"] = "1601891043",
 				["ClassName"] = "group",
 			},
 		},
@@ -227,7 +227,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Hide_BackCarry_When_Riding",
-						["UniqueID"] = "1369120474",
+						["UniqueID"] = "1677796380",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -241,7 +241,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_CAD_Griptape",
-								["UniqueID"] = "1016914524",
+								["UniqueID"] = "2817686753",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_griptape.obj",
 								["ForceObjUrl"] = true,
@@ -253,7 +253,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_CAD_WoodEdge",
-								["UniqueID"] = "198859222",
+								["UniqueID"] = "2689701299",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_wood.obj",
 								["ForceObjUrl"] = true,
@@ -265,7 +265,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_CAD_RedDeckBolts",
-								["UniqueID"] = "1444517990",
+								["UniqueID"] = "3500328168",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_accents_red.obj",
 								["ForceObjUrl"] = true,
@@ -277,7 +277,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_CAD_Enclosure",
-								["UniqueID"] = "2579304577",
+								["UniqueID"] = "2643470610",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_enclosure.obj",
 								["ForceObjUrl"] = true,
@@ -289,7 +289,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_GB2894_Decal",
-								["UniqueID"] = "987572119",
+								["UniqueID"] = "203093333",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_warning_decal.obj",
 								["ForceObjUrl"] = true,
@@ -301,7 +301,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_FrontTruck",
-								["UniqueID"] = "2347159968",
+								["UniqueID"] = "1845962128",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_front_truck.obj",
 								["ForceObjUrl"] = true,
@@ -314,7 +314,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_RearTruck",
-								["UniqueID"] = "323930106",
+								["UniqueID"] = "912212633",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_truck.obj",
 								["ForceObjUrl"] = true,
@@ -327,7 +327,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_OmniMounts_Red",
-								["UniqueID"] = "320643272",
+								["UniqueID"] = "2960186692",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_mounts_red.obj",
 								["ForceObjUrl"] = true,
@@ -340,7 +340,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_BashGuard_Mounts",
-								["UniqueID"] = "1210781609",
+								["UniqueID"] = "804353259",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_bash_metal.obj",
 								["ForceObjUrl"] = true,
@@ -353,7 +353,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_Dual6374_Motors",
-								["UniqueID"] = "1766788974",
+								["UniqueID"] = "2223928376",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_motors.obj",
 								["ForceObjUrl"] = true,
@@ -366,7 +366,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_HTD5M_Drivetrain",
-								["UniqueID"] = "2742196767",
+								["UniqueID"] = "1491804212",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_drivetrain.obj",
 								["ForceObjUrl"] = true,
@@ -381,7 +381,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "BackCarry_WheelHub_FL",
-										["UniqueID"] = "832466654",
+										["UniqueID"] = "3250743029",
 										["ClassName"] = "model2",
 										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 										["ForceObjUrl"] = true,
@@ -392,7 +392,7 @@
 							},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_FL",
-								["UniqueID"] = "1659583897",
+								["UniqueID"] = "988382454",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 								["ForceObjUrl"] = true,
@@ -408,7 +408,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "BackCarry_WheelHub_FR",
-										["UniqueID"] = "2169095132",
+										["UniqueID"] = "4056968476",
 										["ClassName"] = "model2",
 										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 										["ForceObjUrl"] = true,
@@ -419,7 +419,7 @@
 							},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_FR",
-								["UniqueID"] = "3986325791",
+								["UniqueID"] = "3544138427",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 								["ForceObjUrl"] = true,
@@ -435,7 +435,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "BackCarry_WheelHub_RL",
-										["UniqueID"] = "1180458653",
+										["UniqueID"] = "1285958080",
 										["ClassName"] = "model2",
 										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 										["ForceObjUrl"] = true,
@@ -446,7 +446,7 @@
 							},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_RL",
-								["UniqueID"] = "1240421630",
+								["UniqueID"] = "2678639613",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 								["ForceObjUrl"] = true,
@@ -462,7 +462,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "BackCarry_WheelHub_RR",
-										["UniqueID"] = "4046202862",
+										["UniqueID"] = "3964394640",
 										["ClassName"] = "model2",
 										["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 										["ForceObjUrl"] = true,
@@ -473,7 +473,7 @@
 							},
 							["self"] = {
 								["Name"] = "BackCarry_Wheel_RR",
-								["UniqueID"] = "1677194631",
+								["UniqueID"] = "1229923898",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 								["ForceObjUrl"] = true,
@@ -487,7 +487,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "BackCarry_CAD_SilverHeatsinkBolts",
-								["UniqueID"] = "2073598003",
+								["UniqueID"] = "1291566953",
 								["ClassName"] = "model2",
 								["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_silver.obj",
 								["ForceObjUrl"] = true,
@@ -498,7 +498,7 @@
 					},
 					["self"] = {
 						["Name"] = "BackCarry_Spine2_Mount",
-						["UniqueID"] = "2561754644",
+						["UniqueID"] = "2653259021",
 						["ClassName"] = "model2",
 						["Model"] = "models/pac/default.mdl",
 						["Bone"] = "spine 2",
@@ -512,7 +512,7 @@
 			},
 			["self"] = {
 				["Name"] = "BackCarry_Holstered_Board",
-				["UniqueID"] = "1012739229",
+				["UniqueID"] = "1123941759",
 				["ClassName"] = "group",
 			},
 		},
@@ -522,7 +522,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "ESkate_Active_Gate",
-						["UniqueID"] = "2586623251",
+						["UniqueID"] = "4093000535",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -534,7 +534,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Carve_Left_A",
-						["UniqueID"] = "2102459570",
+						["UniqueID"] = "1793054885",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -547,7 +547,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Carve_Right_D",
-						["UniqueID"] = "2011693342",
+						["UniqueID"] = "3022468544",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -560,7 +560,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_DoubleJump_BoostFlag",
-						["UniqueID"] = "3431873870",
+						["UniqueID"] = "3379329821",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -575,10 +575,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_DJ_WipeFall_AirFriction",
-								["UniqueID"] = "3311890078",
+								["UniqueID"] = "547750124",
 								["ClassName"] = "proxy",
 								["VariableName"] = "AirFriction",
-								["Expression"] = "if_event('3431873870', 0.65, 0.01)",
+								["Expression"] = "if_event('3379329821', 0.65, 0.01)",
 								["ExpressionOnHide"] = "0.01",
 								["RootOwner"] = true,
 							},
@@ -587,10 +587,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_DJ_KeepHoriz_AirMult",
-								["UniqueID"] = "1852998573",
+								["UniqueID"] = "1436101591",
 								["ClassName"] = "proxy",
 								["VariableName"] = "HorizontalAirFrictionMultiplier",
-								["Expression"] = "if_event('3431873870', 0.01, 1)",
+								["Expression"] = "if_event('3379329821', 0.01, 1)",
 								["ExpressionOnHide"] = "1",
 								["RootOwner"] = true,
 							},
@@ -599,10 +599,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_GravityAndDoubleJump",
-								["UniqueID"] = "451258445",
+								["UniqueID"] = "3077247528",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Gravity",
-								["Expression"] = "if_event('3431873870', (((-(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) * ((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)) / sqrt((clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85))*(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 2200, (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1)) * ((((if_event('3468622110', (1088.0 + 448.0 * if_event('3850645150', 1, 0)), 0) + if_event('2227673003', (-512 - 688 * clamp((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) - 10) / 30, 0, 1)), 0))) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) - ((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) * ((-((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) / 140, -2.5, 2.5))) - 2.0 * ((50 * (-((-owner_velocity_world_forward())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1))))))) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)))) + (1 - (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1))) * (((-(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) * ((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)) / sqrt((clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85))*(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 1500 * (clamp((((-owner_velocity_world_up())) - 2.0) * 2, 0, 1) * clamp((35 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 20, 0, 1))), if_event('3431873870', (((-(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) * ((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1) - (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) / sqrt((clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85))*(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 2200, (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1)) * ((((if_event('3468622110', (1088.0 + 448.0 * if_event('3850645150', 1, 0)), 0) + if_event('2227673003', (-512 - 688 * clamp((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) - 10) / 30, 0, 1)), 0))) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)) + ((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) * ((-((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1))))) / 140, -2.5, 2.5))) - 2.0 * ((50 * (-((-owner_velocity_world_forward())) * (((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1))))))) * (((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)))) + (1 - (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1))) * (((-(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) * ((part_pos_y('2009630638') - part_pos_y('2638934253')) * 0.1) - (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_x('2009630638') - part_pos_x('2638934253')) * 0.1)) / sqrt((clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85))*(clamp(delta_z('2454804903','326320414') / 60, -0.85, 0.85)) + (clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('2514444006','1328438910') / 60 + ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 1500 * (clamp((((-owner_velocity_world_up())) - 2.0) * 2, 0, 1) * clamp((35 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 20, 0, 1))), if_event('3431873870', 16900, -600)",
+								["Expression"] = "if_event('3379329821', (((-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) * ((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)) / sqrt((clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95))*(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 2200, (if_event('596975966', 1, 0)) * ((((if_event('4087392543', (1088.0 + 448.0 * if_event('709101929', 1, 0) + (780 * clamp(-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)), 0, 0.95))), 0) + if_event('2223256707', (-512 - 688 * clamp((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) - 10) / 30, 0, 1)), 0))) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) - ((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) * ((-((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) / 140, -2.5, 2.5))) - 2.0 * ((50 * (-((-owner_velocity_world_forward())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1))))))) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)))) + (1 - (if_event('596975966', 1, 0))) * (((-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) * ((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)) / sqrt((clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95))*(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 1500 * (clamp((((-owner_velocity_world_up())) - 2.0) * 2, 0, 1) * clamp((35 - (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951'))))) / 20, 0, 1))), if_event('3379329821', (((-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) * ((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1) - (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) / sqrt((clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95))*(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 2200, (if_event('596975966', 1, 0)) * ((((if_event('4087392543', (1088.0 + 448.0 * if_event('709101929', 1, 0) + (780 * clamp(-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)), 0, 0.95))), 0) + if_event('2223256707', (-512 - 688 * clamp((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) - 10) / 30, 0, 1)), 0))) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)) + ((((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) * ((-((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1))))) / 140, -2.5, 2.5))) - 2.0 * ((50 * (-((-owner_velocity_world_forward())) * (((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1)) + ((-owner_velocity_world_right())) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1))))))) * (((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)))) + (1 - (if_event('596975966', 1, 0))) * (((-(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) * ((part_pos_y('3569302979') - part_pos_y('2236151951')) * 0.1) - (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) * ((part_pos_x('3569302979') - part_pos_x('2236151951')) * 0.1)) / sqrt((clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95))*(clamp(delta_z('1503920011','201315766') / 60, -0.95, 0.95)) + (clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85))*(clamp(delta_z('686411306','2127232548') / 60 + ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 0.14, -0.85, 0.85)) + 1))) * 1500 * (clamp((((-owner_velocity_world_up())) - 2.0) * 2, 0, 1) * clamp((35 - (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951'))))) / 20, 0, 1))), if_event('3379329821', 16900, -600)",
 								["ExpressionOnHide"] = "0, 0, -600",
 								["RootOwner"] = true,
 								["VelocityRoughness"] = 60,
@@ -612,7 +612,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_RunSpeed",
-								["UniqueID"] = "2051830621",
+								["UniqueID"] = "1881866498",
 								["ClassName"] = "proxy",
 								["VariableName"] = "RunSpeed",
 								["Expression"] = "0",
@@ -623,7 +623,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_SprintSpeed",
-								["UniqueID"] = "3915270714",
+								["UniqueID"] = "4071445489",
 								["ClassName"] = "proxy",
 								["VariableName"] = "SprintSpeed",
 								["Expression"] = "0",
@@ -634,7 +634,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_WalkSpeed",
-								["UniqueID"] = "3637312214",
+								["UniqueID"] = "2763594442",
 								["ClassName"] = "proxy",
 								["VariableName"] = "WalkSpeed",
 								["Expression"] = "0",
@@ -645,7 +645,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_DuckSpeed",
-								["UniqueID"] = "3254188142",
+								["UniqueID"] = "2669628668",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DuckSpeed",
 								["Expression"] = "0",
@@ -656,7 +656,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_GroundFriction",
-								["UniqueID"] = "2978738745",
+								["UniqueID"] = "173549055",
 								["ClassName"] = "proxy",
 								["VariableName"] = "GroundFriction",
 								["Expression"] = "0.048",
@@ -667,7 +667,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Skate_JumpHeight",
-								["UniqueID"] = "966312169",
+								["UniqueID"] = "4004605996",
 								["ClassName"] = "proxy",
 								["VariableName"] = "JumpHeight",
 								["Expression"] = "260.0",
@@ -677,7 +677,7 @@
 					},
 					["self"] = {
 						["Name"] = "ESkate_RealWheel_Physics",
-						["UniqueID"] = "2171297074",
+						["UniqueID"] = "4057954906",
 						["ClassName"] = "player_movement",
 						["PreserveInFirstPerson"] = true,
 					},
@@ -688,7 +688,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Air_Only_FullBodyLock",
-								["UniqueID"] = "3978892884",
+								["UniqueID"] = "3592049257",
 								["ClassName"] = "event",
 								["Event"] = "is_on_ground",
 								["Operator"] = "find simple",
@@ -699,7 +699,7 @@
 					},
 					["self"] = {
 						["Name"] = "CalcMainActivity_Lock_AirTricks",
-						["UniqueID"] = "2974269856",
+						["UniqueID"] = "1582782368",
 						["ClassName"] = "custom_animation",
 						["Data"] = "{\"Type\":\"sequence\",\"UseReferencePose\":true,\"StartFrame\":1,\"RestartFrame\":1,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{}}]}",
 						["AnimationType"] = "sequence",
@@ -717,7 +717,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Hide_In_Air",
-										["UniqueID"] = "152748455",
+										["UniqueID"] = "932301267",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -729,7 +729,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_SpeedBlend_RidePower",
-										["UniqueID"] = "1550843225",
+										["UniqueID"] = "2323688141",
 										["ClassName"] = "proxy",
 										["VariableName"] = "BonePower",
 										["Expression"] = "lerp(0.12, feedback_x(), 1 - clamp((owner_velocity_length() - 2.2) / 6.2, 0, 1))",
@@ -739,7 +739,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Ride",
-								["UniqueID"] = "888372527",
+								["UniqueID"] = "392309421",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/eskate_ride_lower_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -755,7 +755,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Crouch_OnGround",
-										["UniqueID"] = "1981633634",
+										["UniqueID"] = "1176305810",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -767,7 +767,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_SpeedBlend_CrouchPower",
-										["UniqueID"] = "3864139570",
+										["UniqueID"] = "1903573241",
 										["ClassName"] = "proxy",
 										["VariableName"] = "BonePower",
 										["Expression"] = "lerp(0.12, feedback_x(), clamp((owner_velocity_length() - 2.2) / 6.2, 0, 1))",
@@ -777,7 +777,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Crouch_Turbo",
-								["UniqueID"] = "605673256",
+								["UniqueID"] = "3575579537",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/eskate_crouch_lower_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -793,7 +793,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Show_In_Air",
-										["UniqueID"] = "4099137445",
+										["UniqueID"] = "1181022600",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -805,7 +805,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Hide_Jump_During_Backflip",
-										["UniqueID"] = "1187657167",
+										["UniqueID"] = "784407760",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -817,10 +817,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Jump_RaycastLandingSync",
-										["UniqueID"] = "744685317",
+										["UniqueID"] = "182641143",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Offset",
-										["Expression"] = "lerp(0.28, feedback_x(), clamp((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (0.58 - clamp(((-owner_velocity_world_up())) / 5.5, 0, 1) * 0.30) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * (0.735 + 0.25 * (1 - clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) / max(-((-owner_velocity_world_up())) * 50, 160)) / 0.36, 0, 1))), 0.02, 0.985))",
+										["Expression"] = "lerp(0.28, feedback_x(), clamp((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (0.58 - clamp(((-owner_velocity_world_up())) / 5.5, 0, 1) * 0.30) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * (0.735 + 0.25 * (1 - clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) / max(-((-owner_velocity_world_up())) * 50, 160)) / 0.36, 0, 1))), 0.02, 0.985))",
 										["ExpressionOnHide"] = "0.28",
 										["RootOwner"] = true,
 									},
@@ -828,7 +828,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_Ollie_Jump",
-								["UniqueID"] = "3146114491",
+								["UniqueID"] = "3852636029",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/eskate_jump_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -845,7 +845,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Flip_In_Air_Only",
-										["UniqueID"] = "3103798255",
+										["UniqueID"] = "1805165081",
 										["ClassName"] = "event",
 										["Event"] = "is_on_ground",
 										["Operator"] = "find simple",
@@ -857,7 +857,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Show_Backflip_UntilLanded",
-										["UniqueID"] = "601495295",
+										["UniqueID"] = "1108895489",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -869,10 +869,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Backflip_LandingSync",
-										["UniqueID"] = "100660075",
+										["UniqueID"] = "2808723238",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Offset",
-										["Expression"] = "clamp(max((feedback_x() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_x() * clamp((timeex() - 0.03) * 100, 0, 1)), 0.025 + (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 0.955)), 0.025, 0.980)",
+										["Expression"] = "clamp(max((feedback_x() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_x() * clamp((timeex() - 0.03) * 100, 0, 1)), 0.025 + (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 0.955)), 0.025, 0.980)",
 										["ExpressionOnHide"] = "0.025",
 										["RootOwner"] = true,
 										["ResetVelocitiesOnHide"] = true,
@@ -881,7 +881,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mixamo_ESkate_AirBackflip",
-								["UniqueID"] = "962508596",
+								["UniqueID"] = "2915839433",
 								["ClassName"] = "custom_animation",
 								["URL"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/eskate_backflip_pac3_anim.txt",
 								["AnimationType"] = "stance",
@@ -895,7 +895,7 @@
 					},
 					["self"] = {
 						["Name"] = "Mixamo_Rider_AnimStateMachine",
-						["UniqueID"] = "2138504304",
+						["UniqueID"] = "3567129864",
 						["ClassName"] = "group",
 					},
 				},
@@ -905,19 +905,30 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Rider_Entity_BoardNormal",
-								["UniqueID"] = "3450374930",
+								["UniqueID"] = "3900792278",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Angles",
-								["Expression"] = "lerp(0.26, feedback_x(), ((-clamp(atan(delta_z('326320414','2454804903') / 60) * 57.2958, -40, 40)) + ((((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 3) / 9, 0, 1)) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * ((clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 6) / 20, 0, 1) * clamp(((((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) / max(-((-owner_velocity_world_up())) * 50, 160))) - 0.06) / 0.16, 0, 1)))) * (if_event('631225424', clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 6) / 14, 0, 1) * clamp((0.26 - (((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) / max(-((-owner_velocity_world_up())) * 50, 160)))) / 0.10, 0, 1), 1)))) * ((clamp(-atan(((-owner_velocity_world_up())) / max(sqrt(((-owner_velocity_world_forward()))*((-owner_velocity_world_forward())) + ((-owner_velocity_world_right()))*((-owner_velocity_world_right()))), 5.2)) * 57.2958, -30, 26)) - (-clamp(atan(delta_z('326320414','2454804903') / 60) * 57.2958, -40, 40))))), (atan2(sin(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958), lerp(0.22, feedback_z(), (-clamp(atan(delta_z('2514444006','1328438910') / 60) * 57.2958, -32, 32)) + clamp(((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 10.5, -10.5, 10.5))",
+								["Expression"] = "lerp(0.26, feedback_x(), ((-clamp(atan(delta_z('201315766','1503920011') / 60) * 57.2958, -48, 48)) + (((1 - (if_event('596975966', 1, 0))) * ((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 3) / 9, 0, 1)) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * ((clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 6) / 20, 0, 1) * clamp(((((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) / max(-((-owner_velocity_world_up())) * 50, 160))) - 0.06) / 0.16, 0, 1)))) * (if_event('988197973', clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 6) / 14, 0, 1) * clamp((0.26 - (((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) / max(-((-owner_velocity_world_up())) * 50, 160)))) / 0.10, 0, 1), 1)))) * ((clamp(-atan(((-owner_velocity_world_up())) / max(sqrt(((-owner_velocity_world_forward()))*((-owner_velocity_world_forward())) + ((-owner_velocity_world_right()))*((-owner_velocity_world_right()))), 5.2)) * 57.2958, -30, 26)) - (-clamp(atan(delta_z('201315766','1503920011') / 60) * 57.2958, -48, 48))))), (atan2(sin(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958), lerp(0.22, feedback_z(), (-clamp(atan(delta_z('686411306','2127232548') / 60) * 57.2958, -36, 36)) + clamp(((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 10.5, -10.5, 10.5))",
 								["RootOwner"] = true,
 								["PlayerAngles"] = true,
 								["ZeroEyePitch"] = true,
 							},
 						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Proxy_Rider_RampHug_Z",
+								["UniqueID"] = "3962488122",
+								["ClassName"] = "proxy",
+								["VariableName"] = "Position",
+								["Expression"] = "0, 0, lerp(0.32, feedback_z(), -clamp((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))), 0, 13) * (if_event('596975966', 1, 0)))",
+								["RootOwner"] = true,
+							},
+						},
 					},
 					["self"] = {
 						["Name"] = "Rider_BoardNormal_EntityAlign",
-						["UniqueID"] = "1165989952",
+						["UniqueID"] = "3603925186",
 						["ClassName"] = "entity2",
 						["Position"] = Vector(0, 0, 0),
 						["Angles"] = Angle(0, 0, 0),
@@ -929,10 +940,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "YawOnly_Lock_VelocityHeading",
-								["UniqueID"] = "3991781675",
+								["UniqueID"] = "3123182603",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Angles",
-								["Expression"] = "0, atan2(sin(((feedback_y() + ((atan2(sin((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533), cos((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533)) * 57.2958)) * (clamp(1 - timeex() * 20, 0, 1)) + ((-((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * cos((feedback_y() * 0.0174533)) + ((-owner_velocity_world_right())) * sin((feedback_y() * 0.0174533))))) / 140, -2.5, 2.5) * 57.2958 * min(frametime(), 0.05) * (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1)))) * (1 - (clamp(1 - timeex() * 20, 0, 1))))) * 0.0174533), cos(((feedback_y() + ((atan2(sin((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533), cos((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533)) * 57.2958)) * (clamp(1 - timeex() * 20, 0, 1)) + ((-((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * clamp(((50 * (((-owner_velocity_world_forward())) * cos((feedback_y() * 0.0174533)) + ((-owner_velocity_world_right())) * sin((feedback_y() * 0.0174533))))) / 140, -2.5, 2.5) * 57.2958 * min(frametime(), 0.05) * (clamp((10 - (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253'))))) / 6, 0, 1)))) * (1 - (clamp(1 - timeex() * 20, 0, 1))))) * 0.0174533)) * 57.2958, 0",
+								["Expression"] = "0, atan2(sin(((feedback_y() + ((atan2(sin((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533), cos((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533)) * 57.2958)) * (clamp(1 - timeex() * 20, 0, 1)) + ((-((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * ((if_event('596975966', 1, 0)) * clamp(((50 * (((-owner_velocity_world_forward())) * cos((feedback_y() * 0.0174533)) + ((-owner_velocity_world_right())) * sin((feedback_y() * 0.0174533))))) / 140, -2.5, 2.5) * 57.2958 + (1 - (if_event('596975966', 1, 0))) * 240) * min(frametime(), 0.05))) * (1 - (clamp(1 - timeex() * 20, 0, 1))))) * 0.0174533), cos(((feedback_y() + ((atan2(sin((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533), cos((owner_eye_angle_yaw() * 90 - feedback_y()) * 0.0174533)) * 57.2958)) * (clamp(1 - timeex() * 20, 0, 1)) + ((-((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * ((if_event('596975966', 1, 0)) * clamp(((50 * (((-owner_velocity_world_forward())) * cos((feedback_y() * 0.0174533)) + ((-owner_velocity_world_right())) * sin((feedback_y() * 0.0174533))))) / 140, -2.5, 2.5) * 57.2958 + (1 - (if_event('596975966', 1, 0))) * 240) * min(frametime(), 0.05))) * (1 - (clamp(1 - timeex() * 20, 0, 1))))) * 0.0174533)) * 57.2958, 0",
 								["RootOwner"] = true,
 								["PlayerAngles"] = true,
 								["ZeroEyePitch"] = true,
@@ -946,7 +957,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Front_ZMarker",
-										["UniqueID"] = "2454804903",
+										["UniqueID"] = "1503920011",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -957,7 +968,7 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Front",
-								["UniqueID"] = "3155244514",
+								["UniqueID"] = "2345452584",
 								["ClassName"] = "jiggle",
 								["Position"] = Vector(30.0, 0.0, 36),
 								["Ground"] = true,
@@ -977,7 +988,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Back_ZMarker",
-										["UniqueID"] = "326320414",
+										["UniqueID"] = "201315766",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -988,7 +999,7 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Back",
-								["UniqueID"] = "112665153",
+								["UniqueID"] = "3173451668",
 								["ClassName"] = "jiggle",
 								["Position"] = Vector(-30.0, 0.0, 36),
 								["Ground"] = true,
@@ -1008,7 +1019,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Left_ZMarker",
-										["UniqueID"] = "2514444006",
+										["UniqueID"] = "686411306",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -1019,7 +1030,7 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Left",
-								["UniqueID"] = "237755187",
+								["UniqueID"] = "3148351893",
 								["ClassName"] = "jiggle",
 								["Position"] = Vector(0.0, 30.0, 36),
 								["Ground"] = true,
@@ -1039,7 +1050,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "LaserProbe_Right_ZMarker",
-										["UniqueID"] = "1328438910",
+										["UniqueID"] = "2127232548",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Alpha"] = 0,
@@ -1050,7 +1061,7 @@
 							},
 							["self"] = {
 								["Name"] = "LaserProbe_Right",
-								["UniqueID"] = "1928970947",
+								["UniqueID"] = "1447368713",
 								["ClassName"] = "jiggle",
 								["Position"] = Vector(0.0, -30.0, 36),
 								["Ground"] = true,
@@ -1070,10 +1081,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Slope_And_CurveYaw",
-										["UniqueID"] = "1308870821",
+										["UniqueID"] = "3505778914",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Angles",
-										["Expression"] = "lerp(0.26, feedback_x(), ((-clamp(atan(delta_z('326320414','2454804903') / 60) * 57.2958, -40, 40)) + ((((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 3) / 9, 0, 1)) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * ((clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 6) / 20, 0, 1) * clamp(((((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) / max(-((-owner_velocity_world_up())) * 50, 160))) - 0.06) / 0.16, 0, 1)))) * (if_event('631225424', clamp(((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 6) / 14, 0, 1) * clamp((0.26 - (((max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) / max(-((-owner_velocity_world_up())) * 50, 160)))) / 0.10, 0, 1), 1)))) * ((clamp(-atan(((-owner_velocity_world_up())) / max(sqrt(((-owner_velocity_world_forward()))*((-owner_velocity_world_forward())) + ((-owner_velocity_world_right()))*((-owner_velocity_world_right()))), 5.2)) * 57.2958, -30, 26)) - (-clamp(atan(delta_z('326320414','2454804903') / 60) * 57.2958, -40, 40))))), 0, lerp(0.22, feedback_z(), -clamp(atan(delta_z('2514444006','1328438910') / 60) * 57.2958, -32, 32))",
+										["Expression"] = "lerp(0.26, feedback_x(), ((-clamp(atan(delta_z('201315766','1503920011') / 60) * 57.2958, -48, 48)) + (((1 - (if_event('596975966', 1, 0))) * ((1 - (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1))) * (clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 3) / 9, 0, 1)) + (clamp((-((-owner_velocity_world_up())) + 0.3) / 1.2, 0, 1)) * ((clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 6) / 20, 0, 1) * clamp(((((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) / max(-((-owner_velocity_world_up())) * 50, 160))) - 0.06) / 0.16, 0, 1)))) * (if_event('988197973', clamp(((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 6) / 14, 0, 1) * clamp((0.26 - (((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) / max(-((-owner_velocity_world_up())) * 50, 160)))) / 0.10, 0, 1), 1)))) * ((clamp(-atan(((-owner_velocity_world_up())) / max(sqrt(((-owner_velocity_world_forward()))*((-owner_velocity_world_forward())) + ((-owner_velocity_world_right()))*((-owner_velocity_world_right()))), 5.2)) * 57.2958, -30, 26)) - (-clamp(atan(delta_z('201315766','1503920011') / 60) * 57.2958, -48, 48))))), 0, lerp(0.22, feedback_z(), -clamp(atan(delta_z('686411306','2127232548') / 60) * 57.2958, -36, 36))",
 										["RootOwner"] = true,
 										["ZeroEyePitch"] = true,
 									},
@@ -1086,7 +1097,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Spin_InAir",
-														["UniqueID"] = "455873240",
+														["UniqueID"] = "679510850",
 														["ClassName"] = "event",
 														["Event"] = "is_on_ground",
 														["Operator"] = "find simple",
@@ -1098,7 +1109,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Spin_Gate",
-														["UniqueID"] = "3461718000",
+														["UniqueID"] = "3251028520",
 														["ClassName"] = "event",
 														["Event"] = "command",
 														["Operator"] = "equal",
@@ -1109,10 +1120,10 @@
 											},
 											["self"] = {
 												["Name"] = "Proxy_Trick360_Angles",
-												["UniqueID"] = "2778229337",
+												["UniqueID"] = "1574012606",
 												["ClassName"] = "proxy",
 												["VariableName"] = "Angles",
-												["Expression"] = "0, max((feedback_y() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_y() * clamp((timeex() - 0.03) * 100, 0, 1)), (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 360)), max((feedback_z() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_z() * clamp((timeex() - 0.03) * 100, 0, 1)), (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 360))",
+												["Expression"] = "0, max((feedback_y() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_y() * clamp((timeex() - 0.03) * 100, 0, 1)), (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 360)), max((feedback_z() * clamp((timeex() - 0.03) * 100, 0, 1)), lerp(0.65, (feedback_z() * clamp((timeex() - 0.03) * 100, 0, 1)), (clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 360))",
 												["ExpressionOnHide"] = "0, 0, 0",
 												["RootOwner"] = true,
 												["ResetVelocitiesOnHide"] = true,
@@ -1124,7 +1135,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Pop_InAir",
-														["UniqueID"] = "2859884119",
+														["UniqueID"] = "1355743891",
 														["ClassName"] = "event",
 														["Event"] = "is_on_ground",
 														["Operator"] = "find simple",
@@ -1136,7 +1147,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Trick360_Pop_Gate",
-														["UniqueID"] = "853179898",
+														["UniqueID"] = "2389440585",
 														["ClassName"] = "event",
 														["Event"] = "command",
 														["Operator"] = "equal",
@@ -1147,10 +1158,10 @@
 											},
 											["self"] = {
 												["Name"] = "Proxy_Trick360_PopZ",
-												["UniqueID"] = "3517755613",
+												["UniqueID"] = "2542005221",
 												["ClassName"] = "proxy",
 												["VariableName"] = "Position",
-												["Expression"] = "0, 0, sin((clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('2454804903','2638934253') + delta_z('326320414','2638934253')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 3.14159) * 4.5",
+												["Expression"] = "0, 0, sin((clamp(timeex() / max(timeex() + (max(((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1)) + sqrt(max((max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) * (max((((-owner_velocity_world_up())) * 50), 390 * clamp(1 - timeex() / 0.14, 0, 1))) + 1200 * (max(0, (max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))) - 10)), 0))) / 600) - 0.14, 0)), 0.04), 0, 1)) * 3.14159) * 4.5",
 												["ExpressionOnHide"] = "0, 0, 0",
 												["RootOwner"] = true,
 												["ResetVelocitiesOnHide"] = true,
@@ -1162,10 +1173,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Deck_Carve_Lean",
-														["UniqueID"] = "3042210325",
+														["UniqueID"] = "804685921",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, 0, lerp(0.14, feedback_z(), ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 16)",
+														["Expression"] = "0, 0, lerp(0.14, feedback_z(), ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 16)",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -1174,7 +1185,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Deck_Griptape",
-														["UniqueID"] = "1837093301",
+														["UniqueID"] = "3616397625",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_griptape.obj",
 														["ForceObjUrl"] = true,
@@ -1188,7 +1199,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Deck_WoodEdge",
-														["UniqueID"] = "3644649374",
+														["UniqueID"] = "2481656747",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_wood.obj",
 														["ForceObjUrl"] = true,
@@ -1202,7 +1213,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Deck_RedDeckBolts",
-														["UniqueID"] = "3173894102",
+														["UniqueID"] = "2567618030",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_accents_red.obj",
 														["ForceObjUrl"] = true,
@@ -1216,7 +1227,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Deck_Enclosure",
-														["UniqueID"] = "1543914534",
+														["UniqueID"] = "732761123",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_enclosure.obj",
 														["ForceObjUrl"] = true,
@@ -1230,7 +1241,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Top_GB2894_Decal",
-														["UniqueID"] = "2930251402",
+														["UniqueID"] = "2375921390",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_warning_decal.obj",
 														["ForceObjUrl"] = true,
@@ -1243,7 +1254,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Deck_SilverHeatsinkBolts",
-														["UniqueID"] = "2963774815",
+														["UniqueID"] = "3021756717",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_deck_silver.obj",
 														["ForceObjUrl"] = true,
@@ -1252,10 +1263,64 @@
 														["Color"] = Vector(1, 1, 1),
 													},
 												},
+												[8] = {
+													["children"] = {
+														[1] = {
+															["children"] = {},
+															["self"] = {
+																["Name"] = "IK_L_KneePole_Auto",
+																["UniqueID"] = "1369248841",
+																["ClassName"] = "model2",
+																["Model"] = "models/pac/default.mdl",
+																["Position"] = Vector(20, 0, 0),
+																["Alpha"] = 0,
+																["Size"] = 0.05,
+															},
+														},
+													},
+													["self"] = {
+														["Name"] = "FootIK_Left_Target (左脚IK球-可拖动)",
+														["UniqueID"] = "2401288451",
+														["ClassName"] = "model2",
+														["Model"] = "models/pac/default.mdl",
+														["Position"] = Vector(-8.5, 0.5, 7.3),
+														["Angles"] = Angle(0, -70, 0),
+														["Color"] = Vector(0.15, 0.85, 1),
+														["Alpha"] = 0.55,
+														["Size"] = 0.25,
+													},
+												},
+												[9] = {
+													["children"] = {
+														[1] = {
+															["children"] = {},
+															["self"] = {
+																["Name"] = "IK_R_KneePole_Auto",
+																["UniqueID"] = "130401209",
+																["ClassName"] = "model2",
+																["Model"] = "models/pac/default.mdl",
+																["Position"] = Vector(20, 0, 0),
+																["Alpha"] = 0,
+																["Size"] = 0.05,
+															},
+														},
+													},
+													["self"] = {
+														["Name"] = "FootIK_Right_Target (右脚IK球-可拖动)",
+														["UniqueID"] = "1553429842",
+														["ClassName"] = "model2",
+														["Model"] = "models/pac/default.mdl",
+														["Position"] = Vector(8.5, -0.5, 7.3),
+														["Angles"] = Angle(0, -55, 0),
+														["Color"] = Vector(1, 0.55, 0.15),
+														["Alpha"] = 0.55,
+														["Size"] = 0.25,
+													},
+												},
 											},
 											["self"] = {
 												["Name"] = "Deck_Carve_Roll_Pivot",
-												["UniqueID"] = "1457818135",
+												["UniqueID"] = "3677914588",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(0, 0, 2.1525),
@@ -1270,10 +1335,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Front_Truck_Steer",
-														["UniqueID"] = "2066705969",
+														["UniqueID"] = "3582192901",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, lerp(0.14, feedback_y(), ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * -24), 0",
+														["Expression"] = "0, lerp(0.14, feedback_y(), ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * -24), 0",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -1282,7 +1347,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Front_Truck_Mesh",
-														["UniqueID"] = "3322740842",
+														["UniqueID"] = "773923478",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_front_truck.obj",
 														["ForceObjUrl"] = true,
@@ -1296,7 +1361,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_FL",
-													["UniqueID"] = "518018502",
+													["UniqueID"] = "3084721119",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_length_increase() * 1330.91, 0, 0",
@@ -1309,7 +1374,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_BlackTire_FL",
-													["UniqueID"] = "2521196126",
+													["UniqueID"] = "4034391697",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 													["ForceObjUrl"] = true,
@@ -1323,7 +1388,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_CoreHub_FL",
-													["UniqueID"] = "3649346286",
+													["UniqueID"] = "3258976432",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 													["ForceObjUrl"] = true,
@@ -1336,7 +1401,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_Pivot_FL",
-											["UniqueID"] = "3999635036",
+											["UniqueID"] = "1241033675",
 											["ClassName"] = "model2",
 											["Model"] = "models/pac/default.mdl",
 											["Position"] = Vector(0, 5.458, 0),
@@ -1351,7 +1416,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_FR",
-													["UniqueID"] = "1273138245",
+													["UniqueID"] = "750578911",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_length_increase() * 1330.91, 0, 0",
@@ -1364,7 +1429,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_BlackTire_FR",
-													["UniqueID"] = "3761650518",
+													["UniqueID"] = "3936699845",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 													["ForceObjUrl"] = true,
@@ -1378,7 +1443,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_CoreHub_FR",
-													["UniqueID"] = "1794316610",
+													["UniqueID"] = "1059288805",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 													["ForceObjUrl"] = true,
@@ -1391,7 +1456,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_Pivot_FR",
-											["UniqueID"] = "3728457632",
+											["UniqueID"] = "838493834",
 											["ClassName"] = "model2",
 											["Model"] = "models/pac/default.mdl",
 											["Position"] = Vector(0, -5.458, 0),
@@ -1403,7 +1468,7 @@
 											},
 											["self"] = {
 												["Name"] = "Front_Truck_Steer_Pivot",
-												["UniqueID"] = "937158538",
+												["UniqueID"] = "1271533947",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(15.58, 0, 2.1525),
@@ -1418,10 +1483,10 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "Proxy_Rear_Truck_CounterSteer",
-														["UniqueID"] = "3303228944",
+														["UniqueID"] = "500754663",
 														["ClassName"] = "proxy",
 														["VariableName"] = "Angles",
-														["Expression"] = "0, lerp(0.14, feedback_y(), ((if_event('2011693342', 1, 0) - if_event('2102459570', 1, 0))) * 14), 0",
+														["Expression"] = "0, lerp(0.14, feedback_y(), ((if_event('3022468544', 1, 0) - if_event('1793054885', 1, 0))) * 14), 0",
 														["RootOwner"] = true,
 														["ZeroEyePitch"] = true,
 													},
@@ -1430,7 +1495,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Rear_Truck",
-														["UniqueID"] = "2523420990",
+														["UniqueID"] = "1790182980",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_truck.obj",
 														["ForceObjUrl"] = true,
@@ -1442,7 +1507,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Omni_Mounts_RedCNC",
-														["UniqueID"] = "4003050398",
+														["UniqueID"] = "2166974892",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_mounts_red.obj",
 														["ForceObjUrl"] = true,
@@ -1454,7 +1519,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_BashGuard_CNC_Body",
-														["UniqueID"] = "870244220",
+														["UniqueID"] = "2256241156",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_bash_metal.obj",
 														["ForceObjUrl"] = true,
@@ -1466,7 +1531,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_Dual_6374_Motors",
-														["UniqueID"] = "3603304572",
+														["UniqueID"] = "885347724",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_motors.obj",
 														["ForceObjUrl"] = true,
@@ -1478,7 +1543,7 @@
 													["children"] = {},
 													["self"] = {
 														["Name"] = "CAD_HTD5M_Belts_Pulleys",
-														["UniqueID"] = "3262580426",
+														["UniqueID"] = "372224404",
 														["ClassName"] = "model2",
 														["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_rear_drivetrain.obj",
 														["ForceObjUrl"] = true,
@@ -1492,7 +1557,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_RL",
-													["UniqueID"] = "707642101",
+													["UniqueID"] = "2774591290",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_length_increase() * 1330.91, 0, 0",
@@ -1505,7 +1570,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_BlackTire_RL",
-													["UniqueID"] = "2533730766",
+													["UniqueID"] = "2920555098",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 													["ForceObjUrl"] = true,
@@ -1519,7 +1584,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_CoreHub_RL",
-													["UniqueID"] = "3765443567",
+													["UniqueID"] = "3160887398",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 													["ForceObjUrl"] = true,
@@ -1532,7 +1597,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_Pivot_RL",
-											["UniqueID"] = "2507254921",
+											["UniqueID"] = "1949458269",
 											["ClassName"] = "model2",
 											["Model"] = "models/pac/default.mdl",
 											["Position"] = Vector(0, 5.458, 0),
@@ -1547,7 +1612,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "WheelSpin_RR",
-													["UniqueID"] = "3700773250",
+													["UniqueID"] = "2858441724",
 													["ClassName"] = "proxy",
 													["VariableName"] = "Angles",
 													["Expression"] = "owner_velocity_length_increase() * 1330.91, 0, 0",
@@ -1560,7 +1625,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_BlackTire_RR",
-													["UniqueID"] = "1322493819",
+													["UniqueID"] = "2662059958",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_tire.obj",
 													["ForceObjUrl"] = true,
@@ -1574,7 +1639,7 @@
 												["children"] = {},
 												["self"] = {
 													["Name"] = "Cloudwheel105_CoreHub_RR",
-													["UniqueID"] = "1299226631",
+													["UniqueID"] = "2764746790",
 													["ClassName"] = "model2",
 													["Model"] = "https://cdn.jsdelivr.net/gh/204343414/_Gmod@4a793cc/eskate/cad/cad_wheel_hub.obj",
 													["ForceObjUrl"] = true,
@@ -1587,7 +1652,7 @@
 										},
 										["self"] = {
 											["Name"] = "Cloudwheel105_Pivot_RR",
-											["UniqueID"] = "3250954377",
+											["UniqueID"] = "139523819",
 											["ClassName"] = "model2",
 											["Model"] = "models/pac/default.mdl",
 											["Position"] = Vector(0, -5.458, 0),
@@ -1599,7 +1664,7 @@
 											},
 											["self"] = {
 												["Name"] = "Rear_Truck_Steer_Pivot",
-												["UniqueID"] = "3613502218",
+												["UniqueID"] = "2966807030",
 												["ClassName"] = "model2",
 												["Model"] = "models/pac/default.mdl",
 												["Position"] = Vector(-15.58, 0, 2.1525),
@@ -1611,7 +1676,7 @@
 									},
 									["self"] = {
 										["Name"] = "Board_Trick_360_Pivot",
-										["UniqueID"] = "2369659241",
+										["UniqueID"] = "559970840",
 										["ClassName"] = "model2",
 										["Model"] = "models/pac/default.mdl",
 										["Position"] = Vector(0.5, -1.6, 0),
@@ -1620,10 +1685,21 @@
 										["Scale"] = Vector(1, 1, 1),
 									},
 								},
+								[3] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_Board_RampHug_Z",
+										["UniqueID"] = "3719459803",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "0, 0, lerp(0.32, feedback_z(), -clamp((max(0, 0.5 * (delta_z('1503920011','2236151951') + delta_z('201315766','2236151951')))), 0, 13) * (if_event('596975966', 1, 0)))",
+										["RootOwner"] = true,
+									},
+								},
 							},
 							["self"] = {
 								["Name"] = "Board_Slope_Pivot",
-								["UniqueID"] = "3000253998",
+								["UniqueID"] = "1464050917",
 								["ClassName"] = "model2",
 								["Model"] = "models/pac/default.mdl",
 								["Alpha"] = 0,
@@ -1635,7 +1711,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Feet_Origin_ZMarker",
-								["UniqueID"] = "2638934253",
+								["UniqueID"] = "2236151951",
 								["ClassName"] = "model2",
 								["Model"] = "models/pac/default.mdl",
 								["Position"] = Vector(0, 0, 0),
@@ -1648,7 +1724,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Nose_Dir_Marker",
-								["UniqueID"] = "2009630638",
+								["UniqueID"] = "3569302979",
 								["ClassName"] = "model2",
 								["Model"] = "models/pac/default.mdl",
 								["Position"] = Vector(10, 0, 0),
@@ -1660,7 +1736,7 @@
 					},
 					["self"] = {
 						["Name"] = "Yaw_Only_Base",
-						["UniqueID"] = "964164799",
+						["UniqueID"] = "2451204114",
 						["ClassName"] = "model2",
 						["Model"] = "models/pac/default.mdl",
 						["Bone"] = "pos_noang",
@@ -1675,7 +1751,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "InAir_Only_Gate",
-								["UniqueID"] = "2561903455",
+								["UniqueID"] = "1928239802",
 								["ClassName"] = "event",
 								["Event"] = "is_on_ground",
 								["Operator"] = "find simple",
@@ -1689,7 +1765,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "FirstSpace_Pressed_InAir",
-										["UniqueID"] = "3653391502",
+										["UniqueID"] = "2391194665",
 										["ClassName"] = "event",
 										["Event"] = "button",
 										["Operator"] = "equal",
@@ -1701,7 +1777,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Mark_SpaceSeen",
-										["UniqueID"] = "1823141921",
+										["UniqueID"] = "1377033621",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1711,7 +1787,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mark_FirstSpace_Seen",
-								["UniqueID"] = "3205767360",
+								["UniqueID"] = "1928950091",
 								["ClassName"] = "group",
 							},
 						},
@@ -1721,7 +1797,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "RampAir_Timer_0.14s",
-										["UniqueID"] = "3355546357",
+										["UniqueID"] = "3437798450",
 										["ClassName"] = "event",
 										["Event"] = "timerx",
 										["Operator"] = "above",
@@ -1733,7 +1809,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Mark_RampAirSeen",
-										["UniqueID"] = "1615435819",
+										["UniqueID"] = "3260075564",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1743,7 +1819,7 @@
 							},
 							["self"] = {
 								["Name"] = "Mark_RampAir_Seen",
-								["UniqueID"] = "1333413602",
+								["UniqueID"] = "179472516",
 								["ClassName"] = "group",
 							},
 						},
@@ -1753,7 +1829,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Space_Released_InAir",
-										["UniqueID"] = "602534731",
+										["UniqueID"] = "2934816101",
 										["ClassName"] = "event",
 										["Event"] = "button",
 										["Operator"] = "equal",
@@ -1765,7 +1841,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Require_FirstSpace_Seen",
-										["UniqueID"] = "2186830655",
+										["UniqueID"] = "3862527407",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -1777,7 +1853,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Arm_Only_If_Unused",
-										["UniqueID"] = "2484689093",
+										["UniqueID"] = "1776445088",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -1789,7 +1865,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Arm_DoubleJump",
-										["UniqueID"] = "3905188313",
+										["UniqueID"] = "1137638422",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1799,7 +1875,7 @@
 							},
 							["self"] = {
 								["Name"] = "Arm_DJ_OnSpaceRelease",
-								["UniqueID"] = "3740133140",
+								["UniqueID"] = "2322549370",
 								["ClassName"] = "group",
 							},
 						},
@@ -1809,7 +1885,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Key_Space_DoubleJump",
-										["UniqueID"] = "1187731735",
+										["UniqueID"] = "3705755584",
 										["ClassName"] = "event",
 										["Event"] = "button",
 										["Operator"] = "equal",
@@ -1821,7 +1897,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Require_DJ_Armed",
-										["UniqueID"] = "2549955732",
+										["UniqueID"] = "3090693197",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -1833,7 +1909,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Lock_Until_Landed",
-										["UniqueID"] = "1491326220",
+										["UniqueID"] = "1006250110",
 										["ClassName"] = "event",
 										["Event"] = "command",
 										["Operator"] = "equal",
@@ -1845,7 +1921,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Fire_Trick360",
-										["UniqueID"] = "3070343794",
+										["UniqueID"] = "2604507181",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1856,7 +1932,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Lock_DJ_UntilLanded",
-										["UniqueID"] = "695372137",
+										["UniqueID"] = "974455590",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1867,7 +1943,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Disarm_DoubleJump",
-										["UniqueID"] = "259513423",
+										["UniqueID"] = "1092264143",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1878,7 +1954,7 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Cmd_Clear_SpaceSeen",
-										["UniqueID"] = "265862106",
+										["UniqueID"] = "3516691827",
 										["ClassName"] = "command",
 										["ExecuteOnWear"] = false,
 										["ExecuteOnShow"] = true,
@@ -1888,14 +1964,14 @@
 							},
 							["self"] = {
 								["Name"] = "DoubleJump_Space_Listener",
-								["UniqueID"] = "2806455557",
+								["UniqueID"] = "3900386200",
 								["ClassName"] = "group",
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "Trigger_Air_DoubleJump_360",
-						["UniqueID"] = "1866141809",
+						["UniqueID"] = "1985441794",
 						["ClassName"] = "group",
 					},
 				},
@@ -1905,7 +1981,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Latch_DoubleJumpSFX_0.14s",
-								["UniqueID"] = "1179638366",
+								["UniqueID"] = "617629757",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -1917,7 +1993,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "SFX_Trick360_PopWood",
-								["UniqueID"] = "2187940397",
+								["UniqueID"] = "2830830075",
 								["ClassName"] = "sound",
 								["Sound"] = "physics/wood/wood_plank_impact_hard2.wav",
 								["Volume"] = 0.85,
@@ -1930,7 +2006,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "SFX_Trick360_Whoosh",
-								["UniqueID"] = "2649609546",
+								["UniqueID"] = "2075820997",
 								["ClassName"] = "sound",
 								["Sound"] = "npc/fast_zombie/claw_miss1.wav",
 								["Volume"] = 0.72,
@@ -1942,7 +2018,7 @@
 					},
 					["self"] = {
 						["Name"] = "DoubleJump_360_SFX_Group",
-						["UniqueID"] = "2658840904",
+						["UniqueID"] = "2201294325",
 						["ClassName"] = "group",
 					},
 				},
@@ -1952,7 +2028,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "VESC_Motor_Pitch",
-								["UniqueID"] = "2616459506",
+								["UniqueID"] = "3748459327",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Pitch",
 								["Expression"] = "0.32 + clamp(owner_velocity_length() * 0.085, 0, 0.62)",
@@ -1963,7 +2039,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "VESC_Motor_Volume",
-								["UniqueID"] = "3164661207",
+								["UniqueID"] = "1806810220",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Volume",
 								["Expression"] = "clamp((owner_velocity_length() - 0.12) * 0.11, 0.01, 0.72)",
@@ -1973,7 +2049,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_6374_FOC_Whine",
-						["UniqueID"] = "1060046953",
+						["UniqueID"] = "2988498735",
 						["ClassName"] = "sound",
 						["Sound"] = "vehicles/apc/apc_idle1.wav",
 						["Volume"] = 0.25,
@@ -1988,7 +2064,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "WheelRoll_Pitch",
-								["UniqueID"] = "3680563459",
+								["UniqueID"] = "3596567630",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Pitch",
 								["Expression"] = "0.34 + clamp(owner_velocity_length() * 0.055, 0, 0.45)",
@@ -1999,7 +2075,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "WheelRoll_Volume",
-								["UniqueID"] = "2376163887",
+								["UniqueID"] = "1339130684",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Volume",
 								["Expression"] = "clamp((owner_velocity_length() - 0.20) * 0.08, 0.01, 0.42)",
@@ -2009,7 +2085,7 @@
 					},
 					["self"] = {
 						["Name"] = "SFX_Cloudwheel_RoadRoll",
-						["UniqueID"] = "1607175479",
+						["UniqueID"] = "2253377539",
 						["ClassName"] = "sound",
 						["Sound"] = "vehicles/crane/crane_extend_loop1.wav",
 						["Volume"] = 0.15,
@@ -2024,7 +2100,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Show_ChaseCam_When_Riding",
-								["UniqueID"] = "941548996",
+								["UniqueID"] = "167178287",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -2036,7 +2112,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Event_FP_View_Flag",
-								["UniqueID"] = "2674005667",
+								["UniqueID"] = "1978421992",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -2049,10 +2125,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Cam_DrawViewModel",
-								["UniqueID"] = "3878193939",
+								["UniqueID"] = "3082049111",
 								["ClassName"] = "proxy",
 								["VariableName"] = "DrawViewModel",
-								["Expression"] = "if_event('2674005667', 1, 0)",
+								["Expression"] = "if_event('1978421992', 1, 0)",
 								["RootOwner"] = true,
 							},
 						},
@@ -2060,10 +2136,10 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Cam_Position",
-								["UniqueID"] = "1515435243",
+								["UniqueID"] = "1842390368",
 								["ClassName"] = "proxy",
 								["VariableName"] = "Position",
-								["Expression"] = "if_event('2674005667', 0, -92), 0, if_event('2674005667', 0, 14)",
+								["Expression"] = "if_event('1978421992', 0, -92), 0, if_event('1978421992', 0, 14)",
 								["RootOwner"] = true,
 							},
 						},
@@ -2071,17 +2147,17 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Proxy_Cam_FOV",
-								["UniqueID"] = "879958554",
+								["UniqueID"] = "3101542550",
 								["ClassName"] = "proxy",
 								["VariableName"] = "FOV",
-								["Expression"] = "if_event('2674005667', 0, 92)",
+								["Expression"] = "if_event('1978421992', 0, 92)",
 								["RootOwner"] = true,
 							},
 						},
 					},
 					["self"] = {
 						["Name"] = "ESkate_Auto_ChaseCam",
-						["UniqueID"] = "3331251578",
+						["UniqueID"] = "2292697601",
 						["ClassName"] = "camera",
 						["Bone"] = "eyepos_eyeang",
 						["Position"] = Vector(-92, 0, 14),
@@ -2097,7 +2173,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Register_CamKey_Wake",
-								["UniqueID"] = "1044365845",
+								["UniqueID"] = "1671857230",
 								["ClassName"] = "event",
 								["Event"] = "command",
 								["Operator"] = "equal",
@@ -2108,7 +2184,7 @@
 					},
 					["self"] = {
 						["Name"] = "ESkate_Cam_WakeHelper",
-						["UniqueID"] = "2538497352",
+						["UniqueID"] = "1616574092",
 						["ClassName"] = "camera",
 						["Hide"] = true,
 					},
@@ -2119,7 +2195,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "OnGround_ResetGate",
-								["UniqueID"] = "421947936",
+								["UniqueID"] = "2373098179",
 								["ClassName"] = "event",
 								["Event"] = "is_on_ground",
 								["Operator"] = "find simple",
@@ -2131,7 +2207,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Cmd_Reset_DJ_OnLand",
-								["UniqueID"] = "1033965006",
+								["UniqueID"] = "3479986975",
 								["ClassName"] = "command",
 								["ExecuteOnWear"] = false,
 								["ExecuteOnShow"] = true,
@@ -2142,7 +2218,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Cmd_Reset_DJArmed_OnLand",
-								["UniqueID"] = "112625151",
+								["UniqueID"] = "3877463912",
 								["ClassName"] = "command",
 								["ExecuteOnWear"] = false,
 								["ExecuteOnShow"] = true,
@@ -2153,7 +2229,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "Cmd_Reset_DJSeen_OnLand",
-								["UniqueID"] = "3416654768",
+								["UniqueID"] = "775327275",
 								["ClassName"] = "command",
 								["ExecuteOnWear"] = false,
 								["ExecuteOnShow"] = true,
@@ -2163,7 +2239,7 @@
 					},
 					["self"] = {
 						["Name"] = "Reset_DJ_OnGround",
-						["UniqueID"] = "1490873573",
+						["UniqueID"] = "3223511933",
 						["ClassName"] = "group",
 					},
 				},
@@ -2171,7 +2247,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Mute_Player_Footsteps",
-						["UniqueID"] = "3558268202",
+						["UniqueID"] = "2658807635",
 						["ClassName"] = "player_config",
 						["MuteFootsteps"] = true,
 					},
@@ -2180,7 +2256,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Throttle_W",
-						["UniqueID"] = "3468622110",
+						["UniqueID"] = "4087392543",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -2193,7 +2269,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Brake_S",
-						["UniqueID"] = "2227673003",
+						["UniqueID"] = "2223256707",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -2208,7 +2284,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "OnGround_TurretGate",
-								["UniqueID"] = "1734220825",
+								["UniqueID"] = "4079558553",
 								["ClassName"] = "event",
 								["Event"] = "is_on_ground",
 								["Operator"] = "find simple",
@@ -2220,7 +2296,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "PoseParam_FreezeLegs_MoveX",
-								["UniqueID"] = "2055081826",
+								["UniqueID"] = "2635611751",
 								["ClassName"] = "poseparameter",
 								["PoseParameter"] = "move_x",
 								["Range"] = 0,
@@ -2230,7 +2306,7 @@
 							["children"] = {},
 							["self"] = {
 								["Name"] = "PoseParam_FreezeLegs_MoveY",
-								["UniqueID"] = "1369944553",
+								["UniqueID"] = "3217116481",
 								["ClassName"] = "poseparameter",
 								["PoseParameter"] = "move_y",
 								["Range"] = 0,
@@ -2242,10 +2318,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Turret_SpineLower",
-										["UniqueID"] = "2973005531",
+										["UniqueID"] = "3466292534",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Angles",
-										["Expression"] = "0, 0, lerp(0.18, feedback_z(), ((clamp(-((atan2(sin(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958)), -75, 65) * clamp((180 - abs((atan2(sin(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958))) / 55, 0, 1)) + 34) * 0.5)",
+										["Expression"] = "0, 0, lerp(0.18, feedback_z(), ((clamp(-((atan2(sin(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958)), -75, 65) * clamp((180 - abs((atan2(sin(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958))) / 55, 0, 1)) + 34) * 0.5)",
 										["RootOwner"] = true,
 										["PlayerAngles"] = true,
 										["ZeroEyePitch"] = true,
@@ -2254,7 +2330,7 @@
 							},
 							["self"] = {
 								["Name"] = "Turret_Spine_Lower",
-								["UniqueID"] = "1002034411",
+								["UniqueID"] = "1076808461",
 								["ClassName"] = "bone3",
 								["Bone"] = "spine",
 								["Angles"] = Angle(0, 0, 0),
@@ -2266,10 +2342,10 @@
 									["children"] = {},
 									["self"] = {
 										["Name"] = "Proxy_Turret_SpineUpper",
-										["UniqueID"] = "2189207637",
+										["UniqueID"] = "1515301544",
 										["ClassName"] = "proxy",
 										["VariableName"] = "Angles",
-										["Expression"] = "0, 0, lerp(0.18, feedback_z(), ((clamp(-((atan2(sin(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958)), -75, 65) * clamp((180 - abs((atan2(sin(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('2009630638') - part_pos_y('2638934253'), part_pos_x('2009630638') - part_pos_x('2638934253')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958))) / 55, 0, 1)) + 34) * 0.5)",
+										["Expression"] = "0, 0, lerp(0.18, feedback_z(), ((clamp(-((atan2(sin(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958)), -75, 65) * clamp((180 - abs((atan2(sin(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533), cos(((atan2(part_pos_y('3569302979') - part_pos_y('2236151951'), part_pos_x('3569302979') - part_pos_x('2236151951')) * 57.2958) - owner_eye_angle_yaw() * 90) * 0.0174533)) * 57.2958))) / 55, 0, 1)) + 34) * 0.5)",
 										["RootOwner"] = true,
 										["PlayerAngles"] = true,
 										["ZeroEyePitch"] = true,
@@ -2278,7 +2354,7 @@
 							},
 							["self"] = {
 								["Name"] = "Turret_Spine_Upper",
-								["UniqueID"] = "619840708",
+								["UniqueID"] = "245642267",
 								["ClassName"] = "bone3",
 								["Bone"] = "spine 2",
 								["Angles"] = Angle(0, 0, 0),
@@ -2287,7 +2363,7 @@
 					},
 					["self"] = {
 						["Name"] = "TankTurret_UpperBody_System",
-						["UniqueID"] = "633812627",
+						["UniqueID"] = "1806965864",
 						["ClassName"] = "group",
 					},
 				},
@@ -2295,7 +2371,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_Turbo_Shift",
-						["UniqueID"] = "3850645150",
+						["UniqueID"] = "709101929",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -2308,7 +2384,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Event_DoubleJump_ActiveFlag",
-						["UniqueID"] = "631225424",
+						["UniqueID"] = "988197973",
 						["ClassName"] = "event",
 						["Event"] = "command",
 						["Operator"] = "equal",
@@ -2317,17 +2393,483 @@
 						["AffectChildrenOnly"] = true,
 					},
 				},
+				[23] = {
+					["children"] = {},
+					["self"] = {
+						["Name"] = "Event_OnGround_Flag",
+						["UniqueID"] = "596975966",
+						["ClassName"] = "event",
+						["Event"] = "is_on_ground",
+						["Operator"] = "find simple",
+						["Arguments"] = "",
+						["Invert"] = false,
+						["AffectChildrenOnly"] = true,
+					},
+				},
+				[24] = {
+					["children"] = {
+						[1] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Event_FootIK_PauseDuringDJ360",
+								["UniqueID"] = "927875684",
+								["ClassName"] = "event",
+								["Event"] = "command",
+								["Operator"] = "equal",
+								["Arguments"] = "eskate_dj_used@@0@@0",
+								["Invert"] = false,
+							},
+						},
+						[2] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_L_HipMeasure",
+								["UniqueID"] = "3369688581",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "left thigh",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[3] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_L_KneeMeasure",
+								["UniqueID"] = "2209283078",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "left calf",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[4] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_L_FootMeasure",
+								["UniqueID"] = "2630649733",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "left foot",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[5] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_ZAxisReg",
+										["UniqueID"] = "3824189929",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "10*(((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))/(max(sqrt((((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))*(((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))+(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))*(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))+(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))*(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))),0.001)), 10*(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))/(max(sqrt((((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))*(((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))+(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))*(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))+(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))*(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))),0.001)), 10*(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))/(max(sqrt((((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))*(((part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))-(part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))))+(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))*(((part_pos_z('1369248841')-part_pos_z('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))-(part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))))+(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))*(((part_pos_x('1369248841')-part_pos_x('2401288451'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))-(part_pos_y('1369248841')-part_pos_y('2401288451'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))))),0.001))",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_ZAxisReg",
+								["UniqueID"] = "163351967",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[6] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_LenReg",
+										["UniqueID"] = "3133607449",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "clamp(sqrt((part_pos_x('2209283078')-part_pos_x('3369688581'))*(part_pos_x('2209283078')-part_pos_x('3369688581'))+(part_pos_y('2209283078')-part_pos_y('3369688581'))*(part_pos_y('2209283078')-part_pos_y('3369688581'))+(part_pos_z('2209283078')-part_pos_z('3369688581'))*(part_pos_z('2209283078')-part_pos_z('3369688581'))),10,26), clamp(sqrt((part_pos_x('2630649733')-part_pos_x('2209283078'))*(part_pos_x('2630649733')-part_pos_x('2209283078'))+(part_pos_y('2630649733')-part_pos_y('2209283078'))*(part_pos_y('2630649733')-part_pos_y('2209283078'))+(part_pos_z('2630649733')-part_pos_z('2209283078'))*(part_pos_z('2630649733')-part_pos_z('2209283078'))),10,26), max(sqrt((part_pos_x('2401288451')-part_pos_x('3369688581'))*(part_pos_x('2401288451')-part_pos_x('3369688581'))+(part_pos_y('2401288451')-part_pos_y('3369688581'))*(part_pos_y('2401288451')-part_pos_y('3369688581'))+(part_pos_z('2401288451')-part_pos_z('3369688581'))*(part_pos_z('2401288451')-part_pos_z('3369688581'))),0.01)",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_LenReg",
+								["UniqueID"] = "3131089756",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[7] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_TrigReg",
+										["UniqueID"] = "3135153862",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "(part_pos_x('3131089756')-part_pos_x('2236151951'))*(clamp(((part_pos_x('3131089756')-part_pos_x('2236151951'))*(part_pos_x('3131089756')-part_pos_x('2236151951'))+clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)-(part_pos_y('3131089756')-part_pos_y('2236151951'))*(part_pos_y('3131089756')-part_pos_y('2236151951')))/max(2*(part_pos_x('3131089756')-part_pos_x('2236151951'))*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15),0.01),-1,1)), (part_pos_x('3131089756')-part_pos_x('2236151951'))*(sqrt(max(0,1-(clamp(((part_pos_x('3131089756')-part_pos_x('2236151951'))*(part_pos_x('3131089756')-part_pos_x('2236151951'))+clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)-(part_pos_y('3131089756')-part_pos_y('2236151951'))*(part_pos_y('3131089756')-part_pos_y('2236151951')))/max(2*(part_pos_x('3131089756')-part_pos_x('2236151951'))*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15),0.01),-1,1))*(clamp(((part_pos_x('3131089756')-part_pos_x('2236151951'))*(part_pos_x('3131089756')-part_pos_x('2236151951'))+clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15)-(part_pos_y('3131089756')-part_pos_y('2236151951'))*(part_pos_y('3131089756')-part_pos_y('2236151951')))/max(2*(part_pos_x('3131089756')-part_pos_x('2236151951'))*clamp(max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01),2,(part_pos_x('3131089756')-part_pos_x('2236151951'))+(part_pos_y('3131089756')-part_pos_y('2236151951'))-0.15),0.01),-1,1))))), 0",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_TrigReg",
+								["UniqueID"] = "1822219092",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[8] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_KneeReg",
+										["UniqueID"] = "3355328934",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "(part_pos_x('3369688581')-part_pos_x('2236151951'))+(part_pos_x('1822219092')-part_pos_x('2236151951'))*((part_pos_x('2401288451')-part_pos_x('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))+(part_pos_y('1822219092')-part_pos_y('2236151951'))*(((part_pos_y('2401288451')-part_pos_y('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_z('163351967')-part_pos_z('2236151951'))*0.1)-((part_pos_z('2401288451')-part_pos_z('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_y('163351967')-part_pos_y('2236151951'))*0.1)), (part_pos_y('3369688581')-part_pos_y('2236151951'))+(part_pos_x('1822219092')-part_pos_x('2236151951'))*((part_pos_y('2401288451')-part_pos_y('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))+(part_pos_y('1822219092')-part_pos_y('2236151951'))*(((part_pos_z('2401288451')-part_pos_z('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_x('163351967')-part_pos_x('2236151951'))*0.1)-((part_pos_x('2401288451')-part_pos_x('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_z('163351967')-part_pos_z('2236151951'))*0.1)), (part_pos_z('3369688581')-part_pos_z('2236151951'))+(part_pos_x('1822219092')-part_pos_x('2236151951'))*((part_pos_z('2401288451')-part_pos_z('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))+(part_pos_y('1822219092')-part_pos_y('2236151951'))*(((part_pos_x('2401288451')-part_pos_x('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_y('163351967')-part_pos_y('2236151951'))*0.1)-((part_pos_y('2401288451')-part_pos_y('3369688581'))/max((part_pos_z('3131089756')-part_pos_z('2236151951')),0.01))*((part_pos_x('163351967')-part_pos_x('2236151951'))*0.1))",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_KneeReg",
+								["UniqueID"] = "474730053",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[9] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_ThighSolver",
+										["UniqueID"] = "643153310",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Angles",
+										["Expression"] = "atan2(-((part_pos_z('474730053')-part_pos_z('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001)),max(sqrt(((part_pos_x('474730053')-part_pos_x('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))*((part_pos_x('474730053')-part_pos_x('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))+((part_pos_y('474730053')-part_pos_y('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))*((part_pos_y('474730053')-part_pos_y('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))),0.0001))*57.2958, atan2(((part_pos_y('474730053')-part_pos_y('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001)),((part_pos_x('474730053')-part_pos_x('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001)))*57.2958, atan2((((part_pos_x('163351967')-part_pos_x('2236151951'))*0.1)*((part_pos_y('474730053')-part_pos_y('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))-((part_pos_y('163351967')-part_pos_y('2236151951'))*0.1)*((part_pos_x('474730053')-part_pos_x('3369688581'))/max(sqrt((part_pos_x('474730053')-part_pos_x('3369688581'))*(part_pos_x('474730053')-part_pos_x('3369688581'))+(part_pos_y('474730053')-part_pos_y('3369688581'))*(part_pos_y('474730053')-part_pos_y('3369688581'))+(part_pos_z('474730053')-part_pos_z('3369688581'))*(part_pos_z('474730053')-part_pos_z('3369688581'))),0.001))),((part_pos_z('163351967')-part_pos_z('2236151951'))*0.1))*57.2958",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_ThighSolver",
+								["UniqueID"] = "2122682600",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[10] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_L_CalfSolver",
+										["UniqueID"] = "2538218270",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Angles",
+										["Expression"] = "atan2(-((part_pos_z('2401288451')-part_pos_z('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001)),max(sqrt(((part_pos_x('2401288451')-part_pos_x('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))*((part_pos_x('2401288451')-part_pos_x('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))+((part_pos_y('2401288451')-part_pos_y('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))*((part_pos_y('2401288451')-part_pos_y('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))),0.0001))*57.2958, atan2(((part_pos_y('2401288451')-part_pos_y('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001)),((part_pos_x('2401288451')-part_pos_x('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001)))*57.2958, atan2((((part_pos_x('163351967')-part_pos_x('2236151951'))*0.1)*((part_pos_y('2401288451')-part_pos_y('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))-((part_pos_y('163351967')-part_pos_y('2236151951'))*0.1)*((part_pos_x('2401288451')-part_pos_x('474730053'))/max(sqrt((part_pos_x('2401288451')-part_pos_x('474730053'))*(part_pos_x('2401288451')-part_pos_x('474730053'))+(part_pos_y('2401288451')-part_pos_y('474730053'))*(part_pos_y('2401288451')-part_pos_y('474730053'))+(part_pos_z('2401288451')-part_pos_z('474730053'))*(part_pos_z('2401288451')-part_pos_z('474730053'))),0.001))),((part_pos_z('163351967')-part_pos_z('2236151951'))*0.1))*57.2958",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_L_CalfSolver",
+								["UniqueID"] = "3227203001",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[11] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_L_Thigh",
+								["UniqueID"] = "227674489",
+								["ClassName"] = "bone3",
+								["Bone"] = "left thigh",
+								["FollowPartUID"] = "2122682600",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(0, 0, 0),
+							},
+						},
+						[12] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_L_Calf",
+								["UniqueID"] = "1958457364",
+								["ClassName"] = "bone3",
+								["Bone"] = "left calf",
+								["FollowPartUID"] = "3227203001",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(0, 0, 0),
+							},
+						},
+						[13] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_L_Foot",
+								["UniqueID"] = "3248539898",
+								["ClassName"] = "bone3",
+								["Bone"] = "left foot",
+								["FollowPartUID"] = "2401288451",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(33.5, 0, -90),
+							},
+						},
+						[14] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_R_HipMeasure",
+								["UniqueID"] = "3983058197",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "right thigh",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[15] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_R_KneeMeasure",
+								["UniqueID"] = "181879513",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "right calf",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[16] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "IK_R_FootMeasure",
+								["UniqueID"] = "1147698380",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "right foot",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[17] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_ZAxisReg",
+										["UniqueID"] = "1174701331",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "10*(((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))/(max(sqrt((((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))*(((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))+(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))*(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))+(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))*(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))),0.001)), 10*(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))/(max(sqrt((((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))*(((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))+(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))*(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))+(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))*(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))),0.001)), 10*(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))/(max(sqrt((((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))*(((part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))-(part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))))+(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))*(((part_pos_z('130401209')-part_pos_z('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))-(part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))))+(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))*(((part_pos_x('130401209')-part_pos_x('1553429842'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))-(part_pos_y('130401209')-part_pos_y('1553429842'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))))),0.001))",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_ZAxisReg",
+								["UniqueID"] = "1185252369",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[18] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_LenReg",
+										["UniqueID"] = "2826675456",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "clamp(sqrt((part_pos_x('181879513')-part_pos_x('3983058197'))*(part_pos_x('181879513')-part_pos_x('3983058197'))+(part_pos_y('181879513')-part_pos_y('3983058197'))*(part_pos_y('181879513')-part_pos_y('3983058197'))+(part_pos_z('181879513')-part_pos_z('3983058197'))*(part_pos_z('181879513')-part_pos_z('3983058197'))),10,26), clamp(sqrt((part_pos_x('1147698380')-part_pos_x('181879513'))*(part_pos_x('1147698380')-part_pos_x('181879513'))+(part_pos_y('1147698380')-part_pos_y('181879513'))*(part_pos_y('1147698380')-part_pos_y('181879513'))+(part_pos_z('1147698380')-part_pos_z('181879513'))*(part_pos_z('1147698380')-part_pos_z('181879513'))),10,26), max(sqrt((part_pos_x('1553429842')-part_pos_x('3983058197'))*(part_pos_x('1553429842')-part_pos_x('3983058197'))+(part_pos_y('1553429842')-part_pos_y('3983058197'))*(part_pos_y('1553429842')-part_pos_y('3983058197'))+(part_pos_z('1553429842')-part_pos_z('3983058197'))*(part_pos_z('1553429842')-part_pos_z('3983058197'))),0.01)",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_LenReg",
+								["UniqueID"] = "1273263354",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[19] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_TrigReg",
+										["UniqueID"] = "660092178",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "(part_pos_x('1273263354')-part_pos_x('2236151951'))*(clamp(((part_pos_x('1273263354')-part_pos_x('2236151951'))*(part_pos_x('1273263354')-part_pos_x('2236151951'))+clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)-(part_pos_y('1273263354')-part_pos_y('2236151951'))*(part_pos_y('1273263354')-part_pos_y('2236151951')))/max(2*(part_pos_x('1273263354')-part_pos_x('2236151951'))*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15),0.01),-1,1)), (part_pos_x('1273263354')-part_pos_x('2236151951'))*(sqrt(max(0,1-(clamp(((part_pos_x('1273263354')-part_pos_x('2236151951'))*(part_pos_x('1273263354')-part_pos_x('2236151951'))+clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)-(part_pos_y('1273263354')-part_pos_y('2236151951'))*(part_pos_y('1273263354')-part_pos_y('2236151951')))/max(2*(part_pos_x('1273263354')-part_pos_x('2236151951'))*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15),0.01),-1,1))*(clamp(((part_pos_x('1273263354')-part_pos_x('2236151951'))*(part_pos_x('1273263354')-part_pos_x('2236151951'))+clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15)-(part_pos_y('1273263354')-part_pos_y('2236151951'))*(part_pos_y('1273263354')-part_pos_y('2236151951')))/max(2*(part_pos_x('1273263354')-part_pos_x('2236151951'))*clamp(max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01),2,(part_pos_x('1273263354')-part_pos_x('2236151951'))+(part_pos_y('1273263354')-part_pos_y('2236151951'))-0.15),0.01),-1,1))))), 0",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_TrigReg",
+								["UniqueID"] = "1289609621",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[20] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_KneeReg",
+										["UniqueID"] = "3013994646",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Position",
+										["Expression"] = "(part_pos_x('3983058197')-part_pos_x('2236151951'))+(part_pos_x('1289609621')-part_pos_x('2236151951'))*((part_pos_x('1553429842')-part_pos_x('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))+(part_pos_y('1289609621')-part_pos_y('2236151951'))*(((part_pos_y('1553429842')-part_pos_y('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_z('1185252369')-part_pos_z('2236151951'))*0.1)-((part_pos_z('1553429842')-part_pos_z('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_y('1185252369')-part_pos_y('2236151951'))*0.1)), (part_pos_y('3983058197')-part_pos_y('2236151951'))+(part_pos_x('1289609621')-part_pos_x('2236151951'))*((part_pos_y('1553429842')-part_pos_y('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))+(part_pos_y('1289609621')-part_pos_y('2236151951'))*(((part_pos_z('1553429842')-part_pos_z('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_x('1185252369')-part_pos_x('2236151951'))*0.1)-((part_pos_x('1553429842')-part_pos_x('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_z('1185252369')-part_pos_z('2236151951'))*0.1)), (part_pos_z('3983058197')-part_pos_z('2236151951'))+(part_pos_x('1289609621')-part_pos_x('2236151951'))*((part_pos_z('1553429842')-part_pos_z('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))+(part_pos_y('1289609621')-part_pos_y('2236151951'))*(((part_pos_x('1553429842')-part_pos_x('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_y('1185252369')-part_pos_y('2236151951'))*0.1)-((part_pos_y('1553429842')-part_pos_y('3983058197'))/max((part_pos_z('1273263354')-part_pos_z('2236151951')),0.01))*((part_pos_x('1185252369')-part_pos_x('2236151951'))*0.1))",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_KneeReg",
+								["UniqueID"] = "3748079390",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[21] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_ThighSolver",
+										["UniqueID"] = "3054165992",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Angles",
+										["Expression"] = "atan2(-((part_pos_z('3748079390')-part_pos_z('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001)),max(sqrt(((part_pos_x('3748079390')-part_pos_x('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))*((part_pos_x('3748079390')-part_pos_x('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))+((part_pos_y('3748079390')-part_pos_y('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))*((part_pos_y('3748079390')-part_pos_y('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))),0.0001))*57.2958, atan2(((part_pos_y('3748079390')-part_pos_y('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001)),((part_pos_x('3748079390')-part_pos_x('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001)))*57.2958, atan2((((part_pos_x('1185252369')-part_pos_x('2236151951'))*0.1)*((part_pos_y('3748079390')-part_pos_y('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))-((part_pos_y('1185252369')-part_pos_y('2236151951'))*0.1)*((part_pos_x('3748079390')-part_pos_x('3983058197'))/max(sqrt((part_pos_x('3748079390')-part_pos_x('3983058197'))*(part_pos_x('3748079390')-part_pos_x('3983058197'))+(part_pos_y('3748079390')-part_pos_y('3983058197'))*(part_pos_y('3748079390')-part_pos_y('3983058197'))+(part_pos_z('3748079390')-part_pos_z('3983058197'))*(part_pos_z('3748079390')-part_pos_z('3983058197'))),0.001))),((part_pos_z('1185252369')-part_pos_z('2236151951'))*0.1))*57.2958",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_ThighSolver",
+								["UniqueID"] = "3239907853",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[22] = {
+							["children"] = {
+								[1] = {
+									["children"] = {},
+									["self"] = {
+										["Name"] = "Proxy_IK_R_CalfSolver",
+										["UniqueID"] = "1004227786",
+										["ClassName"] = "proxy",
+										["VariableName"] = "Angles",
+										["Expression"] = "atan2(-((part_pos_z('1553429842')-part_pos_z('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001)),max(sqrt(((part_pos_x('1553429842')-part_pos_x('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))*((part_pos_x('1553429842')-part_pos_x('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))+((part_pos_y('1553429842')-part_pos_y('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))*((part_pos_y('1553429842')-part_pos_y('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))),0.0001))*57.2958, atan2(((part_pos_y('1553429842')-part_pos_y('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001)),((part_pos_x('1553429842')-part_pos_x('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001)))*57.2958, atan2((((part_pos_x('1185252369')-part_pos_x('2236151951'))*0.1)*((part_pos_y('1553429842')-part_pos_y('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))-((part_pos_y('1185252369')-part_pos_y('2236151951'))*0.1)*((part_pos_x('1553429842')-part_pos_x('3748079390'))/max(sqrt((part_pos_x('1553429842')-part_pos_x('3748079390'))*(part_pos_x('1553429842')-part_pos_x('3748079390'))+(part_pos_y('1553429842')-part_pos_y('3748079390'))*(part_pos_y('1553429842')-part_pos_y('3748079390'))+(part_pos_z('1553429842')-part_pos_z('3748079390'))*(part_pos_z('1553429842')-part_pos_z('3748079390'))),0.001))),((part_pos_z('1185252369')-part_pos_z('2236151951'))*0.1))*57.2958",
+										["RootOwner"] = true,
+									},
+								},
+							},
+							["self"] = {
+								["Name"] = "IK_R_CalfSolver",
+								["UniqueID"] = "563086657",
+								["ClassName"] = "model2",
+								["Model"] = "models/pac/default.mdl",
+								["Bone"] = "pos_noang",
+								["Alpha"] = 0,
+								["Size"] = 0.05,
+							},
+						},
+						[23] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_R_Thigh",
+								["UniqueID"] = "2635802238",
+								["ClassName"] = "bone3",
+								["Bone"] = "right thigh",
+								["FollowPartUID"] = "3239907853",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(0, 0, 0),
+							},
+						},
+						[24] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_R_Calf",
+								["UniqueID"] = "475327505",
+								["ClassName"] = "bone3",
+								["Bone"] = "right calf",
+								["FollowPartUID"] = "563086657",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(0, 0, 0),
+							},
+						},
+						[25] = {
+							["children"] = {},
+							["self"] = {
+								["Name"] = "Bone_IK_R_Foot",
+								["UniqueID"] = "3796911208",
+								["ClassName"] = "bone3",
+								["Bone"] = "right foot",
+								["FollowPartUID"] = "1553429842",
+								["FollowAnglesOnly"] = true,
+								["Angles"] = Angle(33.5, 0, -90),
+							},
+						},
+					},
+					["self"] = {
+						["Name"] = "FootIK_2Bone_System",
+						["UniqueID"] = "3084224893",
+						["ClassName"] = "group",
+					},
+				},
 			},
 			["self"] = {
 				["Name"] = "ESkate_Active_System",
-				["UniqueID"] = "946771414",
+				["UniqueID"] = "1189475439",
 				["ClassName"] = "group",
 			},
 		},
 	},
 	["self"] = {
-		["Name"] = "Real_DIY_ESkate_6374_v3_6",
-		["UniqueID"] = "1243278974",
+		["Name"] = "Real_DIY_ESkate_6374_v3_7",
+		["UniqueID"] = "1050298871",
 		["ClassName"] = "group",
 	},
 },
@@ -2339,7 +2881,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Key_G_ToggleBoard",
-						["UniqueID"] = "3153242884",
+						["UniqueID"] = "899702068",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -2351,7 +2893,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Cmd_Toggle_ESkate",
-						["UniqueID"] = "1543754827",
+						["UniqueID"] = "3458545722",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -2361,7 +2903,7 @@
 			},
 			["self"] = {
 				["Name"] = "Trigger_Toggle_ESkate_G",
-				["UniqueID"] = "2150830100",
+				["UniqueID"] = "1722219769",
 				["ClassName"] = "group",
 			},
 		},
@@ -2371,7 +2913,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Key_J_ToggleFP",
-						["UniqueID"] = "1325802280",
+						["UniqueID"] = "3420771494",
 						["ClassName"] = "event",
 						["Event"] = "button",
 						["Operator"] = "equal",
@@ -2383,7 +2925,7 @@
 					["children"] = {},
 					["self"] = {
 						["Name"] = "Cmd_Toggle_ESkateCam",
-						["UniqueID"] = "1582016289",
+						["UniqueID"] = "3363564663",
 						["ClassName"] = "command",
 						["ExecuteOnWear"] = false,
 						["ExecuteOnShow"] = true,
@@ -2393,7 +2935,7 @@
 			},
 			["self"] = {
 				["Name"] = "Trigger_Toggle_FirstPerson_J",
-				["UniqueID"] = "2969575228",
+				["UniqueID"] = "973764787",
 				["ClassName"] = "group",
 			},
 		},
@@ -2401,7 +2943,7 @@
 			["children"] = {},
 			["self"] = {
 				["Name"] = "Cmd_Reset_OldTrick_OnWear",
-				["UniqueID"] = "561676098",
+				["UniqueID"] = "3429182604",
 				["ClassName"] = "command",
 				["ExecuteOnWear"] = true,
 				["ExecuteOnShow"] = false,
@@ -2412,7 +2954,7 @@
 			["children"] = {},
 			["self"] = {
 				["Name"] = "Cmd_Reset_DJUsed_OnWear",
-				["UniqueID"] = "1272881438",
+				["UniqueID"] = "2411967712",
 				["ClassName"] = "command",
 				["ExecuteOnWear"] = true,
 				["ExecuteOnShow"] = false,
@@ -2423,7 +2965,7 @@
 			["children"] = {},
 			["self"] = {
 				["Name"] = "Cmd_Reset_DJArmed_OnWear",
-				["UniqueID"] = "1948824223",
+				["UniqueID"] = "1624577652",
 				["ClassName"] = "command",
 				["ExecuteOnWear"] = true,
 				["ExecuteOnShow"] = false,
@@ -2434,7 +2976,7 @@
 			["children"] = {},
 			["self"] = {
 				["Name"] = "Cmd_Reset_DJSeen_OnWear",
-				["UniqueID"] = "1695838761",
+				["UniqueID"] = "1644902701",
 				["ClassName"] = "command",
 				["ExecuteOnWear"] = true,
 				["ExecuteOnShow"] = false,
@@ -2444,7 +2986,7 @@
 	},
 	["self"] = {
 		["Name"] = "ESkate_AlwaysActive_KeyListener",
-		["UniqueID"] = "1691924740",
+		["UniqueID"] = "2179736403",
 		["ClassName"] = "group",
 		["OwnerName"] = "world",
 	},

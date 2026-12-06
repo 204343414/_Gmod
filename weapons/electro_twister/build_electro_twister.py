@@ -888,7 +888,7 @@ The battery shell remains an unbranded visual approximation using the published 
 def main():
     parser = argparse.ArgumentParser(description="Build the Electro Twister PAC3 visual blockout v0.2")
     parser.add_argument("--out-dir", default=None, help="output directory (defaults to the script's directory)")
-    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@ASSET_COMMIT/weapons/electro_twister/assets")
+    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@cbf276588ad148e9e2a0a1cd851cb022aa680368/weapons/electro_twister/assets")
     parser.add_argument("--readme-commit", default="PAC_COMMIT", help="Commit/ref used in the README import URL")
     args = parser.parse_args()
     out_dir = Path(args.out_dir).expanduser() if args.out_dir else Path(__file__).resolve().parent

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-label="Electro Twister PAC3 blockout diagram">
+<defs>
+  <linearGradient id="metal" x1="0" x2="1"><stop stop-color="#253347"/><stop offset=".5" stop-color="#536b7d"/><stop offset="1" stop-color="#1c2838"/></linearGradient>
+  <linearGradient id="cell" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#4e8d66"/><stop offset="1" stop-color="#173b2b"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#f2b36d"/></marker>
+</defs>
+<rect width="1100" height="520" fill="#0b1220"/>
+<text x="48" y="46" fill="#dbeafe" font-family="Arial,sans-serif" font-size="25" font-weight="700">ELECTRO TWISTER · PAC3 BLOCKOUT v0.1</text>
+<text x="48" y="72" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Battery-powered visual cycle · four spring limbs · half-cut rifled guide · spiral tungsten rod</text>
+<!-- frame -->
+<path d="M116 276 L940 276 L970 293 L934 313 L136 313 L98 296 Z" fill="url(#metal)" stroke="#8ea3ba" stroke-width="2"/>
+<path d="M140 251 L894 251 L936 269 L144 269 Z" fill="#26364a" stroke="#6d8192" stroke-width="2"/>
+<!-- rear grip and foregrip -->
+<path d="M148 309 L213 309 L227 376 L163 376 Z" fill="#182433" stroke="#7c8fa3" stroke-width="2"/>
+<path d="M503 309 L566 309 L579 370 L516 370 Z" fill="#182433" stroke="#7c8fa3" stroke-width="2"/>
+<!-- battery pack, two cells -->
+<rect x="156" y="139" width="178" height="80" rx="14" fill="#17212c" stroke="#b38a4c" stroke-width="3"/>
+<rect x="166" y="150" width="160" height="27" rx="13" fill="url(#cell)" stroke="#90c79e"/>
+<rect x="166" y="181" width="160" height="27" rx="13" fill="url(#cell)" stroke="#90c79e"/>
+<circle cx="320" cy="163" r="5" fill="#cf9c45"/><circle cx="320" cy="194" r="5" fill="#cf9c45"/>
+<text x="161" y="126" fill="#d9c18d" font-family="Arial,sans-serif" font-size="13">2S 18650 power cartridge (visual)</text>
+<!-- four spring arms -->
+<g fill="none" stroke="#d27a3f" stroke-width="5" stroke-linecap="round">
+ <path d="M337 183 C350 168 363 168 376 183 S402 198 415 183 S441 168 454 183 S480 198 493 183 S519 168 532 183 S558 198 571 183 S597 168 610 183 S636 198 649 183 S675 168 688 183 S714 198 727 183 S753 168 766 183 S792 198 805 183 S831 168 844 183"/>
+ <path d="M337 201 C350 216 363 216 376 201 S402 186 415 201 S441 216 454 201 S480 186 493 201 S519 216 532 201 S558 186 571 201 S597 216 610 201 S636 186 649 201 S675 216 688 201 S714 186 727 201 S753 216 766 201 S792 186 805 201 S831 216 844 201"/>
+</g>
+<g fill="none" stroke="#b65d35" stroke-width="3" stroke-linecap="round">
+ <path d="M337 221 C350 206 363 206 376 221 S402 236 415 221 S441 206 454 221 S480 236 493 221 S519 206 532 221 S558 236 571 221 S597 206 610 221 S636 236 649 221 S675 206 688 221 S714 236 727 221 S753 206 766 221 S792 236 805 221 S831 206 844 221"/>
+ <path d="M337 164 C350 149 363 149 376 164 S402 179 415 164 S441 149 454 164 S480 179 493 164 S519 149 532 164 S558 179 571 164 S597 149 610 164 S636 179 649 164 S675 149 688 164 S714 179 727 164 S753 149 766 164 S792 179 805 164 S831 149 844 164"/>
+</g>
+<!-- four limb sockets -->
+<g fill="#c3d2df" stroke="#182433" stroke-width="2"><rect x="320" y="153" width="20" height="80" rx="5"/><rect x="840" y="153" width="20" height="80" rx="5"/></g>
+<!-- open-top rifled rail and projectile -->
+<path d="M290 276 L913 276 L894 290 L312 290 Z" fill="#101a26" stroke="#9ab0c2" stroke-width="3"/>
+<path d="M312 287 C360 275 405 299 452 287 S545 275 592 287 S685 299 732 287 S825 275 870 287" fill="none" stroke="#93c5fd" stroke-width="4"/>
+<rect x="456" y="277" width="205" height="12" rx="6" fill="#aebac6" stroke="#e2e8f0" stroke-width="2"/>
+<path d="M473 278 C487 268 501 268 515 278 S543 288 557 278 S585 268 599 278 S627 288 641 278" fill="none" stroke="#6ec6d9" stroke-width="3"/>
+<!-- slider: solid is drawn/locked; ghost is forward ready pose -->
+<g opacity=".34" fill="none" stroke="#d6e0e8" stroke-width="2" stroke-dasharray="5 4"><rect x="840" y="245" width="27" height="87" rx="6"/><path d="M831 331 L876 331 L881 352 L826 352 Z"/></g>
+<rect x="350" y="245" width="27" height="87" rx="6" fill="#aebbc6" stroke="#e2e8f0" stroke-width="2"/>
+<path d="M341 331 L386 331 L391 352 L336 352 Z" fill="#374a5a" stroke="#aab7c4" stroke-width="2"/>
+<path d="M821 239 L395 239" fill="none" stroke="#f2b36d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="531" y="233" fill="#f2b36d" font-family="Arial,sans-serif" font-size="13">auto pull-back / lock</text>
+<!-- motor and status -->
+<circle cx="339" cy="238" r="19" fill="#253f55" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="339" cy="238" r="7" fill="#67e8f9" filter="url(#glow)"/>
+<circle cx="272" cy="239" r="5" fill="#67e8f9" filter="url(#glow)"/>
+<text x="692" y="129" fill="#f2b36d" font-family="Arial,sans-serif" font-size="14">4 spring limbs</text>
+<path d="M745 136 L710 165" stroke="#f2b36d" stroke-width="1.5"/>
+<text x="710" y="378" fill="#a5d8f3" font-family="Arial,sans-serif" font-size="14">half-cut rifled guide; matching 1.35 HU helix pitch</text>
+<path d="M736 366 L705 300" stroke="#76b8d8" stroke-width="1.5"/>
+<text x="710" y="401" fill="#9aaec2" font-family="Arial,sans-serif" font-size="12">ghost = ready; solid = drawn / locked</text>
+<text x="64" y="438" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Proxy demo: carriage auto-cycles; rod advances and twists. Tiny spine recoil only; no manual reload or firing logic.</text>
+<text x="64" y="464" fill="#60748b" font-family="Arial,sans-serif" font-size="12">Illustrative layout only · geometry is a low-poly procedural placeholder · PAC3 hand mount needs in-game alignment check.</text>
+</svg>

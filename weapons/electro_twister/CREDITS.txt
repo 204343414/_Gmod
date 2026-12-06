@@ -1,0 +1,6 @@
+Battery reference: Innerscene, '2S 18650 pack layout' (CC0 public domain):
+https://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3
+
+The game mesh in this folder is a new procedural low-poly approximation using only the published nominal dimensions; it does not contain the source STEP mesh.
+
+All other meshes and the PAC3 blockout were generated specifically for this project.

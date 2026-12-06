@@ -1,0 +1,68 @@
+{
+  "design": "Electro Twister / battery-powered visual auto-cocking launcher",
+  "version": "0.1-blockout",
+  "axes": {
+    "x": "guide forward",
+    "y": "lateral",
+    "z": "up"
+  },
+  "rifling_pitch_hu": 1.35,
+  "visual_cycle_seconds": 3.2,
+  "carriage_pullback_hu": 14.1,
+  "rod_feed_travel_hu": 0.72,
+  "spine_recoil_degrees_peak": 1.2,
+  "battery_reference": {
+    "type": "2S 18650 pack layout",
+    "nominal_envelope_mm": [
+      65.4,
+      41.0,
+      21.5
+    ],
+    "license": "CC0 public domain reference; procedural blockout geometry generated here",
+    "source": "https://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3"
+  },
+  "meshes": {
+    "frame.obj": {
+      "vertices": 224,
+      "triangles": 336
+    },
+    "spring_arms.obj": {
+      "vertices": 3872,
+      "triangles": 7648
+    },
+    "guide_rail.obj": {
+      "vertices": 3381,
+      "triangles": 6582
+    },
+    "slider.obj": {
+      "vertices": 114,
+      "triangles": 184
+    },
+    "tungsten_rod.obj": {
+      "vertices": 664,
+      "triangles": 1312
+    },
+    "battery_case.obj": {
+      "vertices": 64,
+      "triangles": 96
+    },
+    "battery_cells.obj": {
+      "vertices": 228,
+      "triangles": 432
+    },
+    "battery_contacts.obj": {
+      "vertices": 128,
+      "triangles": 228
+    },
+    "motor_rotor.obj": {
+      "vertices": 92,
+      "triangles": 160
+    },
+    "status_led.obj": {
+      "vertices": 24,
+      "triangles": 36
+    }
+  },
+  "visual_only": true,
+  "gameplay_logic": false
+}

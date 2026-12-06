@@ -702,7 +702,7 @@ A deliberately rough, program-generated GMod/PAC3 visual prototype for the batte
 - `build_electro_twister.py` — regenerates the OBJ meshes, PAC3 outfits and sketch.
 - `manifest.json` — generated part/mesh summary.
 
-The OBJ model URLs are pinned to the public asset commit `2902c9b`, using the same direct jsDelivr format as the e-skate PAC. The PAC outfit itself is loaded from `main` with the command below. The assets are now published in the repository. If hosting elsewhere, change `--url-prefix` and update the import URL.
+The OBJ model URLs are pinned to the public asset commit `2902c9b`, using the same direct jsDelivr format as the e-skate PAC. The PAC outfit text is pinned to `8e7e159` below; its OBJ references use the asset commit. The files are published in the repository. If hosting elsewhere, change `--url-prefix` and update the import URL.
 
 ```text
 pac_load_url "{url}"
@@ -741,7 +741,7 @@ def main():
     parser = argparse.ArgumentParser(description="Build a low-poly battery-powered PAC3 weapon blockout")
     parser.add_argument("--out-dir", default=None, help="output directory (defaults to the script's directory)")
     parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets")
-    parser.add_argument("--readme-commit", default="main", help="Commit/ref used in the README import URL")
+    parser.add_argument("--readme-commit", default="8e7e159", help="Commit/ref used in the README import URL")
     args = parser.parse_args()
     out_dir = Path(args.out_dir).expanduser() if args.out_dir else Path(__file__).resolve().parent
     stats, manifest = build_meshes(out_dir / "assets")

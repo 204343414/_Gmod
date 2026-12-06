@@ -1,6 +1,11 @@
+Metal texture: ambientCG, 'Metal 009' (CC0 1.0 Universal):
+https://ambientcg.com/view?id=Metal009
+https://docs.ambientcg.com/license/
+The Color map was converted losslessly from JPEG to PNG for PAC3; the original 1K Color, NormalGL and Roughness maps are included.
+Suggested credit: Created using Metal 009 from ambientCG.com, licensed under CC0 1.0 Universal.
+
 Battery reference: Innerscene, '2S 18650 pack layout' (CC0 public domain):
 https://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3
+The game mesh is a new procedural low-poly approximation using only published nominal dimensions; it does not contain the source STEP mesh.
 
-The game mesh in this folder is a new procedural low-poly approximation using only the published nominal dimensions; it does not contain the source STEP mesh.
-
-All other meshes and the PAC3 blockout were generated specifically for this project.
+All other meshes, PAC3 files and preview code were generated specifically for this project.

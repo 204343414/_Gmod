@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Electro Twister · Kinematic Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#08111d;--panel:#101c2b;--panel2:#142337;--line:#26384e;--text:#e7eef6;--muted:#8ca1b8;--cyan:#56d5e5;--amber:#f3b76b;--green:#85d3a1;--red:#f17f75;--radius:16px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 700px at 60% -20%,#1c3046 0%,var(--bg) 60%);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text)}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;border-bottom:1px solid #233348;background:#08111de8;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.brand{display:flex;gap:14px;align-items:center}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#79d6e4,#1d465d);display:grid;place-items:center;color:#06212b;font-weight:900;font-size:18px;box-shadow:0 8px 28px #39b5cc33}.kicker{font-size:11px;letter-spacing:.16em;color:var(--cyan);font-weight:750;text-transform:uppercase}.title{font-size:20px;font-weight:760;letter-spacing:.01em}.header-note{color:var(--muted);font-size:12px}
+main{max-width:1540px;margin:auto;padding:22px;display:grid;grid-template-columns:320px minmax(500px,1fr);gap:18px}.panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#132236f5,#0d1927f5);box-shadow:0 18px 50px #0003}.controls{padding:18px;align-self:start;position:sticky;top:92px}.section-title{font-weight:700;font-size:14px;margin:0 0 4px}.sub{color:var(--muted);font-size:12px;margin-bottom:14px}.control{padding:12px 0;border-top:1px solid #24374a}.control-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}.control label{font-size:12px;color:#c8d5e2}.val{font-variant-numeric:tabular-nums;color:var(--cyan);font-weight:700}.range{width:100%;accent-color:var(--cyan)}.hint{color:#71869d;font-size:11px;margin-top:5px}.buttons{display:flex;gap:8px;margin:14px 0}.btn{border:1px solid #33516b;color:#dce8f2;background:#172a40;border-radius:10px;padding:9px 12px;font-weight:700;cursor:pointer}.btn.primary{background:linear-gradient(120deg,#3bb4c7,#278293);border-color:#4bc6d8;color:#04181d}.btn:hover{filter:brightness(1.12)}
+.note{border:1px solid #34516a;background:#0c1a29;border-radius:12px;padding:11px;color:#a9bdcf;font-size:11px}.note strong{color:#d7e6f3}.note .good{color:var(--green)}
+.workspace{display:grid;gap:18px}.view-panel{padding:16px 18px 12px;overflow:hidden}.view-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}.view-head h2{font-size:15px;margin:0 0 3px}.view-head p{margin:0;color:var(--muted);font-size:11px}.badge{border:1px solid #2d5265;color:#a9e9f0;background:#12303d;border-radius:999px;padding:5px 9px;font-size:10px;white-space:nowrap}.svg-wrap{border-radius:12px;background:linear-gradient(180deg,#0a1523,#0b1725);border:1px solid #20354a;overflow:hidden}.svg-wrap svg{width:100%;height:auto;display:block}.timing{display:grid;grid-template-columns:1fr 130px;gap:10px;align-items:center;margin-top:12px}.time-read{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;color:#9fb4c8;text-align:right}.state{font-size:11px;color:var(--amber);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.data-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.metric{padding:13px 14px}.metric .label{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.08em}.metric .num{font:700 18px ui-monospace,SFMono-Regular,Consolas,monospace;margin-top:5px;color:#e7f2fb}.metric .tiny{font-size:10px;color:#72889e;margin-top:2px}.codebox{margin-top:12px;border:1px solid #283c53;background:#09131f;border-radius:12px;padding:12px;overflow:auto;color:#bfe8ea;font:11px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+.material-card{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;padding:12px}.swatch{height:76px;border-radius:10px;background:url('../assets/textures/Metal009_Color.png') center/cover,#53606a;border:1px solid #73839255}.source{font-size:11px;color:var(--muted)}.source a{color:#8de4ed;text-decoration:none}.source a:hover{text-decoration:underline}.small-title{font-size:12px;font-weight:700;margin-bottom:4px}
+svg text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.gridline{stroke:#183047;stroke-width:1}.axis{stroke:#3a5369;stroke-width:1.2;stroke-dasharray:5 6}.rail{stroke:#9bb2c1;stroke-width:5;stroke-linecap:round}.rail2{stroke:#52697e;stroke-width:2}.spring{fill:none;stroke:#e1a35f;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:round}.springBack{fill:none;stroke:#5d412f;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}.label{fill:#b4c4d1;font-size:12px}.labelSm{fill:#7990a6;font-size:10px}.target{fill:#0c1a24;stroke:var(--green);stroke-width:3}.target2{fill:#0c1a24;stroke:var(--cyan);stroke-width:3}.bodyLine{fill:none;stroke:#9caabc;stroke-opacity:.34;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}.handLine{fill:none;stroke:#c0ced8;stroke-opacity:.75;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.handArrow{stroke:var(--cyan);stroke-width:1.5;stroke-dasharray:4 5;opacity:.75}.brace{stroke:#56d5e5;stroke-width:1.4;stroke-dasharray:3 5;opacity:.75}.ghost{opacity:.35;stroke-dasharray:5 5}.projectile{fill:#c2ccd4;stroke:#e8eff4;stroke-width:1.2}
+@media(max-width:1050px){main{grid-template-columns:1fr}.controls{position:static}.data-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:650px){header{padding:14px}.header-note{display:none}main{padding:12px}.data-grid{grid-template-columns:repeat(2,1fr)}.timing{grid-template-columns:1fr}.time-read{text-align:left}.material-card{grid-template-columns:100px 1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="mark">ET</div><div><div class="kicker">PAC3 · Preflight</div><div class="title">Electro Twister — Kinematic Lab</div></div></div><div class="header-note">geometry + grip solve · no gameplay code</div></header>
+<main>
+<aside class="panel controls">
+  <h2 class="section-title">运动参数</h2><div class="sub">先在这里验证导轨、滑架、弹簧和双手目标点。</div>
+  <div class="control"><div class="control-head"><label for="draw">滑架拉回行程</label><span id="drawVal" class="val"></span></div><input id="draw" class="range" type="range" min="8.00" max="11.55" step="0.05" value="11.55"><div class="hint">拉回端与弹簧收缩端保持同坐标，不再独立缩放。</div></div>
+  <div class="control"><div class="control-head"><label for="feed">钨棒送进</label><span id="feedVal" class="val"></span></div><input id="feed" class="range" type="range" min="0.2" max="1.2" step="0.02" value="0.72"><div class="hint">送进发生在滑架锁止阶段；按 1.35 HU 螺旋导程同步旋转。</div></div>
+  <div class="control"><div class="control-head"><label for="fore">前握把 / 左手目标</label><span id="foreVal" class="val"></span></div><input id="fore" class="range" type="range" min="9.0" max="14.0" step="0.1" value="12.0"><div class="hint">目标点落在导轨下的前握把中心。</div></div>
+  <div class="control"><div class="control-head"><label for="phase">循环时间</label><span id="phaseVal" class="val"></span></div><input id="phase" class="range" type="range" min="0" max="3.2" step="0.01" value="0.68"><div class="hint">0–0.52s 拉回；0.52–2.62s 锁止 / 送棒；2.62–3.14s 复位。</div></div>
+  <div class="buttons"><button id="play" class="btn primary">▶ 播放循环</button><button id="reset" class="btn">重置</button></div>
+  <div class="note"><strong>约束：</strong><br>弹簧左端固定在导轨锚点 <span class="good">x=5.25 HU</span>；右端由滑架位置直接决定。滑架在拉回时，弹簧沿自身 X 轴缩短，末端与滑架横轭对齐。右手握后柄，左手握前托把。</div>
+</aside>
+<section class="workspace">
+  <div class="panel view-panel"><div class="view-head"><div><h2>侧视 — 机构同步校验</h2><p>弹簧为滑架—导轨锚点间的可压缩件；橙色弹簧端点必须等于银色滑架 X。</p></div><span class="badge">Metal009 · ambientCG CC0</span></div><div class="svg-wrap"><svg id="sideSvg" viewBox="0 0 1000 440" role="img" aria-label="Side-view kinematics"></svg></div><div class="timing"><div><div id="state" class="state"></div><input id="phase2" class="range" type="range" min="0" max="3.2" step="0.01" value="0.68"></div><div id="timeRead" class="time-read"></div></div></div>
+  <div class="panel view-panel"><div class="view-head"><div><h2>俯视 — 双手握持目标</h2><p>后手固定握柄，前手落在可调托把；两条手臂线只作位置解算参考。</p></div><span class="badge">GRIP SEPARATION <b id="sepBadge"></b></span></div><div class="svg-wrap"><svg id="topSvg" viewBox="0 0 1000 225" role="img" aria-label="Top-view two-hand grip targets"></svg></div></div>
+  <div class="data-grid">
+    <div class="panel metric"><div class="label">滑架当前 X</div><div id="mSlider" class="num"></div><div class="tiny">HU · 本地 +X 沿导轨前方</div></div>
+    <div class="panel metric"><div class="label">弹簧比例</div><div id="mSpring" class="num"></div><div class="tiny">X 长度 / 14.10 HU</div></div>
+    <div class="panel metric"><div class="label">端点误差</div><div id="mError" class="num"></div><div class="tiny">滑架端 — 弹簧端</div></div>
+    <div class="panel metric"><div class="label">推头间隙</div><div id="mClear" class="num"></div><div class="tiny">与钨棒后端</div></div>
+    <div class="panel metric"><div class="label">双手间距</div><div id="mHands" class="num"></div><div class="tiny">后柄到前托把</div></div>
+  </div>
+  <div class="panel view-panel"><div class="view-head"><div><h2>计算结果 / PAC3 参数</h2><p>Web 预演确认后的几何值；这里不会调用 SWEP 或发射逻辑。</p></div><button id="copy" class="btn">复制计算结果</button></div><pre id="calc" class="codebox"></pre></div>
+  <div class="panel material-card"><div class="swatch"></div><div><div class="small-title">Metal 009 — brushed steel base color</div><div class="source">1K ambientCG CC0 PBR set。PAC3 实际应用 Color 图，并用 Source phong / envmap 提供高光；NormalGL / Roughness 作为随包的源材质图（PAC3 的 .jpg bump / roughness 通道兼容性未假定）。可商用、可修改和再分发；来源：<a href="https://ambientcg.com/view?id=Metal009" target="_blank" rel="noreferrer">ambientCG Metal 009</a> · <a href="https://docs.ambientcg.com/license/" target="_blank" rel="noreferrer">CC0 1.0</a></div></div></div>
+</section>
+</main>
+<script>
+(()=>{
+  const C={anchor:5.25,ready:19.35,rest:14.10,lockMin:7.80,rodStart:8.40,rodLen:5.28,rearGrip:1.65,baseForeGrip:12.0,frameEnd:27.0,railEnd:26.4,rootPos:[3.5,-0.8,-14.15],rootAng:[-90,90,0],springMin:0.18};
+  const $=id=>document.getElementById(id), clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const controls={draw:$('draw'),feed:$('feed'),fore:$('fore'),phase:$('phase')};
+  let running=false,last=performance.now();
+  const sx=x=>112+x*30.2, sy=z=>270-z*37;
+  function p3(x,y,z){return `${x.toFixed(2)},${y.toFixed(2)},${z.toFixed(2)}`}
+  function stateAt(t,draw,feed){
+    const pull=clamp(t/0.52,0,1),release=clamp((t-2.62)/0.52,0,1),load=Math.max(0,pull-release);
+    const sliderX=C.ready-draw*load;
+    const rodPulse=clamp((t-1.03)/0.14,0,1)-clamp((t-1.34)/0.14,0,1);
+    const rodX=C.rodStart+feed*rodPulse;
+    const springScale=clamp((sliderX-C.anchor)/C.rest,C.springMin,1);
+    const springEnd=C.anchor+C.rest*springScale;
+    return {t,load,sliderX,rodX,rodPulse,springScale,springEnd,endpointError:sliderX-springEnd};
+  }
+  function springPath(x0,x1,y,amp=8,turns=17,phase=0){
+    if(x1<x0+1)return `M ${sx(x0)} ${y} L ${sx(x1)} ${y}`;
+    let d=''; const n=turns*12;
+    for(let i=0;i<=n;i++){const f=i/n,x=x0+(x1-x0)*f, yy=y+Math.sin(f*turns*2*Math.PI+phase)*amp;d+=(i?'L':'M')+` ${sx(x).toFixed(1)} ${yy.toFixed(1)} `;}
+    return d;
+  }
+  function sideSVG(s,fore){
+    const x=(v)=>sx(v), y=(v)=>sy(v), railX=x(5.25), railEnd=x(C.railEnd), sliderX=x(s.sliderX), rodX=x(s.rodX), anchorX=x(C.anchor), springEnd=x(s.springEnd);
+    const springY=[y(1.10)-8,y(1.10)+8,y(-0.95)-8,y(-0.95)+8];
+    const coilPaths=springY.map((yy,i)=>`<path class="springBack" d="${springPath(C.anchor,s.springEnd,yy,5,15,i*Math.PI/2)}"/><path class="spring" d="${springPath(C.anchor,s.springEnd,yy,5,15,i*Math.PI/2)}"/>`).join('');
+    const rodShift=rodX-x(C.rodStart), rodTip=rodX+x(C.rodLen*30.2);
+    const spiral=`M ${rodX+18} ${y(.22)-4} C ${rodX+33} ${y(.22)-11},${rodX+48} ${y(.22)+4},${rodX+63} ${y(.22)-4} S ${rodX+93} ${y(.22)-11},${rodX+108} ${y(.22)-4} S ${rodX+138} ${y(.22)+4},${rodX+153} ${y(.22)-4}`;
+    const gx=(C.rearGrip+C.baseForeGrip)/2;
+    return `<defs>
+      <pattern id="steel" width="180" height="180" patternUnits="userSpaceOnUse"><image href="../assets/textures/Metal009_Color.png" width="180" height="180" preserveAspectRatio="xMidYMid slice"/></pattern>
+      <linearGradient id="blackSteel" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#536270"/><stop offset=".45" stop-color="#23313e"/><stop offset="1" stop-color="#101923"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <rect width="1000" height="440" fill="#0a1522"/>
+    <g opacity=".8">${Array.from({length:7},(_,i)=>`<line class="gridline" x1="${x(i*4)}" y1="52" x2="${x(i*4)}" y2="370"/><text class="labelSm" x="${x(i*4)-8}" y="391">${i*4}</text>`).join('')}</g>
+    <line class="axis" x1="${x(0)}" y1="${y(0)}" x2="${x(27)}" y2="${y(0)}"/>
+    <!-- simplified shoulder/arm targets for two-hand hold -->
+    <path d="M36 166 Q83 123 126 164 L145 229 L96 292 L32 277Z" fill="#6c7d8d" opacity=".12" stroke="#8397a9" stroke-opacity=".25"/>
+    <path class="bodyLine" d="M111 183 Q139 196 151 222 L${x(C.rearGrip)} ${y(-2.2)}"/>
+    <path class="handLine" d="M103 199 Q193 185 ${x(fore-4.4)} ${y(-1.0)} L${x(fore)} ${y(-2.1)}"/>
+    <text class="labelSm" x="38" y="150">TORSO / ARM TARGETS</text>
+    <!-- body and side armor -->
+    <path d="M${x(0)} ${y(-1.02)} L${x(26.8)} ${y(-1.02)} L${x(27)} ${y(-1.48)} L${x(.1)} ${y(-1.48)}Z" fill="url(#steel)" stroke="#8194a5" stroke-width="1.5"/>
+    <rect x="${x(.55)}" y="${y(2.76)}" width="${x(4.02)-x(.55)}" height="42" rx="7" fill="#172332" stroke="#b08d59" stroke-width="2"/>
+    <rect x="${x(.70)}" y="${y(2.51)}" width="${x(3.83)-x(.70)}" height="10" rx="5" fill="#4b7559" stroke="#9cc9a4"/>
+    <rect x="${x(.70)}" y="${y(2.17)}" width="${x(3.83)-x(.70)}" height="10" rx="5" fill="#4b7559" stroke="#9cc9a4"/>
+    <text class="labelSm" x="${x(.58)}" y="${y(3.0)}">2S 18650 · visual cartridge</text>
+    <g opacity=".9"><rect x="${x(4.45)}" y="${y(1.42)}" width="${x(25.9)-x(4.45)}" height="10" rx="5" fill="url(#blackSteel)"/><rect x="${x(4.45)}" y="${y(-.78)}" width="${x(25.9)-x(4.45)}" height="9" rx="4.5" fill="url(#blackSteel)"/></g>
+    <!-- four springs: each begins at fixed rail anchor and ends exactly at the carriage -->
+    ${coilPaths}
+    <!-- open-top guide with visible rifling line -->
+    <path d="M${railX} ${y(.52)} L${railEnd} ${y(.52)} M${railX} ${y(.25)} L${railEnd} ${y(.25)} M${railX} ${y(-.06)} L${railEnd} ${y(-.06)}" stroke="#9eb6c8" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+    <path d="M${railX} ${y(.22)} C${railX+70} ${y(.48)},${railX+125} ${y(-.04)},${railX+195} ${y(.22)} S${railX+320} ${y(.48)},${railX+390} ${y(.22)} S${railEnd-70} ${y(-.04)},${railEnd} ${y(.22)}" fill="none" stroke="#63cbe0" stroke-width="2" opacity=".8"/>
+    <!-- grips -->
+    <path d="M${x(1.0)} ${y(-1.4)} L${x(2.25)} ${y(-1.4)} L${x(2.05)} ${y(-3.2)} L${x(1.2)} ${y(-3.2)}Z" fill="url(#blackSteel)" stroke="#8ea1b0" stroke-width="1.5"/>
+    <path d="M${x(fore-.65)} ${y(-1.45)} L${x(fore+.65)} ${y(-1.45)} L${x(fore+.48)} ${y(-3.0)} L${x(fore-.48)} ${y(-3.0)}Z" fill="url(#blackSteel)" stroke="#8ea1b0" stroke-width="1.5"/>
+    <!-- bolt and matched spiral -->
+    <rect x="${rodX}" y="${y(.34)}" width="${x(C.rodLen)-x(0)}" height="10" rx="5" class="projectile"/>
+    <path d="${spiral}" fill="none" stroke="#56d5e5" stroke-width="2.2"/>
+    <!-- moving carriage; its draw endpoint is tied to spring scale -->
+    <g transform="translate(${sliderX} 0)"><rect x="-8" y="${y(1.5)}" width="16" height="${y(-1.45)-y(1.5)}" rx="5" fill="url(#steel)" stroke="#e5edf3" stroke-width="1.5"/><rect x="-12" y="${y(-1.9)}" width="24" height="13" rx="3" fill="#304352" stroke="#a1b4c2" stroke-width="1.2"/><path d="M-9 ${y(-2.15)} L-9 ${y(-3.18)} M9 ${y(-2.15)} L9 ${y(-3.18)}" stroke="#8da0ad" stroke-width="4"/></g>
+    <g class="ghost"><line x1="${x(C.ready)}" y1="${y(1.5)}" x2="${x(C.ready)}" y2="${y(-3.2)}" stroke="#e8eef2" stroke-width="2"/><line x1="${x(C.ready)}" y1="${y(1.45)}" x2="${x(C.lockMin)}" y2="${y(1.45)}" stroke="#f3b76b" stroke-width="2" marker-end="url(#none)"/></g>
+    <circle class="target" cx="${x(C.rearGrip)}" cy="${y(-2.55)}" r="7"/><text class="labelSm" x="${x(C.rearGrip)+12}" y="${y(-2.55)+4}">RIGHT / rear</text>
+    <circle class="target2" cx="${x(fore)}" cy="${y(-2.25)}" r="7"/><text class="labelSm" x="${x(fore)+12}" y="${y(-2.25)+4}">LEFT / fore</text>
+    <text class="label" x="${x(C.anchor)}" y="${y(1.7)}">spring anchor 5.25</text>
+    <text class="label" x="${x(C.lockMin)+4}" y="${y(-3.55)}">drawn / locked</text>
+    <text class="label" x="${x(C.ready)-18}" y="${y(1.75)}">ready</text>
+    <text class="labelSm" x="${x(C.rodStart)}" y="${y(.78)}">bolt start</text>
+    <text class="labelSm" x="${x(20.5)}" y="${y(.78)}">half-cut guide / rifling</text>
+    <text class="labelSm" x="${x(0)}" y="417">LOCAL +X = FORWARD · SPRING SCALE = (SLIDER X − ANCHOR X) / 14.10</text>`;
+  }
+  function topSVG(s,fore){
+    const x=v=>sx(v), cy=110, w=82, bodyTop=cy-w/2, gripY=cy;
+    const arms=`<path class="handLine" d="M45 55 Q110 52 ${x(C.rearGrip)} ${gripY}"/><path class="handLine" d="M47 162 Q206 176 ${x(fore)} ${gripY}"/>`;
+    const springX=x(C.anchor), springEnd=x(s.springEnd), yPos=[cy-42,cy-26,cy+26,cy+42];
+    const springs=yPos.map((yy,i)=>`<path class="springBack" d="${springPath(C.anchor,s.springEnd,yy,4,15,i*Math.PI/2)}"/><path class="spring" d="${springPath(C.anchor,s.springEnd,yy,4,15,i*Math.PI/2)}"/>`).join('');
+    return `<defs><pattern id="steelTop" width="180" height="180" patternUnits="userSpaceOnUse"><image href="../assets/textures/Metal009_Color.png" width="180" height="180" preserveAspectRatio="xMidYMid slice"/></pattern><linearGradient id="blackSteelTop" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#536270"/><stop offset=".45" stop-color="#23313e"/><stop offset="1" stop-color="#101923"/></linearGradient></defs><rect width="1000" height="225" fill="#0a1522"/><line class="axis" x1="${x(0)}" y1="${cy}" x2="${x(27)}" y2="${cy}"/>
+    <path d="M${x(0)} ${bodyTop} L${x(27)} ${bodyTop+9} L${x(27)} ${bodyTop+w-9} L${x(0)} ${bodyTop+w}Z" fill="url(#steelTop)" stroke="#8397a8" stroke-width="2"/>
+    <path d="M${x(5.25)} ${cy-18} L${x(26.4)} ${cy-18} M${x(5.25)} ${cy+18} L${x(26.4)} ${cy+18}" class="rail2"/>
+    ${springs}
+    <g transform="translate(${x(s.sliderX)} 0)"><rect x="-8" y="${cy-47}" width="16" height="94" rx="5" fill="url(#steelTop)" stroke="#e7eef4" stroke-width="1.3"/></g>
+    <path d="M${x(1.0)} ${cy-55} L${x(2.3)} ${cy-55} L${x(2.1)} ${cy-78} L${x(1.2)} ${cy-78}Z M${x(fore-.65)} ${cy+54} L${x(fore+.65)} ${cy+54} L${x(fore+.45)} ${cy+76} L${x(fore-.45)} ${cy+76}Z" fill="url(#blackSteelTop)" stroke="#9cadba"/>
+    ${arms}<circle class="target" cx="${x(C.rearGrip)}" cy="${gripY}" r="8"/><circle class="target2" cx="${x(fore)}" cy="${gripY}" r="8"/>
+    <text class="labelSm" x="34" y="29">RIGHT SHOULDER → REAR GRIP</text><text class="labelSm" x="34" y="211">LEFT SHOULDER → FRONT GRIP</text>
+    <text class="labelSm" x="${x(C.rearGrip)+14}" y="${gripY-12}">R</text><text class="labelSm" x="${x(fore)+14}" y="${gripY-12}">L</text>
+    <text class="labelSm" x="${x(20)}" y="${cy+93}">4 spring paths on the same rail datum</text>`;
+  }
+  function render(){
+    const draw=+controls.draw.value,feed=+controls.feed.value,fore=+controls.fore.value,t=+controls.phase.value,s=stateAt(t,draw,feed);
+    $('drawVal').textContent=`${draw.toFixed(2)} HU`; $('feedVal').textContent=`${feed.toFixed(2)} HU`; $('foreVal').textContent=`x ${fore.toFixed(1)} HU`; $('phaseVal').textContent=`${t.toFixed(2)} s`;
+    $('sideSvg').innerHTML=sideSVG(s,fore); $('topSvg').innerHTML=topSVG(s,fore);
+    const sep=fore-C.rearGrip, clearance=(C.rodStart-(s.sliderX+.48));
+    $('sepBadge').textContent=`${sep.toFixed(2)} HU`;
+    $('mSlider').textContent=s.sliderX.toFixed(2); $('mSpring').textContent=`${s.springScale.toFixed(3)}×`; $('mError').textContent=`${s.endpointError.toFixed(2)} HU`; $('mClear').textContent=`${clearance.toFixed(2)} HU`; $('mHands').textContent=`${sep.toFixed(2)} HU`;
+    $('phase2').value=t; $('timeRead').textContent=`t = ${t.toFixed(2)} / 3.20 s`;
+    const stage=t<.52?'PULL BACK':t<1.03?'LOCK / HOLD':t<1.35?'HOLD + BOLT FEED':t<2.62?'LATCHED / HOLD':t<3.14?'CARRIAGE RESET':'READY';
+    $('state').textContent=stage;
+    const code=`-- Preflight values; local +X points toward the nose\nlocal.anchor_x          = ${C.anchor.toFixed(2)}\nlocal.ready_x           = ${C.ready.toFixed(2)}\nlocal.lock_x            = ${(C.ready-draw).toFixed(2)}\nlocal.pullback_hu       = ${draw.toFixed(2)}\nlocal.spring_rest_hu    = ${C.rest.toFixed(2)}\nlocal.spring_scale_x    = clamp((slider_x - ${C.anchor.toFixed(2)}) / ${C.rest.toFixed(2)}, ${C.springMin.toFixed(2)}, 1)\nlocal.spring_end_x      = ${C.anchor.toFixed(2)} + ${C.rest.toFixed(2)} * spring_scale_x\nlocal.rod_start_x       = ${C.rodStart.toFixed(2)}\nlocal.rod_feed_hu       = ${feed.toFixed(2)}\nlocal.pusher_clearance  = ${clearance.toFixed(2)}\nlocal.right_grip_x      = ${C.rearGrip.toFixed(2)}\nlocal.left_grip_x       = ${fore.toFixed(2)}\nlocal.grip_separation   = ${sep.toFixed(2)} HU\n-- Same timeex() load envelope drives both slider Position and spring Scale.`;
+    $('calc').textContent=code;
+  }
+  for(const k of Object.values(controls))k.addEventListener('input',()=>{if(k===controls.phase)$('phase2').value=k.value;render()});
+  $('phase2').addEventListener('input',e=>{controls.phase.value=e.target.value;render()});
+  $('play').addEventListener('click',()=>{running=!running;$('play').textContent=running?'❚❚ 暂停循环':'▶ 播放循环';last=performance.now()});
+  $('reset').addEventListener('click',()=>{controls.draw.value=11.55;controls.feed.value=.72;controls.fore.value=12;controls.phase.value=0;running=false;$('play').textContent='▶ 播放循环';render()});
+  $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('calc').textContent);$('copy').textContent='已复制';setTimeout(()=>$('copy').textContent='复制计算结果',1000)}catch(e){$('copy').textContent='复制失败'}});
+  function tick(now){if(running){let t=+controls.phase.value+(now-last)/1000; if(t>3.2)t-=3.2; controls.phase.value=t; render()}last=now;requestAnimationFrame(tick)}
+  render();requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

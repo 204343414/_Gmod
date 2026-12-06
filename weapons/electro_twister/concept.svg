@@ -6,8 +6,8 @@
   <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#f2b36d"/></marker>
 </defs>
 <rect width="1100" height="520" fill="#0b1220"/>
-<text x="48" y="46" fill="#dbeafe" font-family="Arial,sans-serif" font-size="25" font-weight="700">ELECTRO TWISTER · PAC3 BLOCKOUT v0.1</text>
-<text x="48" y="72" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Battery-powered visual cycle · four spring limbs · half-cut rifled guide · spiral tungsten rod</text>
+<text x="48" y="46" fill="#dbeafe" font-family="Arial,sans-serif" font-size="25" font-weight="700">ELECTRO TWISTER · PAC3 BLOCKOUT v0.2</text>
+<text x="48" y="72" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Two-hand holdtype · CC0 brushed steel · carriage-linked four-spring assembly</text>
 <!-- frame -->
 <path d="M116 276 L940 276 L970 293 L934 313 L136 313 L98 296 Z" fill="url(#metal)" stroke="#8ea3ba" stroke-width="2"/>
 <path d="M140 251 L894 251 L936 269 L144 269 Z" fill="#26364a" stroke="#6d8192" stroke-width="2"/>

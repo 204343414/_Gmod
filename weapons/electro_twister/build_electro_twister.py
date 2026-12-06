@@ -35,6 +35,7 @@ class Mesh:
         self.tri(a, c, d)
 
     def box(self, center, size):
+        """Add a box with face-local UVs so PAC3's base texture is visible on OBJ meshes."""
         cx, cy, cz = center
         sx, sy, sz = size
         hx, hy, hz = sx / 2, sy / 2, sz / 2
@@ -42,14 +43,26 @@ class Mesh:
             (-hx, -hy, -hz), (hx, -hy, -hz), (hx, hy, -hz), (-hx, hy, -hz),
             (-hx, -hy,  hz), (hx, -hy,  hz), (hx, hy,  hz), (-hx, hy,  hz),
         ]
-        idx = [self.v((cx + x, cy + y, cz + z)) for x, y, z in corners]
-        b0, b1, b2, b3, t0, t1, t2, t3 = idx
-        self.quad(b0, b3, b2, b1)
-        self.quad(t0, t1, t2, t3)
-        self.quad(b0, b1, t1, t0)
-        self.quad(b1, b2, t2, t1)
-        self.quad(b2, b3, t3, t2)
-        self.quad(b3, b0, t0, t3)
+        points = [(cx + x, cy + y, cz + z) for x, y, z in corners]
+        b0, b1, b2, b3, t0, t1, t2, t3 = points
+        uv_scale = 0.18  # about one 1K brushed-metal tile per 5.6 HU
+        faces = [
+            ((b0, b3, b2, b1), lambda p: ((p[0] - (cx - hx)) * uv_scale,
+                                           (p[1] - (cy - hy)) * uv_scale)),
+            ((t0, t1, t2, t3), lambda p: ((p[0] - (cx - hx)) * uv_scale,
+                                           (p[1] - (cy - hy)) * uv_scale)),
+            ((b0, b1, t1, t0), lambda p: ((p[0] - (cx - hx)) * uv_scale,
+                                           (p[2] - (cz - hz)) * uv_scale)),
+            ((b1, b2, t2, t1), lambda p: ((p[1] - (cy - hy)) * uv_scale,
+                                           (p[2] - (cz - hz)) * uv_scale)),
+            ((b2, b3, t3, t2), lambda p: ((p[0] - (cx - hx)) * uv_scale,
+                                           (p[2] - (cz - hz)) * uv_scale)),
+            ((b3, b0, t0, t3), lambda p: ((p[1] - (cy - hy)) * uv_scale,
+                                           (p[2] - (cz - hz)) * uv_scale)),
+        ]
+        for face_points, project_uv in faces:
+            idx = [self.v(point, project_uv(point)) for point in face_points]
+            self.quad(*idx)
 
     def cyl_x(self, x0, x1, yc, zc, r0, r1=None, segs=16, cap=True):
         if r1 is None:
@@ -216,7 +229,7 @@ def build_meshes(asset_dir: Path):
     asset_dir.mkdir(parents=True, exist_ok=True)
     stats = {}
 
-    # Fixed frame / stock / rails. This is deliberately an untextured blockout.
+    # Fixed frame / stock / rails. PAC3 applies the CC0 brushed-metal base map via Material3D.
     m = Mesh("electro_twister_frame")
     m.box((13.0, 0.0, -1.28), (27.0, 3.35, 0.55))
     m.box((3.0, 0.0, 0.05), (6.2, 4.0, 2.25))
@@ -251,17 +264,20 @@ def build_meshes(asset_dir: Path):
     stats["frame.obj"] = m.save(asset_dir / "frame.obj")
 
     # Four visible spring limbs: two mirrored upper/lower coils on each side.
+    # Their entire rest-pose envelope is x=5.25..19.35 HU. PAC3 scales this mesh
+    # along local +X and offsets its origin by anchor*(1-scale), keeping x=5.25 fixed
+    # while the moving collars compress onto the carriage at x=7.80 HU.
     springs = Mesh("four_spring_limbs")
     spring_centers = [(-1.42, 1.10), (1.42, 1.10), (-1.42, -0.95), (1.42, -0.95)]
     for y, z in spring_centers:
-        springs.cyl_x(4.55, 19.55, y, z, 0.095, segs=10)
-        springs.helix_x(5.0, 19.05, y, z, 0.215, 0.070, 1.42,
+        springs.cyl_x(5.25, 19.35, y, z, 0.095, segs=10)
+        springs.helix_x(5.55, 19.05, y, z, 0.215, 0.070, 0.95,
                         phase=0.0 if y < 0 else math.pi, steps_per_turn=12, tube_segs=7)
-        springs.cyl_x(4.78, 5.24, y, z, 0.29, segs=12)
-        springs.cyl_x(18.82, 19.28, y, z, 0.29, segs=12)
-        # Two short collar bands near each spring end make the mechanical sockets legible.
-        springs.cyl_x(5.10, 5.22, y, z, 0.32, segs=12)
-        springs.cyl_x(18.84, 18.96, y, z, 0.32, segs=12)
+        springs.cyl_x(5.25, 5.65, y, z, 0.29, segs=12)
+        springs.cyl_x(18.95, 19.35, y, z, 0.29, segs=12)
+        # Thin bands read as fixed and carriage-side spring sockets.
+        springs.cyl_x(5.40, 5.52, y, z, 0.32, segs=12)
+        springs.cyl_x(19.08, 19.20, y, z, 0.32, segs=12)
     stats["spring_arms.obj"] = springs.save(asset_dir / "spring_arms.obj")
 
     # Half-cut rifled guide. The internal spiral has the same 1.35 HU pitch as the bolt rib.
@@ -358,14 +374,36 @@ def build_meshes(asset_dir: Path):
     stats["status_led.obj"] = led.save(asset_dir / "status_led.obj")
 
     manifest = {
-        "design": "Electro Twister / battery-powered visual auto-cocking launcher",
-        "version": "0.1-blockout",
+        "design": "Electro Twister / visual PAC3 launcher blockout",
+        "version": "0.2-linked-springs-dual-grip",
         "axes": {"x": "guide forward", "y": "lateral", "z": "up"},
         "rifling_pitch_hu": 1.35,
         "visual_cycle_seconds": 3.2,
-        "carriage_pullback_hu": 14.1,
-        "rod_feed_travel_hu": 0.72,
+        "kinematics": {
+            "spring_anchor_x_hu": 5.25,
+            "carriage_ready_x_hu": 19.35,
+            "carriage_lock_x_hu": 7.80,
+            "spring_rest_length_hu": 14.10,
+            "carriage_pullback_hu": 11.55,
+            "spring_min_scale_x": round((7.80 - 5.25) / 14.10, 6),
+            "spring_mesh_pivot_compensation": "anchor_x * (1 - spring_scale_x)",
+            "endpoint_rule": "spring_end_x == moving_carriage_x, driven from the same load envelope",
+            "pusher_to_rod_gap_at_lock_hu": 0.12,
+            "rod_feed_travel_hu": 0.72,
+        },
+        "two_hand_grip": {
+            "rear_grip_x_hu": 1.65,
+            "forward_grip_x_hu": 12.00,
+            "grip_separation_hu": 10.35,
+            "pose_family": "AR2 / two-handed rifle holdtype sequence mapping",
+        },
         "spine_recoil_degrees_peak": 1.2,
+        "texture": {
+            "asset": "ambientCG Metal 009 1K Color",
+            "license": "CC0 1.0 Universal",
+            "source": "https://ambientcg.com/view?id=Metal009",
+            "pac3_use": "Color map plus Source phong/envmap; NormalGL and Roughness retained as source maps",
+        },
         "battery_reference": {
             "type": "2S 18650 pack layout",
             "nominal_envelope_mm": [65.4, 41.0, 21.5],
@@ -435,6 +473,30 @@ def render_part(index: int, part: dict, depth: int = 0) -> str:
     return "\n".join(out)
 
 
+def material_part(outfit: str, name: str, texture_url: str, *,
+                  phongboost: float = 1.5, phongexponent: float = 28.0,
+                  envmaptint=(0.22, 0.25, 0.29)):
+    """Create a PAC3 Material3D child for an OBJ model2 part."""
+    props = {
+        "ClassName": lua_quote("material_3d"),
+        "Name": lua_quote(name),
+        "UniqueID": lua_quote(sha_uid(outfit, name)),
+        "MaterialOverride": lua_quote(""),
+        "basetexture": lua_quote(texture_url),
+        "bumpmap": lua_quote("null-bumpmap"),
+        "color": "Vector(1, 1, 1)",
+        "model": "true",
+        "halflambert": "true",
+        "phong": "true",
+        "phongboost": f"{phongboost:.3f}",
+        "phongexponent": f"{phongexponent:.3f}",
+        "phongfresnelranges": "Vector(0.20, 0.55, 0.90)",
+        "envmap": lua_quote("env_cubemap"),
+        "envmaptint": vector(*envmaptint),
+    }
+    return {"self": props, "children": []}
+
+
 def model_part(outfit: str, name: str, asset_url: str, *, color=(1, 1, 1),
                position=(0, 0, 0), angles=(0, 0, 0), scale=(1, 1, 1),
                bone="", root=False, no_lighting=False, proxy_children=None):
@@ -481,41 +543,66 @@ def proxy_part(outfit: str, name: str, target_uid: str, variable: str, expressio
 
 def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
     mode = "auto_demo" if demo else "static"
-    outfit_name = f"PAC3_Electro_Twister_v0_1_{mode}"
+    outfit_name = f"PAC3_Electro_Twister_v0_2_{mode}"
     prefix = url_prefix.rstrip("/")
+    texture_url = f"{prefix}/textures/Metal009_Color.png"
     parts = []
-    # Use one proven PAC3 right-hand attachment transform for every mesh. Each OBJ
-    # stores geometry in the same local weapon coordinates, so split colors and
-    # animation do not make parts drift apart when the outfit is worn.
+
+    # The existing v0.1 right-hand transform is retained as the in-game baseline;
+    # the web preflight solves the weapon-local layout but cannot replace a model-specific
+    # GMod bone alignment check.
     root_position = (3.5, -0.8, -14.15)
     root_angles = (-90, 90, 0)
     root_bone = "right hand"
     frame = model_part(
         outfit_name, "ElectroTwister_Frame", f"{prefix}/frame.obj",
         position=root_position, angles=root_angles, bone=root_bone,
+        color=(1.0, 1.0, 1.0),
+        proxy_children=[material_part(outfit_name, "Mat_ElectroTwister_BrushedSteel",
+                                      texture_url, phongboost=1.5, phongexponent=30)],
     )
+
+    metal_specs = {
+        "ElectroTwister_GuideRail": ("guide_rail.obj", 1.65, 38),
+        "ElectroTwister_SpringArms_4x": ("spring_arms.obj", 1.15, 24),
+        "ElectroTwister_MovingYoke": ("slider.obj", 1.45, 32),
+        "ElectroTwister_TungstenSpiralRod": ("tungsten_rod.obj", 1.8, 44),
+    }
     static_specs = [
-        ("ElectroTwister_GuideRail", "guide_rail.obj", (0.60, 0.70, 0.80), False),
-        ("ElectroTwister_SpringArms_4x", "spring_arms.obj", (0.78, 0.36, 0.12), False),
+        ("ElectroTwister_GuideRail", "guide_rail.obj", (1, 1, 1), False),
+        ("ElectroTwister_SpringArms_4x", "spring_arms.obj", (1, 1, 1), False),
         ("ElectroTwister_BatteryCase_2S", "battery_case.obj", (0.13, 0.16, 0.19), False),
         ("ElectroTwister_BatteryCells_18650", "battery_cells.obj", (0.20, 0.39, 0.25), False),
         ("ElectroTwister_BatteryContacts", "battery_contacts.obj", (0.75, 0.45, 0.14), False),
     ]
     for name, asset, color, no_lighting in static_specs:
+        children = []
+        if name in metal_specs:
+            _, phongboost, phongexponent = metal_specs[name]
+            children.append(material_part(
+                outfit_name, f"Mat_{name}", texture_url,
+                phongboost=phongboost, phongexponent=phongexponent,
+            ))
         parts.append(model_part(outfit_name, name, f"{prefix}/{asset}", color=color,
                                 position=root_position, angles=root_angles, bone=root_bone,
-                                no_lighting=no_lighting))
+                                no_lighting=no_lighting, proxy_children=children))
 
-    rod_local_anchor = (6.35, 0.0, 0.22)
+    rod_local_anchor = (8.40, 0.0, 0.22)
     rotor_local_anchor = (4.55, 0.0, 2.06)
     rod_position = add_vectors(root_position, rotate_local_offset(root_angles, rod_local_anchor))
     rotor_position = add_vectors(root_position, rotate_local_offset(root_angles, rotor_local_anchor))
-    slider = model_part(outfit_name, "ElectroTwister_MovingYoke", f"{prefix}/slider.obj",
-                       color=(0.36, 0.43, 0.50), position=root_position,
-                       angles=root_angles, bone=root_bone)
-    rod = model_part(outfit_name, "ElectroTwister_TungstenSpiralRod", f"{prefix}/tungsten_rod.obj",
-                     color=(0.49, 0.54, 0.59), position=rod_position,
-                     angles=root_angles, bone=root_bone)
+    slider = model_part(
+        outfit_name, "ElectroTwister_MovingYoke", f"{prefix}/slider.obj",
+        color=(1, 1, 1), position=root_position, angles=root_angles, bone=root_bone,
+        proxy_children=[material_part(outfit_name, "Mat_ElectroTwister_MovingYoke",
+                                      texture_url, phongboost=1.45, phongexponent=32)],
+    )
+    rod = model_part(
+        outfit_name, "ElectroTwister_TungstenSpiralRod", f"{prefix}/tungsten_rod.obj",
+        color=(1, 1, 1), position=rod_position, angles=root_angles, bone=root_bone,
+        proxy_children=[material_part(outfit_name, "Mat_ElectroTwister_TungstenRod",
+                                      texture_url, phongboost=1.8, phongexponent=44)],
+    )
     rotor = model_part(outfit_name, "ElectroTwister_MotorRotor", f"{prefix}/motor_rotor.obj",
                        color=(0.35, 0.52, 0.62), position=rotor_position,
                        angles=root_angles, bone=root_bone)
@@ -524,11 +611,50 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
                      angles=root_angles, bone=root_bone, no_lighting=True)
     parts.extend((slider, rod, rotor, led))
 
+    # Use the common two-handed AR2 pose family so the right hand stays on the rear
+    # grip and the left arm reaches toward the forward support. Sequence availability
+    # varies by playermodel; the static PAC remains wearable if a custom model lacks one.
+    holdtype_name = "HoldType_ElectroTwister_TwoHanded"
+    holdtype = {
+        "self": {
+            "ClassName": lua_quote("holdtype"),
+            "Name": lua_quote(holdtype_name),
+            "UniqueID": lua_quote(sha_uid(outfit_name, holdtype_name)),
+            "StandIdle": lua_quote("idle_ar2"),
+            "Walk": lua_quote("walk_ar2"),
+            "Run": lua_quote("run_ar2"),
+            "CrouchIdle": lua_quote("crouch_idle_ar2"),
+            "CrouchWalk": lua_quote("crouch_walk_ar2"),
+            "AttackStandPrimaryfire": lua_quote("range_attack_ar2"),
+            "AttackCrouchPrimaryfire": lua_quote("range_attack_ar2"),
+            "ReloadStand": lua_quote("reload_ar2"),
+            "ReloadCrouch": lua_quote("reload_ar2"),
+            "Jump": lua_quote("jump_ar2"),
+            "ActRangeAttack1": lua_quote("range_attack_ar2"),
+            "Fallback": lua_quote("idle_all_01"),
+            "Noclip": lua_quote("swimming_all"),
+            "Air": lua_quote("jump_fall"),
+            "Sitting": lua_quote("sit_rollercoaster"),
+            "Override": "true",
+            "IsDisturbing": "false",
+        },
+        "children": [],
+    }
+    parts.append(holdtype)
+
     if demo:
         p = "(timeex()%3.2)"
-        slider_move = f"-14.10*(clamp({p}/0.52,0,1)-clamp(({p}-2.62)/0.52,0,1))"
+        draw_hu = 11.55
+        anchor_x = 5.25
+        ready_x = 19.35
+        rest_hu = ready_x - anchor_x
+        min_scale = (ready_x - draw_hu - anchor_x) / rest_hu
+        slider_load = f"(clamp({p}/0.52,0,1)-clamp(({p}-2.62)/0.52,0,1))"
+        slider_move = f"-{draw_hu:.2f}*{slider_load}"
         bolt_move = f"0.72*(clamp(({p}-1.03)/0.14,0,1)-clamp(({p}-1.34)/0.14,0,1))"
-        spring_load = f"clamp({p}/0.52,0,1)-clamp(({p}-2.62)/0.52,0,1)"
+        spring_scale = (f"clamp(({ready_x:.2f}-{draw_hu:.2f}*{slider_load}-{anchor_x:.2f})/"
+                        f"{rest_hu:.2f},{min_scale:.6f},1)")
+        spring_shift = f"{anchor_x:.2f}*(1-({spring_scale}))"
         recoil_envelope = f"(clamp(({p}-1.02)/0.04,0,1)-clamp(({p}-1.16)/0.22,0,1))"
         recoil = f"-0.12*{recoil_envelope}"
 
@@ -542,7 +668,7 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
         part_anchors = [
             ("ElectroTwister_Frame", root_position, "0"),
             ("ElectroTwister_GuideRail", root_position, "0"),
-            ("ElectroTwister_SpringArms_4x", root_position, "0"),
+            ("ElectroTwister_SpringArms_4x", root_position, spring_shift),
             ("ElectroTwister_BatteryCase_2S", root_position, "0"),
             ("ElectroTwister_BatteryCells_18650", root_position, "0"),
             ("ElectroTwister_BatteryContacts", root_position, "0"),
@@ -555,6 +681,7 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
         for part_name, anchor, travel in part_anchors:
             control_name = {
                 "ElectroTwister_MovingYoke": "Proxy_AutoYoke_Position",
+                "ElectroTwister_SpringArms_4x": "Proxy_SpringAnchorCompensation_Position",
                 "ElectroTwister_TungstenSpiralRod": "Proxy_RodFeed_Position",
             }.get(part_name, f"Proxy_Recoil_{part_name}")
             controls.append(proxy_part(
@@ -562,13 +689,17 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
                 "Position", position_expression(anchor, travel), position_reset(anchor),
             ))
         controls.extend([
-            proxy_part(outfit_name, "Proxy_SpringCompression_Scale", sha_uid(outfit_name, "ElectroTwister_SpringArms_4x"),
-                       "Scale", f"1-0.035*({spring_load}),1,1", "1,1,1"),
-            proxy_part(outfit_name, "Proxy_RodSpin_Angles", sha_uid(outfit_name, "ElectroTwister_TungstenSpiralRod"),
+            proxy_part(outfit_name, "Proxy_SpringCompression_Scale",
+                       sha_uid(outfit_name, "ElectroTwister_SpringArms_4x"),
+                       "Scale", f"({spring_scale}),1,1", "1,1,1"),
+            proxy_part(outfit_name, "Proxy_RodSpin_Angles",
+                       sha_uid(outfit_name, "ElectroTwister_TungstenSpiralRod"),
                        "Angles", f"-90,90,360*({bolt_move})/1.35", "-90,90,0"),
-            proxy_part(outfit_name, "Proxy_MotorRotor_Angles", sha_uid(outfit_name, "ElectroTwister_MotorRotor"),
+            proxy_part(outfit_name, "Proxy_MotorRotor_Angles",
+                       sha_uid(outfit_name, "ElectroTwister_MotorRotor"),
                        "Angles", "-90,90,(720*timeex()/3.2)%360", "-90,90,0"),
-            proxy_part(outfit_name, "Proxy_StatusPulse_Alpha", sha_uid(outfit_name, "ElectroTwister_PowerStatus"),
+            proxy_part(outfit_name, "Proxy_StatusPulse_Alpha",
+                       sha_uid(outfit_name, "ElectroTwister_PowerStatus"),
                        "Alpha", "0.30+0.70*(0.5+0.5*sin(2*3.14159*timeex()/1.6))", "0.30"),
         ])
         recoil_bone_uid = sha_uid(outfit_name, "Visual_Recoil_Spine1")
@@ -609,7 +740,9 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
             "Name": lua_quote(outfit_name),
             "UniqueID": lua_quote(sha_uid(outfit_name, "root")),
             "OwnerName": lua_quote("self"),
-            "Description": lua_quote("Purely visual PAC3 blockout | 2S 18650 battery | 4 spring limbs | half-cut rifled guide | no SWEP/damage"),
+            "Description": lua_quote(
+                "Visual-only blockout | dual-hand AR2 pose | ambientCG CC0 brushed steel | linked spring/rail | no SWEP/damage"
+            ),
             "Hide": "false",
             "IsDisturbing": "false",
         },
@@ -622,11 +755,10 @@ def make_outfit(out_dir: Path, url_prefix: str, demo: bool):
     for key, raw in root["self"].items():
         text += f"\t\t[{lua_quote(key)}] = {raw},\n"
     text += "\t},\n}\n"
-    fname = f"pac3_electro_twister_v0_1_{mode}.txt"
+    fname = f"pac3_electro_twister_v0_2_{mode}.txt"
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / fname).write_text(text, encoding="utf-8")
     return fname, len(text.encode("utf-8"))
-
 
 def make_preview(path: Path):
     svg = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-label="Electro Twister PAC3 blockout diagram">
@@ -637,8 +769,8 @@ def make_preview(path: Path):
   <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#f2b36d"/></marker>
 </defs>
 <rect width="1100" height="520" fill="#0b1220"/>
-<text x="48" y="46" fill="#dbeafe" font-family="Arial,sans-serif" font-size="25" font-weight="700">ELECTRO TWISTER · PAC3 BLOCKOUT v0.1</text>
-<text x="48" y="72" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Battery-powered visual cycle · four spring limbs · half-cut rifled guide · spiral tungsten rod</text>
+<text x="48" y="46" fill="#dbeafe" font-family="Arial,sans-serif" font-size="25" font-weight="700">ELECTRO TWISTER · PAC3 BLOCKOUT v0.2</text>
+<text x="48" y="72" fill="#8ea3ba" font-family="Arial,sans-serif" font-size="14">Two-hand holdtype · CC0 brushed steel · carriage-linked four-spring assembly</text>
 <!-- frame -->
 <path d="M116 276 L940 276 L970 293 L934 313 L136 313 L98 296 Z" fill="url(#metal)" stroke="#8ea3ba" stroke-width="2"/>
 <path d="M140 251 L894 251 L936 269 L144 269 Z" fill="#26364a" stroke="#6d8192" stroke-width="2"/>
@@ -689,66 +821,82 @@ def make_preview(path: Path):
 
 
 def write_readme(out_dir: Path, url_prefix: str, commit_hint: str = "main"):
-    url = f"https://cdn.jsdelivr.net/gh/204343414/_Gmod@{commit_hint}/weapons/electro_twister/pac3_electro_twister_v0_1_auto_demo.txt"
-    readme = f'''# Electro Twister PAC3 blockout v0.1
+    url = f"https://cdn.jsdelivr.net/gh/204343414/_Gmod@{commit_hint}/weapons/electro_twister/pac3_electro_twister_v0_2_auto_demo.txt"
+    readme = f'''# Electro Twister PAC3 blockout v0.2
 
-A deliberately rough, program-generated GMod/PAC3 visual prototype for the battery-powered fantasy launcher. The confirmed visual design is **four spring limbs**, a **half-cut U-channel guide with a visible rifling spiral**, a **matching helical tungsten rod**, and a **2S 18650 visual power cartridge**.
+A visual-only PAC3 update of the published v0.1 blockout. This pass adds a two-handed rifle holdtype mapping, a free brushed-steel texture, a kinematic preflight page, and a spring assembly whose compressed end is mathematically tied to the moving carriage.
 
-## PAC3 files
+## PAC3 outfits
 
-- `pac3_electro_twister_v0_1_static.txt` — static assembly for checking the silhouette and hand attachment.
-- `pac3_electro_twister_v0_1_auto_demo.txt` — same blockout plus time-based PAC proxies: a 14.1 HU carriage pull-back/hold/release, a short rod feed with pitch-matched twist, spinning visual rotor, pulsing battery indicator, and a tiny `spine 1` recoil pulse plus subtle prop kick. It is an always-running visual demo, not a weapon firing loop or manual reload animation.
-- `concept.svg` — side-view layout sketch.
-- `build_electro_twister.py` — regenerates the OBJ meshes, PAC3 outfits and sketch.
-- `manifest.json` — generated part/mesh summary.
-
-The OBJ model URLs are pinned to the public asset commit `2902c9b`, using the same direct jsDelivr format as the e-skate PAC. The PAC outfit text is pinned to `8e7e159` below; its OBJ references use the asset commit. The files are published in the repository. If hosting elsewhere, change `--url-prefix` and update the import URL.
+- `pac3_electro_twister_v0_2_static.txt` — static assembly and two-hand holdtype.
+- `pac3_electro_twister_v0_2_auto_demo.txt` — same assembly plus the repeating visual carriage, spring, bolt-feed, rotor, status-light and small spine-recoil proxies.
+- Load the auto demo:
 
 ```text
 pac_load_url "{url}"
 pac_wear_parts
 ```
 
-The PAC3 blockout is attached to `right hand` with a first-pass transform shared by every mesh. If it is offset or rotated on your playermodel, adjust the attachment transform and send me a screenshot; this has not been in-game alignment tested.
+The OBJ URLs inside both outfits are pinned to the asset commit shown by `--url-prefix`; `ForceObjUrl = true` is set on every `model2`. PAC3 file links are pinned to the separate outfit commit above. Don't replace these refs with `@main`.
 
-## Geometry notes
+## Two-hand grip
 
-- Local model axes: `+X` along the guide, `+Y` sideways, `+Z` up.
-- The open guide and rod use a matching **1.35 HU visual helix pitch**. The spiral is decorative; PAC3 does not simulate rifling, contact or ballistics.
-- The battery geometry is an original low-poly procedural approximation based on the published envelope of an unbranded 2S 18650 pack (41 x 21.5 x 65.4 mm). The reference page is CC0/public domain and allows redistribution: [Innerscene 2S 18650 pack layout](https://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3). No source mesh, cell brand label, circuitry, or real battery wiring is included here.
-- All OBJ parts are simple untextured placeholders so the silhouette and component separation can be reviewed before an art pass.
+The weapon remains attached at the existing `right hand` PAC3 mount so v0.1 placement is not reset without an in-game reference. The rear grip target is at local X 1.65 HU; the front support is at X 12.00 HU (10.35 HU separation). A PAC3 `holdtype` maps the usual AR2 two-handed sequences (`idle_ar2`, `walk_ar2`, `run_ar2`, crouch / attack / reload family) so a compatible playermodel uses a two-hand pose. Custom playermodels may name or omit these sequences differently; validate on the target model and tune the mount/pose if needed. PAC3 does not provide reliable cross-model hand IK for these OBJ parts, so the web page visualizes targets but does not claim a game-tested hand lock.
+
+## Spring / carriage linkage
+
+Weapon-local +X points down the guide toward the nose. The four spring paths share one rail datum:
+
+- Fixed spring anchor: **X = 5.25 HU**.
+- Ready carriage center: **X = 19.35 HU**.
+- Drawn/locked carriage center: **X = 7.80 HU** (11.55 HU pullback).
+- Spring rest length: **14.10 HU**; minimum visual X scale: **0.180851**.
+- PAC3 drives carriage Position and spring Scale from the same `timeex()` load envelope. Because model scaling is around the OBJ origin, the spring part's Position also shifts by `anchor_x * (1 - scale_x)`. That keeps the rear spring anchor fixed while the front collars arrive exactly at the carriage endpoint.
+- At the drawn pose, the pusher face to rod-base gap is 0.12 HU. The 0.72 HU rod feed and 1.35 HU decorative helix spin remain visual proxies only; no collision, firing or damage is implemented.
+
+`studio/index.html` is an interactive, local web preflight: adjust pullback, bolt feed, front grip and cycle time; inspect side/top views and live values. Run it with:
+
+```bash
+python3 -m http.server 4173 --bind 0.0.0.0 --directory .
+```
+
+Then open `/studio/`. `studio/verify_kinematics.py` samples the entire 3.2-second cycle and asserts spring-anchor/carriage endpoint alignment, locked pusher gap and grip separation. These are geometric/offline checks, not GMod runtime checks.
+
+## Metal texture and licensing
+
+`assets/textures/` contains the ambientCG Metal 009 1K Color, NormalGL and Roughness maps, plus a PNG conversion of the Color map used by PAC3. The PAC3 `material_3d` children apply the Color map and Source phong/environment reflection. The normal and roughness maps are included as source PBR data; their channels are not wired as PAC3 bump/roughness because compatibility depends on the Source material path. ambientCG assets are CC0 1.0 Universal: <https://ambientcg.com/view?id=Metal009> and <https://docs.ambientcg.com/license/>.
+
+## Regenerate and validate
+
+```bash
+python3 build_electro_twister.py --out-dir . --url-prefix "{url_prefix}" --readme-commit "{commit_hint}"
+python3 studio/verify_kinematics.py
+python3 validate_electro_twister.py
+```
+
+The battery shell remains an unbranded visual approximation using the published CC0 envelope from [Innerscene 2S 18650 pack layout](https://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3). All other geometry is procedurally generated. No source battery mesh or real wiring is included.
 
 ## Scope and limitations
 
-- Purely visual PAC3 assets; **no SWEP, projectile spawning, hit/damage, real electrical design, or real-world weapon construction guidance**.
-- The auto-demo is a repeating `timeex()` proxy cycle so it is easy to inspect. It is not tied to an attack input; a later PAC-only pass can gate it on a button/event if desired.
-- No human manual-cocking/reload animation is included, by design; the only player-bone motion is a small `spine 1` pitch pulse (1.2 degrees at peak) during the visual cycle.
-- The `spine 1` alias and right-hand mount can vary by playermodel and need an in-game check.
-- No GMod runtime test has been performed in this workspace. The PAC table, proxy UID references, OBJ face indices and local mesh paths are statically checked only.
-
-## Regenerate
-
-```bash
-python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets"
-```
+- PAC3 visual asset only: no SWEP, projectile spawning, hit/damage, real electrical design or real-world weapon construction guidance.
+- The auto-demo repeats on `timeex()` and is not tied to an attack input or gameplay state.
+- No GMod runtime test has been performed here. Offline checks do not verify PAC3 parsing, jsDelivr fetch in-game, target playermodel sequence names, hand alignment, proxy evaluation or rendered material appearance. Please test the outfit in GMod/PAC3 before treating it as game-validated.
 '''
     (out_dir / "README.md").write_text(readme, encoding="utf-8")
-    (out_dir / "concept.svg").parent.mkdir(parents=True, exist_ok=True)
     make_preview(out_dir / "concept.svg")
 
-
 def main():
-    parser = argparse.ArgumentParser(description="Build a low-poly battery-powered PAC3 weapon blockout")
+    parser = argparse.ArgumentParser(description="Build the Electro Twister PAC3 visual blockout v0.2")
     parser.add_argument("--out-dir", default=None, help="output directory (defaults to the script's directory)")
-    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets")
-    parser.add_argument("--readme-commit", default="8e7e159", help="Commit/ref used in the README import URL")
+    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@ASSET_COMMIT/weapons/electro_twister/assets")
+    parser.add_argument("--readme-commit", default="PAC_COMMIT", help="Commit/ref used in the README import URL")
     args = parser.parse_args()
     out_dir = Path(args.out_dir).expanduser() if args.out_dir else Path(__file__).resolve().parent
     stats, manifest = build_meshes(out_dir / "assets")
     static_name, static_bytes = make_outfit(out_dir, args.url_prefix, demo=False)
     demo_name, demo_bytes = make_outfit(out_dir, args.url_prefix, demo=True)
     write_readme(out_dir, args.url_prefix, args.readme_commit)
-    credits = """Battery reference: Innerscene, '2S 18650 pack layout' (CC0 public domain):\nhttps://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3\n\nThe game mesh in this folder is a new procedural low-poly approximation using only the published nominal dimensions; it does not contain the source STEP mesh.\n\nAll other meshes and the PAC3 blockout were generated specifically for this project.\n"""
+    credits = """Metal texture: ambientCG, 'Metal 009' (CC0 1.0 Universal):\nhttps://ambientcg.com/view?id=Metal009\nhttps://docs.ambientcg.com/license/\nThe Color JPEG was decoded and re-encoded as PNG for PAC3; no further lossy compression was applied. The original 1K Color, NormalGL and Roughness maps are included.\nSuggested credit: Created using Metal 009 from ambientCG.com, licensed under CC0 1.0 Universal.\n\nBattery reference: Innerscene, '2S 18650 pack layout' (CC0 public domain):\nhttps://www.innerscene.com/tools/library/3d-parts/2s-18650-pack-layout-33a77bb3\nThe game mesh is a new procedural low-poly approximation using only published nominal dimensions; it does not contain the source STEP mesh.\n\nAll other meshes, PAC3 files and preview code were generated specifically for this project.\n"""
     (out_dir / "CREDITS.txt").write_text(credits, encoding="utf-8")
     print("[Generated]")
     for name, (verts, faces) in stats.items():
@@ -756,8 +904,8 @@ def main():
     print(f"  {static_name:42s} {static_bytes:7d} bytes")
     print(f"  {demo_name:42s} {demo_bytes:7d} bytes")
     print(f"  battery envelope HU: {65.4*0.05249:.3f} x {41.0*0.05249:.3f} x {21.5*0.05249:.3f}")
-    print("  carriage draw stroke: 14.10 HU; bolt feed: 0.72 HU")
-    print("  rifling pitch: 1.35 HU")
+    print("  carriage draw stroke: 11.55 HU; spring rest/compressed length: 14.10 / 2.55 HU")
+    print("  dual-hand grip separation: 10.35 HU; bolt feed: 0.72 HU; helix pitch: 1.35 HU")
 
 
 if __name__ == "__main__":

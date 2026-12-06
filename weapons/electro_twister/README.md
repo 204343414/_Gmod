@@ -10,7 +10,7 @@ A deliberately rough, program-generated GMod/PAC3 visual prototype for the batte
 - `build_electro_twister.py` — regenerates the OBJ meshes, PAC3 outfits and sketch.
 - `manifest.json` — generated part/mesh summary.
 
-The PAC files point to the expected public GitHub/jsDelivr path. They can be loaded once this folder (including `assets/*.obj`) has been copied into that repo and committed to the referenced branch. **This workspace has not pushed or published it yet.** If hosting elsewhere, change the model URLs in the builder's `--url-prefix` and update the import URL below.
+The OBJ model URLs are pinned to the public asset commit `2902c9b`, using the same direct jsDelivr format as the e-skate PAC. The PAC outfit itself is loaded from `main` with the command below. The assets are now published in the repository. If hosting elsewhere, change `--url-prefix` and update the import URL.
 
 ```text
 pac_load_url "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/weapons/electro_twister/pac3_electro_twister_v0_1_auto_demo.txt"
@@ -37,5 +37,5 @@ The PAC3 blockout is attached to `right hand` with a first-pass transform shared
 ## Regenerate
 
 ```bash
-python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/weapons/electro_twister/assets"
+python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets"
 ```

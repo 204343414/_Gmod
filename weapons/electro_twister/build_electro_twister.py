@@ -702,7 +702,7 @@ A deliberately rough, program-generated GMod/PAC3 visual prototype for the batte
 - `build_electro_twister.py` — regenerates the OBJ meshes, PAC3 outfits and sketch.
 - `manifest.json` — generated part/mesh summary.
 
-The PAC files point to the expected public GitHub/jsDelivr path. They can be loaded once this folder (including `assets/*.obj`) has been copied into that repo and committed to the referenced branch. **This workspace has not pushed or published it yet.** If hosting elsewhere, change the model URLs in the builder's `--url-prefix` and update the import URL below.
+The OBJ model URLs are pinned to the public asset commit `2902c9b`, using the same direct jsDelivr format as the e-skate PAC. The PAC outfit itself is loaded from `main` with the command below. The assets are now published in the repository. If hosting elsewhere, change `--url-prefix` and update the import URL.
 
 ```text
 pac_load_url "{url}"
@@ -729,7 +729,7 @@ The PAC3 blockout is attached to `right hand` with a first-pass transform shared
 ## Regenerate
 
 ```bash
-python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/weapons/electro_twister/assets"
+python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets"
 ```
 '''
     (out_dir / "README.md").write_text(readme, encoding="utf-8")
@@ -740,7 +740,7 @@ python3 build_electro_twister.py --out-dir . --url-prefix "https://cdn.jsdelivr.
 def main():
     parser = argparse.ArgumentParser(description="Build a low-poly battery-powered PAC3 weapon blockout")
     parser.add_argument("--out-dir", default=None, help="output directory (defaults to the script's directory)")
-    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@main/weapons/electro_twister/assets")
+    parser.add_argument("--url-prefix", default="https://cdn.jsdelivr.net/gh/204343414/_Gmod@2902c9b/weapons/electro_twister/assets")
     parser.add_argument("--readme-commit", default="main", help="Commit/ref used in the README import URL")
     args = parser.parse_args()
     out_dir = Path(args.out_dir).expanduser() if args.out_dir else Path(__file__).resolve().parent

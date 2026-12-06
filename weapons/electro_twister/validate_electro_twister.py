@@ -116,7 +116,7 @@ def main():
     for path in PAC_FILES:
         models, bones, proxies, uids = check_pac(path)
         print(f"  OK {path.name}: {models} models, {bones} bone parts, {proxies} proxies, {uids} unique IDs")
-    print("Offline validation passed. URLs still require the assets to be hosted at the configured public path.")
+    print("Offline validation passed. This check does not test GMod runtime behavior or fetch hosted URLs.")
 
 
 if __name__ == "__main__":

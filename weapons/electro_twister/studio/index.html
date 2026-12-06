@@ -37,7 +37,7 @@ svg text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.gridline{stroke:#
     <div class="panel metric"><div class="label">滑架当前 X</div><div id="mSlider" class="num"></div><div class="tiny">HU · 本地 +X 沿导轨前方</div></div>
     <div class="panel metric"><div class="label">弹簧比例</div><div id="mSpring" class="num"></div><div class="tiny">X 长度 / 14.10 HU</div></div>
     <div class="panel metric"><div class="label">端点误差</div><div id="mError" class="num"></div><div class="tiny">滑架端 — 弹簧端</div></div>
-    <div class="panel metric"><div class="label">推头间隙</div><div id="mClear" class="num"></div><div class="tiny">与钨棒后端</div></div>
+    <div class="panel metric"><div class="label">锁止时推头间隙</div><div id="mClear" class="num"></div><div class="tiny">HU · 正值留隙；负值干涉</div></div>
     <div class="panel metric"><div class="label">双手间距</div><div id="mHands" class="num"></div><div class="tiny">后柄到前托把</div></div>
   </div>
   <div class="panel view-panel"><div class="view-head"><div><h2>计算结果 / PAC3 参数</h2><p>Web 预演确认后的几何值；这里不会调用 SWEP 或发射逻辑。</p></div><button id="copy" class="btn">复制计算结果</button></div><pre id="calc" class="codebox"></pre></div>
@@ -139,13 +139,13 @@ svg text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.gridline{stroke:#
     $('swatch').style.backgroundImage=`url(\"${METAL_TILE}\")`;
     $('drawVal').textContent=`${draw.toFixed(2)} HU`; $('feedVal').textContent=`${feed.toFixed(2)} HU`; $('foreVal').textContent=`x ${fore.toFixed(1)} HU`; $('phaseVal').textContent=`${t.toFixed(2)} s`;
     $('sideSvg').innerHTML=sideSVG(s,fore); $('topSvg').innerHTML=topSVG(s,fore);
-    const sep=fore-C.rearGrip, clearance=(C.rodStart-(s.sliderX+.48));
+    const sep=fore-C.rearGrip, lockX=C.ready-draw, clearance=C.rodStart-(lockX+.48), currentPusherOffset=C.rodStart-(s.sliderX+.48);
     $('sepBadge').textContent=`${sep.toFixed(2)} HU`;
-    $('mSlider').textContent=s.sliderX.toFixed(2); $('mSpring').textContent=`${s.springScale.toFixed(3)}×`; $('mError').textContent=`${s.endpointError.toFixed(2)} HU`; $('mClear').textContent=`${clearance.toFixed(2)} HU`; $('mHands').textContent=`${sep.toFixed(2)} HU`;
+    $('mSlider').textContent=s.sliderX.toFixed(2); $('mSpring').textContent=`${s.springScale.toFixed(3)}×`; $('mError').textContent=`${s.endpointError.toFixed(2)} HU`; $('mClear').textContent=`${clearance.toFixed(2)} HU`; $('mClear').style.color=clearance>=0?'#85d3a1':'#f17f75'; $('mHands').textContent=`${sep.toFixed(2)} HU`;
     $('phase2').value=t; $('timeRead').textContent=`t = ${t.toFixed(2)} / 3.20 s`;
     const stage=t<.52?'PULL BACK':t<1.03?'LOCK / HOLD':t<1.35?'HOLD + BOLT FEED':t<2.62?'LATCHED / HOLD':t<3.14?'CARRIAGE RESET':'READY';
     $('state').textContent=stage;
-    const code=`-- Preflight values; local +X points toward the nose\nlocal.anchor_x          = ${C.anchor.toFixed(2)}\nlocal.ready_x           = ${C.ready.toFixed(2)}\nlocal.lock_x            = ${(C.ready-draw).toFixed(2)}\nlocal.pullback_hu       = ${draw.toFixed(2)}\nlocal.spring_rest_hu    = ${C.rest.toFixed(2)}\nlocal.spring_scale_x    = clamp((slider_x - ${C.anchor.toFixed(2)}) / ${C.rest.toFixed(2)}, ${C.springMin.toFixed(2)}, 1)\nlocal.spring_end_x      = ${C.anchor.toFixed(2)} + ${C.rest.toFixed(2)} * spring_scale_x\nlocal.rod_start_x       = ${C.rodStart.toFixed(2)}\nlocal.rod_feed_hu       = ${feed.toFixed(2)}\nlocal.pusher_clearance  = ${clearance.toFixed(2)}\nlocal.right_grip_x      = ${C.rearGrip.toFixed(2)}\nlocal.left_grip_x       = ${fore.toFixed(2)}\nlocal.grip_separation   = ${sep.toFixed(2)} HU\n-- Same timeex() load envelope drives both slider Position and spring Scale.`;
+    const code=`-- Preflight values; local +X points toward the nose\nlocal.anchor_x          = ${C.anchor.toFixed(2)}\nlocal.ready_x           = ${C.ready.toFixed(2)}\nlocal.lock_x            = ${(C.ready-draw).toFixed(2)}\nlocal.pullback_hu       = ${draw.toFixed(2)}\nlocal.spring_rest_hu    = ${C.rest.toFixed(2)}\nlocal.spring_scale_x    = clamp((slider_x - ${C.anchor.toFixed(2)}) / ${C.rest.toFixed(2)}, ${C.springMin.toFixed(2)}, 1)\nlocal.spring_end_x      = ${C.anchor.toFixed(2)} + ${C.rest.toFixed(2)} * spring_scale_x\nlocal.rod_start_x       = ${C.rodStart.toFixed(2)}\nlocal.rod_feed_hu       = ${feed.toFixed(2)}\nlocal.lock_pusher_gap   = ${clearance.toFixed(2)}\nlocal.current_pusher_offset = ${currentPusherOffset.toFixed(2)}\nlocal.right_grip_x      = ${C.rearGrip.toFixed(2)}\nlocal.left_grip_x       = ${fore.toFixed(2)}\nlocal.grip_separation   = ${sep.toFixed(2)} HU\n-- Same timeex() load envelope drives both slider Position and spring Scale.`;
     $('calc').textContent=code;
   }
   for(const k of Object.values(controls))k.addEventListener('input',()=>{if(k===controls.phase)$('phase2').value=k.value;render()});
